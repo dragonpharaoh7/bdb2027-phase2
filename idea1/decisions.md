@@ -40,3 +40,34 @@ Running record of every scope and method choice, with the reason. Built 2026-10-
 - **Game route features are stable too** (split-half, z-scored within route): launch accel 0.95, speed at 1 s 0.95, entry speed 0.73, break retention 0.57, re-accel 0.51.
 - **Test A (game route features to SOE for unseen players): null.** Adding them made held-out prediction worse in 19 of 20 splits. Descriptively, on the same plays, WR who enter breaks faster have higher SOE (r 0.38) and speed at 1 s r 0.33, but that does not carry to new players in this design.
 - **Test B (Combine tracking to SOE): null after correction.** 6 features, 56 to 62 WR. Tracked 40 peak speed r = +0.32 (p 0.018, Holm p 0.11); re-accel r −0.21; the rest near zero. Combine route-drill composites are not related to SOE; break retention and re-accel were unreliable across drills (0.05 and −0.33), so they could not show a link.
+
+## Break redefinition (2026-11-01)
+- Smoothing check (00_smoothing_check): Logan judged SG windows 5, 7 and 9 nearly identical for speed on most plays; breaks are mostly rounded, with no clean speed dip. So the old dip-based break features were not mainly a smoothing artifact.
+- Break to be defined by direction instead. Physics in shared/turning.py: velocity and acceleration from SG derivatives of x, y; acceleration split into tangential a_t = dv/dt (braking or speeding up) and normal a_n = v^2 * curvature (turning force, + = left); turn rate = a_n / v. Undefined below 1 yd/s. Checked on a synthetic circle (r = 5 yd, v = 6 yd/s): a_n 7.17 raw, 7.16 at SG 5, 7.06 at SG 9, against 7.2 expected.
+- 01_break_physics viewer shows path, speed, a_t, a_n and turn rate for raw and SG 3, 5, 7, 9, to choose the window by eye. Window and break-start/end rule not decided yet.
+- Sources: Nguyen and Yurko 2025, arXiv 2507.06122 (turn angle from bearing differences of consecutive x, y; ball carriers only; no curvature or a_n). No sports source found for the a_t / a_n split; it is standard kinematics, stated as our method. No verified "bend" method found.
+
+## Separation link dropped (2026-11-01)
+- 02_timing_window: break detected from |a_n| (SG 5, peak >= 3 yd/s^2, start/end at 30% of peak) on WR slant, out, in, corner, post, cross. Expected separation on 9,930 break plays, R2 0.125.
+- SOE split-half by window (break end to pass forward, players with 20+ plays): 0.5 s 0.35 (32 players), 0.75 s 0.21 (36), 1.0 s 0.15 (38). All well under the 0.6 bar, and reliability falls as the window widens.
+- Logan's call: break = separation is an unproven assumption, and the design was linking too much. Separation leaves the primary question and moves to Discussion as a next step.
+- New primary question: does how a receiver turns in Combine route drills show up in how he turns in games? Movement to movement, the "drill translation" example. Gate 1: game break metric reliability (03). Gate 2: Combine break metric reliability (04). Link (05) only if both pass.
+
+## Gate 1: game break reliability (2026-11-01)
+- 03_game_break_reliability, 65 WR with 20+ breaks (median 106). Split-half reliability, raw / angle+route adjusted: peak_an 0.61 / 0.73, brake 0.56 / 0.58, retention 0.47 / 0.45, duration 0.40 / 0.43.
+- peak_an_adj passes (primary). brake_adj borderline, kept as secondary and labeled as such. retention and duration dropped from the link, reported as limitations.
+- Before the Combine side: check that peak_an is not just entry speed (a_n = v x turn rate) by adding entry speed to the adjustment and testing peak turn rate.
+- Speed check result: R2 from angle + route + entry speed, peak_an 0.516, peak turn rate 0.739; player-level corr of peak_an_adj with mean entry speed 0.46. Reliability: peak_an_adj 0.73, peak_an_vadj 0.69, peak_om_vadj 0.65, brake_adj 0.58.
+- So peak_an carries turning beyond entry speed. Primary game metric: peak_an_vadj (0.69). Secondary: brake_adj (0.58).
+- Gate 2 (04_combine_break_reliability): same physics and break rule on the 8 WR Combine break-route drills (5.0 s cap), drill fixed effect plus turn angle plus entry speed adjustment, reliability from random and angle-matched drill halves. Break rule moved to shared/turning.find_break.
+
+## Gate 2: Combine break reliability (2026-11-01)
+- 04_combine_break_reliability, 91 WR. peak_an_vadj: random drill halves 0.68, angle-matched halves 0.64. brake_adj: 0.38 / 0.36.
+- peak_an_vadj passes on both sides (game 0.69, Combine 0.64). Old dip-based Combine break features were 0.05 and -0.33, so the direction-based physics is what made the Combine side measurable.
+- brake dropped from the link (Combine side fails).
+- Link (05_link): one pre-specified test, Combine vs game peak_an_vadj, Pearson with Fisher and bootstrap CIs, Spearman check, disattenuated estimate with ceiling sqrt(0.69 x 0.64) = 0.66.
+
+## Link result (2026-11-01)
+- 05_link, n = 65 WR with both sides. Combine vs game peak_an_vadj: Pearson r = 0.03, 95% CI [-0.22, 0.27], p = 0.843; bootstrap CI [-0.23, 0.37]; Spearman rho = 0.12, p = 0.346. Ceiling from reliability 0.66; corrected r = 0.04.
+- Both sides are reliable, so this is not a measurement failure: the CI rules out a moderate or larger relationship (observed r above about 0.27, corrected above about 0.4).
+- Pre-specified single test; no further metrics tried on the link.
