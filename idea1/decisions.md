@@ -71,3 +71,10 @@ Running record of every scope and method choice, with the reason. Built 2026-10-
 - 05_link, n = 65 WR with both sides. Combine vs game peak_an_vadj: Pearson r = 0.03, 95% CI [-0.22, 0.27], p = 0.843; bootstrap CI [-0.23, 0.37]; Spearman rho = 0.12, p = 0.346. Ceiling from reliability 0.66; corrected r = 0.04.
 - Both sides are reliable, so this is not a measurement failure: the CI rules out a moderate or larger relationship (observed r above about 0.27, corrected above about 0.4).
 - Pre-specified single test; no further metrics tried on the link.
+
+## Paper figures (2026-11-02)
+- Reran 02 to 05 top to bottom on the real data; all numbers match the 11/1 log (game 0.69, Combine 0.68 / 0.64, r = 0.03).
+- Fix: 03 saved game_break_player.parquet before peak_an_vadj existed (worked only from out-of-order execution). Save cell moved to the end. No numbers changed.
+- 06_paper_figures.ipynb draws all five write-up figures from 02 to 05 outputs; no metric or test changed.
+- New descriptive finding (Fig 2): Combine drill breaks peak near 7.5 yd/s² vs 5.6 in games and turn further (median 87° vs 68°; 683 drill breaks, 10,377 game breaks).
+- Next-step feasibility (Fig 5, counts only): WR with 20+ breaks: all 65, zone 63, wide 61, man 45, break done 0.3 s+ before throw 39, targeted 38.

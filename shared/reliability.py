@@ -34,7 +34,8 @@ def split_half(df: pd.DataFrame, id_col: str, cols: list[str],
     for _ in range(n_splits):
         half = rng.random(len(df)) < 0.5
         a = df[half].groupby(id_col)[cols].mean()
-        b = df[~half].groupby(id_col)[cols].mean().loc[a.index]
+        b = df[~half].groupby(id_col)[cols].mean()
+        a, b = a.align(b, join="inner", axis=0)
         for c in cols:
             out[c].append(spearman_brown(np.corrcoef(a[c], b[c])[0, 1], 2))
     return pd.Series({c: float(np.mean(v)) for c, v in out.items()})

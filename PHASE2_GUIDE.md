@@ -32,7 +32,7 @@ Two ideas. For each: a specific question, the variables, an analytical approach,
 
 **Numbers** (idea1/02 to 06)
 - Game reliability 0.69 (65 WR with 20+ breaks). Combine reliability 0.64 (91 WR, angle-matched drill halves; 0.68 on random halves).
-- Link: r = 0.03, 95% CI −0.22 to 0.27, n = 65. Highest r possible given reliability ≈ 0.66; corrected r = 0.04.
+- Link: r = 0.03, 95% compatibility interval −0.22 to 0.27, n = 65. Highest r possible given reliability ≈ 0.66; corrected r = 0.04.
 - Drills vs games: drill breaks peak at about 7.5 vs 5.6 yd/s² and turn 87° vs 68° (median).
 
 **Read.** A clean null. Both sides measure something stable, and they do not line up. Combine route drills ask for a different turn than games do.
@@ -57,27 +57,26 @@ Two ideas. For each: a specific question, the variables, an analytical approach,
 
 **Numbers** (idea2/01_ol_passset, 02_poe_combine_link)
 - About 47.9k snaps, 66 OL (29 T, 29 G, 8 C), pressure rate 8.4%.
-- POE split-half reliability 0.66 (passes the same 0.60 gate).
-- Wave drill peak acceleration vs POE: r = −0.35, Holm p = 0.04, n = 66. The other 10 features: confidence intervals cross zero after correction.
-- Checks on the survivor: with the end sprint cut out r = −0.32; the peak lands within 0.6 s of a direction change 94% of the time (median 0.3 s), so it is the push-off out of a redirect; reliability of the wave measure itself 0.57.
+- Split-half reliability: raw rate 0.73, POE 0.65. Raw rate is more stable because the same player keeps getting similar situations; POE still passes the 0.60 gate. The case for POE is that it sharpens the Combine link (wave: −0.35 vs POE, −0.21 vs raw rate).
+- Wave drill peak acceleration vs POE: r = −0.35, 95% compatibility interval −0.55 to −0.12, Holm p = 0.041, n = 66 (rerun 11/3, matches 10/27). No other feature survives Holm.
+- Checks on the survivor: with the end sprint cut out r = −0.32; median lag from a direction change to the peak is 0.3 s (the push-off out of a redirect); 66% of peaks land within 0.6 s of one in the rerun. Reliability of the wave measure itself about 0.52 (first vs second half of the drill).
 
 **Read.** One real lead. More explosive in the wave, less pressure than expected.
 
-**Call (yours to confirm): expand, carefully.** It is one survivor of 11, the feature is only 0.57 reliable, and there is no replication sample yet. Replicate before claiming it.
+**Call (yours to confirm): expand, carefully.** It is one survivor of 11, the feature is only about 0.5 reliable, and there is no replication sample yet. Replicate before claiming it.
 
 ---
 
 ## Technical audit (what I checked, what to know)
-1. **Idea 2's main result had no code in the repo.** The 10/27 forest and wave figures came from a run that never got saved as a notebook. `idea2/02_poe_combine_link.ipynb` now reproduces it end to end, including both figures and the survivor checks. Run it and confirm r = −0.35 before presenting. If it moves, update slide 6.
-2. **Log correction.** idea2/decisions.md said wave peaks land "0.2 to 0.3 s" after a reversal. The notebook measured 94% within 0 to 0.6 s, median 0.3 s. Fixed in the log.
+1. **Idea 2's main result had no code in the repo.** `idea2/02_poe_combine_link.ipynb` now reproduces it end to end. Rerun 11/3: r = −0.35, Holm p = 0.041, same as 10/27.
+2. **Two claims did not reproduce.** "94% of wave peaks within 0.6 s of a reversal" came out 66% in the rerun (detection differs slightly), and wave reliability came out 0.52, not 0.57. The deck uses the rerun numbers and the median lag (0.3 s), which held.
 3. **Expected-pressure model warning.** Snaps with 0 rushers encountered have no pressure, so the logistic model cannot fit that group cleanly (convergence warning). Those snaps get expected ≈ 0 and add ≈ 0 to POE; they only dilute averages. Kept to match the 10/27 test. Cleaner fix for the final version: drop 0-rusher snaps.
-4. **Combine features in idea 2 were not reliability-gated** before the test (unlike idea 1). Only the survivor was checked afterward (0.57). Say this out loud; it is the biggest weakness.
+4. **Combine features in idea 2 were not reliability-gated** before the test (unlike idea 1). Only the survivor was checked afterward (about 0.5). Say this out loud; it is the biggest weakness.
 5. **pressure_allowed is a model output** (most likely NGS pressure probability), so it carries that model's blocker-credit errors. No defenders in the tracking, so rusher quality cannot be adjusted for.
 6. **Idea 1 game breaks** can finish after the throw (37.6% of breaks end after pass forward). The turning-force measure is still valid; just do not describe them as all "before the throw."
-7. **Sample sizes** (65 WR, 66 OL) give CIs of about ±0.25. A null rules out moderate effects, not small ones.
+7. **Sample sizes** (65 WR, 66 OL) give compatibility intervals of about ±0.25. A null rules out moderate effects, not small ones.
 
-## Repo after cleanup
-Run `cleanup_phase2.ps1` from the repo root (it only deletes files; `git checkout` restores any of them).
+## Repo after cleanup (done 11/3)
 
 ```
 00_preprocess.ipynb, 01_preprocess.ipynb   clean tables (run first)
@@ -95,3 +94,6 @@ shared/                      config, io, preprocess, turning, reliability, rever
 Removed: idea1/00_smoothing_check, 01_break_physics, 01_route_phases; idea2/02 to 09 (drill review, drop drill, set style, reversal rework, my earlier 09); shared/break_viewer.py, routes.py; old viewer HTML and check-in figures.
 
 Next, for 11/8: fold each idea's pipeline into one `phase2.ipynb` per idea (as you asked), keeping these modular notebooks for the full repo.
+
+## Deck
+`BDB2027_PhaseII_TwoIdeas.pptx`: cover plus 3 slides per idea, talk track in the speaker notes. Idea 2 figures come from `figures/idea2_*.png`, built from the rerun.
