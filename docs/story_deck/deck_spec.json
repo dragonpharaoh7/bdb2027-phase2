@@ -1,0 +1,186 @@
+{
+ "pills": [
+  "QUESTION",
+  "METHOD",
+  "FINDING"
+ ],
+ "slides": [
+  {
+   "layout": "01 Title",
+   "fields": {
+    "Title": "QUICK FEET, FEWER PRESSURES",
+    "Subtitle": "NFL Big Data Bowl 2027 // Offensive line, Combine to game",
+    "Presenter": "Logan Johnson // M.S. Sports Analytics, IU Indianapolis"
+   }
+  },
+  {
+   "layout": "04 Executive Summary",
+   "eyebrow": "OVERVIEW // SUMMARY",
+   "pill": "QUESTION",
+   "title": "Quicker Push-Off Goes With Less Pressure Allowed",
+   "subhead": "50 offensive linemen, 2023 to 2025 Combine classes, regular-season pass blocking",
+   "footnote": "*NFL Big Data Bowl 2027 Combine and game tracking. Exploratory result, 50 linemen.",
+   "fields": {
+    "Headline Finding": "Linemen who push off harder out of direction changes at the Combine allowed less pressure than expected in games. The link is moderate (r = -0.27) and uncertain, and it is the first line drawn from a Combine drill to pass protection.",
+    "Point Head": [
+     "Two simple measures",
+     "A moderate, honest link",
+     "A lead to test"
+    ],
+    "Point Body": [
+     "Push-off is the peak acceleration after each direction change in the wave drill. Pressure over expected is actual minus predicted pressure per snap.",
+     "r = -0.27 with a 95% interval of -0.51 to -0.02. The quickest third of linemen allowed 1.3 fewer pressure points than the slowest third.",
+     "The sample is small, both measures are noisy, and the wave drill shifts by class. The next class and more seasons are the real test."
+    ]
+   }
+  },
+  {
+   "layout": "06 Content // Stat Row",
+   "eyebrow": "PART TWO // DATA",
+   "pill": "METHOD",
+   "title": "Fifty Linemen Carry the Result",
+   "subhead": "Regular-season pass-blocking snaps matched to Combine wave-drill tracking",
+   "footnote": "*Snaps with pressure inside 1.5 s, no rushers, or a nullifying penalty were dropped",
+   "fields": {
+    "Stat Label": [
+     "LINEMEN, 100+ SNAPS",
+     "SCORED IN WAVE DRILL",
+     "PRESSURE RATE",
+     "POE MODEL AUC"
+    ],
+    "Stat Value": [
+     "65",
+     "50",
+     "9.1%",
+     "0.77"
+    ],
+    "Stat Delta": [
+     {
+      "text": "100+ snaps",
+      "tone": "muted"
+     },
+     {
+      "text": "2+ reversals",
+      "tone": "muted"
+     },
+     {
+      "text": "all snaps",
+      "tone": "muted"
+     },
+     {
+      "text": "held-out players",
+      "tone": "muted"
+     }
+    ],
+    "Stat Qualifier": [
+     "pass-blocking, 2023 to 2025",
+     "classes of 2023, 2024, 2025",
+     "among the 50 scored linemen",
+     "deciles calibrated within 1 pt"
+    ],
+    "Supporting Area": "Expected pressure comes from dropback length, rushers met, position and Combine weight. Every lineman is scored against what the situation predicted, so a long dropback against a blitz is not held against the blocker."
+   }
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "PART THREE // MEASURE",
+   "pill": "METHOD",
+   "title": "Push-Off Is the Burst Out of Each Direction Change",
+   "subhead": "One lineman's wave-drill rep, acceleration over time",
+   "footnote": "*NFL Combine tracking, 5-yard wave drill, Savitzky-Golay smoothing",
+   "img": "story_fig1_pushoff.png",
+   "fields": {
+    "Chart Area": "x",
+    "Insight Label": "WHAT IT SHOWS",
+    "Insight Head": "Pass sets are a string of reversals",
+    "Insight Body": "The wave drill makes a lineman slide, stop and reverse. Push-off is the peak acceleration in the 0.6 seconds after each reversal, averaged over the rep and compared with linemen at the same position.\n\nReliability, by splitting each lineman's reversals in half, is 0.51."
+   }
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "PART FOUR // RESULTS",
+   "pill": "FINDING",
+   "title": "Quickest Third Allowed 1.3 Fewer Pressure Points",
+   "subhead": "Pressure allowed over expected, by third of wave-drill push-off",
+   "footnote": "*50 linemen. Thirds are within position and Combine class. 95% intervals by bootstrap.",
+   "img": "story_fig2_terciles.png",
+   "fields": {
+    "Chart Area": "x",
+    "Insight Label": "WHAT IT SHOWS",
+    "Insight Head": "8.0% against 10.6% raw pressure rate",
+    "Insight Body": "Quickest third: 0.4 points under expected. Slowest third: 0.8 points over. The gap interval is 0.4 to 2.1 points.\n\nThe pre-specified correlation is r = -0.27 (interval -0.51 to -0.02, permutation p = 0.055). Position and weight barely move it."
+   }
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "PART FOUR // RESULTS",
+   "pill": "FINDING",
+   "title": "The Link Shows by Class and Fades Among Teammates",
+   "subhead": "Correlation of push-off with pressure over expected, several views",
+   "footnote": "*Within-class and by-class views were chosen after the class differences were seen",
+   "img": "story_fig3_link_strength.png",
+   "fields": {
+    "Chart Area": "x",
+    "Insight Label": "HOW FAR IT GOES",
+    "Insight Head": "A lead, not a settled finding",
+    "Insight Body": "The wave drill reads lower in each later class with the same 40 speed, so comparing within class is fairer (r = -0.41).\n\nAmong teammates the link is near zero, and the mirror drill shows none. Team and scheme are part of the signal."
+   }
+  },
+  {
+   "layout": "11 Content // Numbered Rows",
+   "eyebrow": "PART FIVE // LIMITATIONS",
+   "pill": "FINDING",
+   "title": "Four Things That Would Change the Answer",
+   "subhead": "Draft wording, for Logan to rewrite",
+   "footnote": "*Details in docs/oline-story-paper.md and docs/oline-work-log.md",
+   "fields": {
+    "Row Head": [
+     "Small sample",
+     "Noisy measures",
+     "Team context",
+     "The drill changed by class"
+    ],
+    "Row Body": [
+     "Fifty linemen carry the main result. Two of the three class-level intervals include zero.",
+     "Split-half reliability is 0.51 for push-off and for pressure over expected. Single linemen cannot be ranked.",
+     "Teams explain 61% of the spread in pressure over expected against 45% by chance. The rusher is not tracked.",
+     "Push-off averages 4.3, 3.5 and 2.8 yd/s2 for the three classes with equal 40 speed. The cause is undocumented."
+    ],
+    "Row Stat": [
+     "n = 50",
+     "0.51",
+     "61%",
+     "shift"
+    ]
+   }
+  },
+  {
+   "layout": "09 Content // Three Cards",
+   "eyebrow": "PART SIX // NEXT STEPS",
+   "pill": "FINDING",
+   "title": "Three Steps Would Turn the Lead Into a Finding",
+   "subhead": "Draft wording, for Logan to rewrite",
+   "footnote": "*Roughly a hundred variants were explored; only the first link was specified in advance",
+   "fields": {
+    "Card Title": [
+     "Confirm the drill",
+     "Replicate",
+     "Add the rusher"
+    ],
+    "Card Body": [
+     "Find out how the wave drill was run in each class. The class shift limits every comparison.",
+     "Test the same link on the next Combine class and on more seasons. Check whether push-off adds anything once draft position is included.",
+     "Match each lineman to the rushers faced, using the defensive linemen who are also tracked."
+    ]
+   }
+  },
+  {
+   "layout": "27 Closing",
+   "title": "THANK YOU",
+   "fields": {
+    "Closing Line": "Questions welcome, and collaborators on the rusher matching and drill protocol are welcome too.",
+    "Contact": "Logan Johnson, IU Indianapolis"
+   }
+  }
+ ]
+}
