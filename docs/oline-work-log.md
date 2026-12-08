@@ -114,3 +114,14 @@ Variant count before this round: about 25. Round 3 adds the counts shown per ite
   - Mirror push-off: +0.021, p 0.54, interval -0.059 to +0.115 (61 players).
   - Arm length: +0.046, p 0.22, interval -0.013 to +0.109 (74 players), wrong direction again.
 - Read: the one-stage model agrees in direction with the class-adjusted two-stage slope and gives a smaller p than the pre-specified two-stage test. That model was chosen after seeing the class shift and the earlier results, about 85 variants have now been looked at, and the wave measure still fails the reliability gate, so this is exploratory support for a lead, not a confirmation. The mirror null and arm-length null are unchanged.
+
+### R3-G. Unit and position level (l_unit_position.py, L_unit_position.json). Variants: about 6. Uses class-centered wave push-off (post hoc choice).
+- Team means (18 teams with 2+ cohort OL): r = -0.39, interval -0.78 to +0.38, p 0.11. Too few teams to say anything.
+- By position: tackles r = -0.41 (interval -0.71 to -0.13, p 0.026, n 29); guards -0.07 (n 27); centers -0.07 (n 8, too few). Tackle-by-push interaction -0.60 pp, p 0.26, so the tackle/guard difference itself is not established. Tackles face the most outside speed rushers, which is a plausible reason to look there, but it was looked at after the fact, so it is a lead only.
+
+### R3-F. Spacing between adjacent linemen (m_spacing.py, M_spacing.json). Pre-spec expectation: null. Variants: 3.
+- Measure: change in lateral gap between adjacent same-team cohort OL from snap to 1.0 s, assigned to both linemen of the pair. 18,720 pair-assignments, 73 linemen, 51 with 30+.
+- Reliability by game halves is high, 0.87, but 68 percent of the variance sits between teams, so this mostly measures the unit and scheme. Teammates share each pair value, which inflates it.
+- Link to wave push-off: r = -0.11 (p 0.48, n 47), null as expected.
+- Link to POE: r = +0.39 (p 0.007, n 47), and +0.40 within team (p 0.008, n 44). Linemen whose gaps open more by 1.0 s allow more pressure. This is an in-play behavior measured during the same snap window as the outcome, so it may be partly a consequence of rushers collapsing the pocket (snaps with pressure at or before 1.5 s are already removed). It is not a Combine link and is not interpreted as causal. It is the one behavior measure that is both reliable and related to POE, so it is worth a mention as a candidate mechanism for a future writeup, flagged exploratory.
+- Variant count after this block: about 95 looked at overall.
