@@ -104,4 +104,5 @@ for lead, tab, feat, ver in [("L1", tabF, "wave_sub|push", "pos"), ("L2", tabF, 
     r = pick_row(tab, feat, ver); R[lead] = dict(feature=feat, version=ver, n=int(r.n), r=float(r.r), p_familywise=float(r.p_familywise))
     print(lead, R[lead])
 R["top_F"] = tabF.head(8).round(4).to_dict("records"); R["top_G"] = tabG.head(5).round(4).to_dict("records")
+pd.DataFrame({"max_abs_r_F": mxF, "max_abs_r_G": mxG}).round(4).to_csv(TAB / "family_null_max.csv", index=False)
 json.dump(R, open(TAB / "family.json", "w"), indent=1, default=float)
