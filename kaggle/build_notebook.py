@@ -306,6 +306,18 @@ display(Markdown(f"**Exploratory, after seeing the class shift.** With the Combi
                  f"({POST['lo']:.2f} to {POST['hi']:.2f}), permutation p = {POST['p_perm']:.3f}. This is above the ceiling implied by the class-centered reliability, so it is treated as a lead for later work and not as a result."))
 """)
 
+
+code(r"""
+# robustness (secondary): does the link survive more snaps, and teammates-only comparison?
+q2 = prim.dropna(subset=["push_c"]).copy(); rows_ = []
+for m_ in [100, 200, 300, 500]:
+    s_ = q2[q2.snaps >= m_]; rows_.append(dict(check=f"{m_}+ snaps", n=len(s_), r=np.corrcoef(s_.push_c, s_.poe_shrunk)[0, 1]))
+tcnt = q2.groupby("team").size(); qt = q2[q2.team.isin(tcnt[tcnt >= 2].index)].copy()
+qt["a"] = qt.push_c - qt.groupby("team").push_c.transform("mean"); qt["b"] = qt.poe_shrunk - qt.groupby("team").poe_shrunk.transform("mean")
+rows_.append(dict(check=f"teammates only ({qt.team.nunique()} teams)", n=len(qt), r=np.corrcoef(qt.a, qt.b)[0, 1]))
+display(pd.DataFrame(rows_).round(2).set_index("check"))
+""")
+
 md(r"""
 ## 4. Results and Interpretation
 
@@ -315,7 +327,8 @@ Read the output above in this order.
 2. **POE is less reliable than raw pressure rate.** Raw pressure rate carries stable team, quarterback and scheme context. POE removes the dropback and rusher part of that context and keeps the rest, which is noisier. Reliability reaches about 0.6 only for linemen with 300 or more snaps (repo analysis).
 3. **POE still predicts held-out pressure slightly better than the raw rate.** The gains in log loss are small, about 0.2 percent of the loss.
 4. **The wave push-off is a weak negative correlate of POE.** The primary test is borderline: the interval nearly excludes zero, the permutation p-value is near 0.05, and the measure does not clear the reliability gate.
-5. **The wave measures change by Combine class.** Mean push-off and entry speed fall from the 2023 to the 2025 class, while 40-yard speed does not. Part of the reliability of any wave measure is the class offset, so wave reliability is lower than it looks.
+5. **The link weakens under robustness checks.** It gets smaller as the sample is restricted to linemen with more snaps, and it is close to zero when only teammates are compared. Team context is a likely part of it.
+6. **The wave measures change by Combine class.** Mean push-off and entry speed fall from the 2023 to the 2025 class, while 40-yard speed does not. Part of the reliability of any wave measure is the class offset, so wave reliability is lower than it looks.
 """)
 
 md(r"""
