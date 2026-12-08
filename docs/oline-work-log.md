@@ -52,3 +52,11 @@ Primary (frozen in Amendment 2, run once): shrunk POE vs mean wave push-off, wit
 
 ## Correction to an earlier log line
 - Setup said a push may be refused (`push_check`). The push of branch `oline-phase3` to origin worked.
+
+## Robustness of the primary link (idea2/phase3/e_robustness.py, E_robustness.json). Secondary, run after the primary; **these weaken the primary**
+- Leave-one-out r ranges from -0.32 to -0.22 (n 50). Dropping the one |z| > 2.5 point gives -0.29. No single lineman carries it.
+- **The association shrinks as POE gets more reliable:** r = -0.27 (100+ snaps, n 50), -0.24 (200+, n 44), -0.15 (300+, n 38), -0.10 (500+, n 29). If the link were real and only attenuated by POE noise, the estimate should grow with snaps. It falls. That pattern is what a noise-driven association looks like.
+- **Team demeaned (teammates only, 36 linemen on 14 teams): r = -0.06.** The association lives between teams, not between teammates. That fits a team or scheme confound as much as it fits a real player trait. n is small, so this cannot rule out a real within-team effect.
+- Position: tackles r = -0.42 (n 23), guards -0.12 (n 22). Centers too few (5). Not a pre-specified split; do not read much into it.
+- Minimum reversals: 3+ gives -0.48 (n 28), 4+ -0.19 (n 7).
+- **Overall read on the OL question, stated plainly:** (1) POE is a valid, calibrated descriptive metric that is slightly better than raw rate at predicting held-out pressure, with modest reliability (about 0.5 at 100 snaps) and sizeable team context; (2) the Combine wave link is a weak, borderline, unreplicated lead (r -0.27, p 0.055) that gets smaller with more snaps and disappears among teammates; (3) the wave drill data change by class in a way that looks like a protocol change, which by itself undermines the Combine side. It is a weak bridge. The honest Kaggle framing is a metric paper with a tested but inconclusive bridge, plus the data-quality finding.

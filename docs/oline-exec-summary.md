@@ -6,8 +6,10 @@
 
 **Three numbers.**
 - Reliability of POE: 0.51 (halves cut by game; 0.66 for raw pressure rate). It reaches about 0.6 only for the 51 linemen with 300 or more snaps.
-- POE vs raw rate on held-out snaps: POE predicts better in 97 of 100 to 200 random splits, by about 0.0004 log loss, which is about 0.2 percent of the loss. A real but small gain.
+- POE vs raw rate on held-out snaps: Shrunk POE predicts better in 97 percent of 200 random splits, by about 0.0004 log loss, which is about 0.2 percent of the loss. A real but small gain.
 - Link to the Combine wave push-off: r = -0.27 (95% interval -0.51 to -0.02, permutation p = 0.055, n = 50). Same direction as the earlier lead, smaller, and not clear of zero. The wave measure itself is below the reliability bar (0.51), and its values shift by Combine class (push-off 4.3, 3.5 and 2.8 yd/s2 for the 2023 to 2025 classes with the same 40 speed).
+
+**Robustness.** The link gets weaker with more snaps (r -0.15 at 300 or more snaps, -0.10 at 500 or more) and is -0.06 when only teammates are compared (36 linemen, 14 teams). That points to team context or noise more than to a player trait.
 
 **What a front office does with it.** Use POE with its interval to compare linemen across offenses. Do not draft on the wave push-off. Ask how the wave drill is run each year before using any of its numbers.
 
