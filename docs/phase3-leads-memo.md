@@ -1,0 +1,29 @@
+# Options memo: what to submit for Phase III (2026-12-08)
+
+## What the requirements actually say
+Sources: `PhaseII .docx.txt` (instructor), `bdb2027-phase3-plan.md` and the Phase II chats (instructor and grader feedback as relayed in them), the Kaggle overview and evaluation text in `knowledge/`.
+
+**Instructor and grader (Phase II, relayed in the chats):** one specific research question, defined variables, a clear analytic approach; the earlier work attempted too much. Accessible code. Further validation of constructed metrics. "Establish a baseline, then find a better way to measure it." Phase II said failing is rewarded if limitations are honest. I could not find the Phase III assignment text in the project files; the point split (Kaggle notebook 60 of 75, executive summary 5, contribution narrative 10 if a group) comes from the plan file and is unverified.
+
+**Kaggle:** pass/fail rule 1 is an explicit link from Combine sensor tracking to regular-season game performance; rule 2 is readable writeup plus a Public notebook. Scoring is football 30% (usable week to week, accounts for football complexity, unique), data science 30% (correct, claims backed by data, appropriate models), writeup 20%, visualization 20%. Judges are team analytics staff and tracking vendors. The overview recommends one small aspect of movement, one position group or one drill, and lists "comparing movement traits across position groups" and "drill translation" as examples. Nothing in the text requires a positive result. It also never says a null is scored well: the football score ("would teams use this") is where a pure null loses points.
+
+Logan's constraint: every option must contain an explicit Combine-to-game link.
+
+## Options
+| Option | Combine-to-game link | Strength of link (this data) | Fit to requirements | Verdict |
+|---|---|---|---|---|
+| A. OL pass-pro as a metric paper with a null bridge (PRs 1 to 5) | Wave and mirror drill vs pressure over expected, plus 40 and NGS score | None established. Best pre-specified r -0.27, p 0.055, n 50; about 130 looks overall; draft capital, not Combine, explains player differences | Link tested and reported, so rule 1 passes. Data science and writeup strong (calibrated metric, reliability, power). Football score weak, nothing a team can use | Fallback |
+| B. OL measurement and validity study | Same links, plus 40 test-retest 0.92 and drill reliability | Drills are not valid proxies for set movement (|r| <= 0.17); wave drill shifted by class | A good "do not take drill data at face value" section; as a headline it has the same football-score problem as A | Use as a section, not the headline |
+| C. DL get-off vs Combine | DL get-off (reliability 0.64) vs forty, 40 acceleration, weight | Forty r +0.41, weight +0.44 (Holm significant); tracking acceleration r -0.30, p 0.096; tracking adds nothing beyond weight | Narrow and football-relevant; the link is real but mostly body size | Good secondary result inside E |
+| D. OL vs DL matchup and mirror-image drills | Wave x DL speed on pressure; pass-rush drill vs get-off | Matchup interaction null (p 0.77, 3,538 snaps); DL drill links |r| <= 0.18; effective samples 40 to 70 | Fails on power and reliability | Do not build |
+| E. Combine 40 peak speed to in-game top speed across five groups, with a trench contrast (this thread) | Tracked 40 peak speed vs p90 of per-play peak speed in regular-season games, all groups, size and stopwatch adjusted | Pooled within-group r 0.36 (0.26 to 0.45); WR 0.58, DL 0.60 (but about 0.02 once weight and position are held), OL 0.12, DB 0.14, TE 0.31 (n 19). Sensor adds little beyond stopwatch and weight (change in R-squared 0.010) | One drill, one movement aspect, five groups, explicit position-group comparison; pre-specified; football use: where the Combine sprint shows up on game days; positive result for WR | Recommended |
+| F. Draft-capital and size confounding story | Not a Combine tracking link | Draft capital predicts pressure (post hoc), Combine does not | Would not satisfy rule 1 on its own and risks "no tracking data" | Mention as a confound only |
+
+## Recommendation
+Submit E as the headline, with C and A and B as one short "where the link stops" section drawn from work already done. Reason: E is the only option with a link that is both clearly non-zero and honestly scoped. It is also narrow, which matches what the judges said they favor, and it uses the instructor's own request to validate constructed metrics (both sides gated on reliability, 40 ICC 0.88 to 0.98, game split-half 0.74 to 0.91).
+
+**How strong the evidence is, in plain terms.** The strongest supported statement is: for wide receivers, a faster Combine 40 peak speed goes with a higher top speed in NFL games (r about 0.55, interval 0.40 to 0.68, n 63), and this survives weight, position and draft-capital controls. For DL the raw link is as large (0.60), but it is explained by body weight (r 0.05 after weight), and by edge versus interior role. For OL and DB there is no detectable link in these samples (OL r 0.12, interval -0.12 to 0.36; DB 0.14), which an n of 60 cannot distinguish from a small true link. The tracked sensor 40 is about as informative as the stopwatch forty (r -0.89 with it), so the claim "tracking adds beyond the stopwatch" is not supported. It is a confirmation and validity result, not a discovery of hidden talent signals.
+
+**Weaknesses I would state in the writeup.** The link is within-construct (sprint speed to game sprint speed), so judges may find it unsurprising; the football-use argument is utilization and position differences, not prediction of outcomes. Game speed depends on role and play calling. Sample is the 2023 to 2025 Combine cohort who played, around 60 per group.
+
+Fallback if Logan prefers a performance-outcome link: C inside E (DL get-off, already analyzed), or A, both stated as honest weak or null bridges.
