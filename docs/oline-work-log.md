@@ -85,3 +85,22 @@ Scripts: idea2/phase3/f_estimators.py (F_estimators.json, F2_classFE_checks.json
 - 12 slides built with the IU Indy Toolbox skill against the template (title, executive summary, sample stats, metric process, 4 figure slides, held vs did not, terms, recommendations, closing). Rendered and checked through LibreOffice; fonts fall back to the sandbox's substitute for Benton Sans/Georgia, so the real look needs a check on Logan's machine.
 - Recommendations slide (layout 23) is deliberately left as placeholder copy: the toolbox rule is that recommendations, implications and limitations are written by Logan. Everything else is derived from computed results.
 - Document properties reset (title, author Logan Johnson, company blank).
+
+## Round 3: different angles (pre-spec: docs/oline-prespec-round3.md, written before the runs)
+Variant count before this round: about 25. Round 3 adds the counts shown per item.
+
+### R3-A. Alternative outcomes (h_outcomes_situations.py, H_outcomes_situations.json). Rule: only outcomes with reliability >= 0.60 get a link test.
+- Reliability (halves by game, Spearman-Brown, 65 OL): binary pressure 0.51; **peak pressure probability 0.68 (0.52 to 0.79)**; early pressure (within 2.5 s) 0.38; sack allowed -0.11; time to pressure among pressured snaps 0.00 (4,042 snaps, 62 per player). `quick_pressure` is not populated for OL, so it was replaced by early pressure (a deviation from the prespec wording, logged here).
+- Only the continuous outcome passes the rule. Link to wave push-off: r = -0.18 (95% interval -0.45 to +0.06, n 50); mirror +0.05 (-0.19 to +0.27, n 53). Weaker than the binary version (-0.27) and not distinguishable from it.
+- Takeaway: the continuous pressure probability is the steadiest OL outcome in the data (0.68 vs 0.51), and it gives the weakest wave link. The sack, early-pressure and time-to-pressure outcomes are too noisy to use at 65 linemen.
+
+### R3-B. Situation splits (variants 4, plus one difference test)
+- Named hypothesis (link stronger on long dropbacks): **not supported.** Wave r = -0.27 on dropbacks of 3.0 s or more (n 48, interval -0.54 to -0.00) vs -0.19 on shorter ones (n 50, -0.37 to +0.04). The within-player long-minus-short POE difference vs push-off is r = -0.25 (-0.52 to +0.01). The direction is as hypothesized but the gap is well inside the noise. Reliability of the split POE is low (0.40 long, 0.16 short), which limits any such comparison. Mirror: +0.19 long, -0.03 short.
+- 2+ rushers: only 1,237 snaps and 3 linemen with 50+ snaps, so that split cannot be analyzed. The rushers variable is almost always 1 (blocker-level 'encountered').
+- Note: 1-rusher POE link is -0.27 (n 50), the same as the primary because 97% of snaps are 1-rusher.
+
+### R3-D. Wide Combine screen (i_wide_screen.py, I_wide_screen.csv/json). 47 features (15 stopwatch/measurement fields plus peak speed/accel/decel/mean speed for 8 OL drills with 80+ OL: wave, 40, three pulls, mirror, drop, screen)
+- Three features have p < 0.05 uncorrected (2.35 expected by chance): wave peak accel (-0.30), NGS final score (-0.29), NGS college production score (-0.27). **None survives Holm (smallest adjusted p 0.71).**
+- Named hypothesis arm length: r = +0.18 (95% interval -0.06 to +0.41, p 0.15), the wrong direction. No evidence that longer arms mean less pressure allowed in this sample.
+- Ridge regression on the full position-centered set, nested alpha, leave-one-out: R2 = -0.04, r = 0.00 (n 65, 44 features). Nothing in the Combine measurements, tracked or not, predicts POE out of sample.
+- Reading: the wave remains the only drill feature that ranks at the top, and it did so already in Phase II, so this screen is not independent of it. The NGS scores are not tracking data and cannot serve as the Kaggle bridge, but their sign is plausible (better college production score, less pressure allowed) and worth a line in Discussion.
