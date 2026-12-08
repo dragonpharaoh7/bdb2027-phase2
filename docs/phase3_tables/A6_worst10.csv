@@ -1,0 +1,11 @@
+nfl_id,display_name,position,snaps,pressure_rate,poe,poe_shrunk,post_sd
+57224,Layden Robinson,G,322,0.1242,0.0297,0.0163,0.0126
+57198,Delmar Glaze,T,1169,0.1206,0.0205,0.017,0.0081
+56572,John Ojukwu,T,204,0.152,0.039,0.017,0.0139
+58226,Donovan Jackson,G,400,0.1225,0.0279,0.0172,0.0117
+57353,Nathan Thomas,T,197,0.132,0.0423,0.0175,0.0141
+58358,Jalen Rivers,G,295,0.1017,0.031,0.0177,0.0123
+55971,Blake Freeland,T,386,0.1347,0.0381,0.0215,0.0122
+57128,J.C. Latham,T,1036,0.1207,0.0271,0.0218,0.0083
+56034,Asim Richards,T,310,0.1355,0.0474,0.0249,0.0126
+58359,Marcus Mbow,T,192,0.1771,0.072,0.0257,0.0145

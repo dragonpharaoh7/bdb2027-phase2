@@ -1,0 +1,21 @@
+{
+ "players_30plus": 51,
+ "reliability_halves": 0.87,
+ "n_split": 45,
+ "link_wave": {
+  "n": 47,
+  "r": -0.11,
+  "p": 0.482
+ },
+ "link_poe": {
+  "n": 47,
+  "r": 0.39,
+  "p": 0.007
+ },
+ "within_team_link_poe": {
+  "n": 44,
+  "r": 0.4,
+  "p": 0.008
+ },
+ "team_share_of_gap_variance": 0.68
+}

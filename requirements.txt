@@ -9,3 +9,7 @@ jupyter
 pyarrow
 kaggle
 python-dotenv
+patsy
+nbformat
+nbconvert
+ipykernel
