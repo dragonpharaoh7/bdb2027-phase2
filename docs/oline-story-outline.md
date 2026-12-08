@@ -8,10 +8,10 @@ Deck: `docs/oline-story-deck.pptx` (IU Indy Toolbox). Spec and post-build script
 4. Measure. One wave rep with push-off peaks marked (figure 1).
 5. Result. Thirds of push-off against pressure over expected (figure 2). 8.0% against 10.6% raw rate.
 6. How far it goes. By class, within class, teammates, mirror drill (figure 3).
-7. Other Combine measures (figure 4). Size, 40 sensor speed and mirror show no link; wave not a size effect; draft pick as context.
-8. Added measure: gap control (figure 5).
-9. Limitations. Small sample, noisy measures, team context, drill changed by class.
-10. Next steps. Confirm the drill, replicate, add the rusher.
+7. Draft route (figure 4). Draft leans on weight and 40 speed; wave push-off is not rewarded; earlier picks allow less pressure.
+8. Wave against everything else (figure 5). Pressure outcomes, set movement, other Combine measures, draft.
+9. Limitations
+10. Next steps
 11. Closing.
 
 Talking point for the "why simple" question: the metric is observed minus expected pressure, and the Combine side is one acceleration peak per direction change.

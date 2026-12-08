@@ -21,16 +21,16 @@
    "subhead": "50 offensive linemen, 2023 to 2025 Combine classes, regular-season pass blocking",
    "footnote": "*NFL Big Data Bowl 2027 Combine and game tracking. Exploratory result, 50 linemen.",
    "fields": {
-    "Headline Finding": "Linemen who push off harder out of direction changes at the Combine allowed less pressure than expected in games (r = -0.27). Size, 40-yard sensor speed and the mirror drill show no link, and size does not explain the wave result.",
+    "Headline Finding": "Linemen who push off harder out of direction changes at the Combine allowed less pressure than expected in games (r = -0.27). The draft rewards weight and 40 speed, which do not link to pressure here, and does not reward wave push-off, which does.",
     "Point Head": [
      "Two simple measures",
      "A moderate, honest link",
-     "One in-game measure added"
+     "Not size, speed or draft slot"
     ],
     "Point Body": [
      "Push-off is the peak acceleration after each direction change in the wave drill. Pressure over expected is actual minus predicted pressure per snap.",
      "r = -0.27 with a 95% interval of -0.51 to -0.02. The quickest third of linemen allowed 1.3 fewer pressure points than the slowest third.",
-     "Gap control goes with pressure (r = +0.40) but the Combine drill does not predict it. The wave link stays a lead to test on more data."
+     "Wave push-off goes with a faster set in games and is unrelated to weight, 40 speed or draft position. The link stays a lead to test on more data."
     ]
    }
   },
@@ -128,32 +128,32 @@
   },
   {
    "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FOUR // RESULTS",
+   "eyebrow": "PART FOUR // DRAFT ROUTE",
    "pill": "FINDING",
-   "title": "Size and Speed Do Not Link; Wave Push-Off Does",
-   "subhead": "Named Combine measures against pressure over expected, same position",
-   "footnote": "*Open dots remove Combine weight. Only the wave test was specified in advance.",
-   "img": "story_fig4_measures.png",
+   "title": "The Draft Leans on Weight and 40 Speed, Not Push-Off",
+   "subhead": "Combine measures against being drafted earlier and against pressure allowed",
+   "footnote": "*Left: 89 linemen with a pick. Right: 65 linemen with 100+ snaps. 95% intervals.",
+   "img": "story_fig4_route.png",
    "fields": {
     "Chart Area": "x",
-    "Insight Label": "WHAT IT SHOWS",
-    "Insight Head": "Not a size effect",
-    "Insight Body": "Weight, height, arm length and a size composite sit near zero. The sensor 40 shows no link, and the mirror drill points the other way.\n\nRemoving weight moves no correlation by more than 0.02. Draft pick correlates +0.40 and is shown as context only."
+    "Insight Label": "THE ROUTE",
+    "Insight Head": "Partial, not a clean chain",
+    "Insight Body": "Earlier picks go with weight (+0.21) and 40 speed (+0.26). Neither links to pressure. Wave push-off, the one that does (+0.27), is not rewarded (+0.09).\n\nEarlier picks also allowed less pressure (+0.36), so draft order carries information these measures lack."
    }
   },
   {
    "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FOUR // ADDED MEASURE",
+   "eyebrow": "PART FOUR // CONTEXT",
    "pill": "FINDING",
-   "title": "Gap Control Links to Pressure but Not to the Drill",
-   "subhead": "Change in the gap to a neighboring lineman from snap to 1.0 s",
-   "footnote": "*48 linemen, 30+ gap snaps. Measured in the same window as the outcome, so it may run backward.",
-   "img": "story_fig5_gap.png",
+   "title": "Wave Push-Off Goes With Fewer Pressures, Faster Sets",
+   "subhead": "Correlation of wave push-off with every other measure built for these linemen",
+   "footnote": "*Pressure outcomes use 65 linemen with 100+ snaps, 50 with a wave score. 95% intervals.",
+   "img": "story_fig5_map.png",
    "fields": {
     "Chart Area": "x",
-    "Insight Label": "WHY THIS MEASURE",
-    "Insight Head": "Reliable and related to pressure",
-    "Insight Body": "Reliability is 0.87. The link holds among teammates (+0.40, 17 teams). Teams hold 73% of the variance.\n\nWave push-off gives -0.21 (interval -0.50 to 0.13) and the mirror drill +0.38, the wrong direction. The chain from Combine to game breaks at the first step."
+    "Insight Label": "WHAT IT SHOWS",
+    "Insight Head": "Quickness, not size or speed",
+    "Insight Body": "Raw pressure rate -0.33, pressure over expected -0.27. In the set, peak speed +0.29 and first-step acceleration +0.23. The mirror drill agrees at +0.25.\n\nNothing with weight, 40 speed or draft position. Intervals for several rows include zero."
    }
   },
   {
@@ -195,12 +195,12 @@
     "Card Title": [
      "Confirm the drill",
      "Replicate",
-     "Rusher and gap control"
+     "Rusher and gap measure"
     ],
     "Card Body": [
      "Find out how the wave drill was run in each class. The class shift limits every comparison.",
      "Test the same link on the next Combine class and on more seasons. Check whether push-off adds anything once draft position is included.",
-     "Match each lineman to the rushers faced, using the defensive linemen who are also tracked. Build the next Combine measure around holding position beside a teammate."
+     "Match each lineman to the rushers faced, using the defensive linemen who are also tracked. Build a Combine measure for holding position beside a teammate."
     ]
    }
   },

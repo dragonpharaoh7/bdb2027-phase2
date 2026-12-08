@@ -1,7 +1,7 @@
 """Broader Combine view and one added in-game measure (gap control) for the OL story.
 Run from repo root after idea2/phase3 scripts a, b (wave and mirror), c:
     PYTHONPATH=. python idea2/story/story_measures.py
-Writes figures/story/story_fig4_measures.png, story_fig5_gap.png and docs/story_numbers2.json.
+Writes figures/story/extra/ (measures and gap control, kept for the log, not in the paper) and docs/story_numbers2.json.
 Everything here is exploratory except the wave link already specified in docs/oline-prespec.md. Seed 2027.
 """
 import json, sys
@@ -94,7 +94,7 @@ ax.plot([], [], "o", color=INK, label="as measured"); ax.plot([], [], "o", mfc="
 ax.legend(frameon=False, loc="lower left", fontsize=9)
 fig.suptitle("Among Combine measures, only wave push-off links to pressure, and size does not explain it", x=0.01, ha="left", fontsize=12.5, fontweight="bold", color=INK)
 fig.text(0.01, 0.005, "Dots: correlation with shrunk POE, bars 95% interval, 65 linemen with 100+ snaps (fewer where a measure is missing). Pressure over expected already accounts for Combine weight. Only the wave planned test was specified in advance. Source: BDB 2027.", fontsize=7, color=MUTED, wrap=True)
-fig.tight_layout(rect=(0, .04, 1, .94)); fig.savefig(FIG / "story_fig4_measures.png", dpi=200); plt.close()
+fig.tight_layout(rect=(0, .04, 1, .94)); fig.savefig(FIG / "extra" / "story_extra_measures.png", dpi=200); plt.close()
 
 # ---- gap control: change in lateral gap between adjacent same-team cohort linemen, snap to 1.0 s ----
 w = pd.read_parquet(CLEAN / "ol_passset_window.parquet", columns=["game_id", "play_id", "nfl_id", "x", "y", "t", "glitch_track"]); w = w[~w.glitch_track]
@@ -142,6 +142,6 @@ ax.set_ylabel("Pressure allowed over expected\n(percentage points)")
 ax.set_title(f"Linemen whose gaps open allow more pressure (r = {g1['r']:+.2f})", loc="left")
 ax.text(0.03, 0.96, f"Wave push-off does not clearly predict this gap measure\n(r = {gn['gap_vs_wave_push']['r']:+.2f}, interval {gn['gap_vs_wave_push']['lo']:+.2f} to {gn['gap_vs_wave_push']['hi']:+.2f}).", transform=ax.transAxes, va="top", color=MUTED, fontsize=9.5)
 fig.text(0.01, 0.005, f"{g1['n']} linemen with 30+ gap snaps. 95% interval {g1['lo']:.2f} to {g1['hi']:.2f}. Gap reliability by game halves {rel:.2f}; teams hold {gn['team_share_of_gap_variance']*100:.0f}% of the variance. Measured inside the same window as the outcome. Source: BDB 2027 game tracking.", fontsize=7, color=MUTED, wrap=True)
-fig.tight_layout(rect=(0, .04, 1, 1)); fig.savefig(FIG / "story_fig5_gap.png", dpi=200); plt.close()
+fig.tight_layout(rect=(0, .04, 1, 1)); fig.savefig(FIG / "extra" / "story_extra_gap.png", dpi=200); plt.close()
 print(json.dumps({"gap": gn, "wave_given_draft_pick": N["wave_given_draft_pick"], "wave_cc_given_draft_pick": N["wave_cc_given_draft_pick"]}, indent=1, default=float))
 for r_ in rows: print(r_["label"], {k_: (None if v is None else (v["n"], round(v["r"], 2), round(v["lo"], 2), round(v["hi"], 2))) for k_, v in r_.items() if k_ in ("poe", "rate", "poe_adj")})
