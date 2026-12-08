@@ -14,7 +14,8 @@ PROM = float(os.environ.get("PROM", "0.0"))   # min prominence of a speed trough
 TAG = os.environ.get("TAG", "")
 
 c = pd.read_parquet(CLEAN / "combine_tracking.parquet")
-w = c[c.drill_name.eq("FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE") & c.entity_type.eq("PLAYER") & ~c.glitch_track].copy()
+DRILL = os.environ.get("DRILL", "FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE")
+w = c[c.drill_name.eq(DRILL) & c.entity_type.eq("PLAYER") & ~c.glitch_track].copy()
 w["time"] = pd.to_datetime(w.time); w = w.sort_values(["event_id", "time"])
 w["t"] = (w.time - w.groupby("event_id").time.transform("first")).dt.total_seconds().round(1)
 players = pd.read_parquet(PQ / "nfl-big-data-bowl-2027__players.parquet", columns=["nfl_id", "nfl_position", "display_name"]).set_index("nfl_id")

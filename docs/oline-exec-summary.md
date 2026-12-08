@@ -11,6 +11,8 @@
 
 **Robustness.** The link gets weaker with more snaps (r -0.15 at 300 or more snaps, -0.10 at 500 or more) and is -0.06 when only teammates are compared (36 linemen, 14 teams). That points to team context or noise more than to a player trait.
 
+**Mirror drill and class-adjusted model.** The mirror drill push-off is reliable (0.70) and stable across classes, and shows no link to POE (r +0.11, interval -0.13 to +0.34). The wave link strengthens in a model with Combine-class fixed effects (slope -0.8 points of POE per yd/s2, p about 0.004), but that model was chosen after seeing the class shift and about 25 variants were tried, so it is a lead for a new sample.
+
 **What a front office does with it.** Use POE with its interval to compare linemen across offenses. Do not draft on the wave push-off. Ask how the wave drill is run each year before using any of its numbers.
 
 **One limitation.** Rushers are not tracked. Teams explain more of the spread in POE than chance would (61 percent vs 45 percent), so part of POE is the offense and the opponents faced, not the lineman.

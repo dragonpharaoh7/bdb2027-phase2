@@ -1,0 +1,59 @@
+{
+ "prominence": 0.0,
+ "reps": 121,
+ "subreps": 276,
+ "players": 121,
+ "subreps_per_player_median": 2.0,
+ "push_t_after_trough_median": 0.2999999999999998,
+ "share_phase2_peak_in_runout": 0.1322314049586777,
+ "push_entry_slope": 0.5699120353619962,
+ "push_entry_r2_partial": 0.20029050750001398,
+ "rel": {
+  "push|halves": {
+   "n": 103,
+   "r": 0.5348164138611781,
+   "rel": 0.6969125545324686
+  },
+  "push|same_type_alt": {
+   "n": 44,
+   "r": 0.5387822472105452,
+   "rel": 0.7002709424120694
+  },
+  "brake|halves": {
+   "n": 103,
+   "r": 0.20497059160212833,
+   "rel": 0.3402084549293432
+  },
+  "brake|same_type_alt": {
+   "n": 44,
+   "r": 0.31269430349856736,
+   "rel": 0.4764160287207472
+  },
+  "push|icc": {
+   "icc_single": 0.4570595389092411,
+   "rel_mean": 0.6575565692277824
+  },
+  "brake|icc": {
+   "icc_single": 0.06791427107218805,
+   "rel_mean": 0.14251355126718843
+  },
+  "push_adj|halves": {
+   "n": 103,
+   "r": 0.24530904582152796,
+   "rel": 0.39397296059902637
+  },
+  "push_yreversal|halves": {
+   "n": 121,
+   "r": 0.6033439035325385,
+   "rel": 0.7526069762116935,
+   "reversals": 512
+  },
+  "whole_shuffle_peak_accel|halves": {
+   "n": 121,
+   "r": 0.5713813406510809,
+   "rel": 0.7272344730965645
+  }
+ },
+ "n_players_score": 121,
+ "n_players_3plus": 42
+}

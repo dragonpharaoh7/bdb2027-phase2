@@ -1,0 +1,58 @@
+{
+ "simpkins_in_repo_sample": false,
+ "simpkins_wave": {
+  "n_sub": 3,
+  "push_c": -1.8345721153558079,
+  "poe_raw": 0.055840142133337045,
+  "snaps": 99,
+  "position": "G"
+ },
+ "eiv_position_centered": {
+  "rho_mle": -0.6399999999999999,
+  "prof_lo": -0.95,
+  "prof_hi": -0.07999999999999996,
+  "post_median": -0.58,
+  "post_lo": -0.9199999999999999,
+  "post_hi": -0.039999999999999925,
+  "p_rho_neg": 0.981325005553771
+ },
+ "eiv_class_centered_posthoc": {
+  "rho_mle": -0.95,
+  "prof_lo": -0.95,
+  "prof_hi": -0.4799999999999999,
+  "post_median": -0.7899999999999999,
+  "post_lo": -0.95,
+  "post_hi": -0.07999999999999996,
+  "p_rho_neg": 0.9787076509706744
+ },
+ "naive_r": -0.2972326112107346,
+ "n": 50,
+ "regressions": {
+  "ols_class_pos_weight_team_cluster": {
+   "coef_pp_per_unit": -0.8182498137380556,
+   "p": 0.003955440002114943,
+   "ci": [
+    -1.3747767446055013,
+    -0.26172288287060985
+   ]
+  },
+  "mixed_team_intercept": {
+   "coef_pp_per_unit": -0.8216003903433257,
+   "p": 0.0017728904282857795,
+   "team_var_share": 0.11527966793957498
+  },
+  "ols_plain_pp_per_unit": -0.41498109064398603,
+  "team_cluster_bootstrap_r": {
+   "r": -0.2709015609115999,
+   "lo": -0.5235048890199486,
+   "hi": -0.05521117320899967,
+   "teams": 28
+  }
+ },
+ "eb_push_vs_shrunk_poe": {
+  "n": 50,
+  "r": -0.28710922894077034,
+  "tau_push": 0.690746363619505,
+  "mean_weight": 0.49012307474445505
+ }
+}
