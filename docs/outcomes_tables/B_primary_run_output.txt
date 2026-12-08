@@ -1,0 +1,7 @@
+Laplace {'beta': np.float64(-0.02969974416815124), 'se': np.float64(0.03501023621662604), 'lo': np.float64(-0.09831980715273828), 'hi': np.float64(0.03892031881643579), 'tau': [np.float64(0.20183479910012678), np.float64(0.12994863595808312), np.float64(0.15557667926404717)], 'n_players': 89, 'n_snaps': 46364}
+flat {'beta': np.float64(-0.015727155876397565), 'se': np.float64(0.03218204173422011)}
+Initializing NUTS using jitter+adapt_diag...
+Multiprocess sampling (4 chains in 4 jobs)
+NUTS: [beta, tau_p, tau_o, tau_d, zp, zo, zd]
+Sampling 4 chains for 1_000 tune and 1_000 draw iterations (4_000 + 4_000 draws total) took 1186 seconds.
+Bayes {'mean': -0.031009435139117143, 'sd': 0.03751854281581548, 'lo': -0.10746058606485637, 'hi': 0.04196589412486898, 'p_neg': 0.80075, 'tau_mean': {'tau_p': 0.2226042869271593, 'tau_o': 0.14581192854743993, 'tau_d': 0.16086937414836228}, 'rhat_max': 1.0023584484839396, 'rhat_beta': 1.002555302961749}

@@ -1,0 +1,32 @@
+{
+ "Y1_pressure": {
+  "mean_gain_combine_vs_flat": -1.1823822176179472e-05,
+  "share_combine_wins": 0.475,
+  "lo": -0.0001198296199572818,
+  "hi": 3.2501379705732195e-05,
+  "mean_gain_flat_vs_noplayer": 0.0004599577097351319,
+  "share_flat_wins": 1.0,
+  "ll_noplayer": 0.25267854073762885
+ },
+ "Y3_fast": {
+  "mean_gain_combine_vs_flat": -1.1252672098885155e-05,
+  "share_combine_wins": 0.205,
+  "lo": -4.692572479105886e-05,
+  "hi": 1.1621848520677193e-05,
+  "mean_gain_flat_vs_noplayer": 0.0002486997608571923,
+  "share_flat_wins": 0.965,
+  "ll_noplayer": 0.12936235242950034
+ },
+ "Y1_pressure_loo_r2_vs_position_mean": {
+  "combine_size_ngs_pos": -0.020773150230431137,
+  "ngs_only": -0.008250083565944477,
+  "size_only": -0.011152039660175861,
+  "draft_pick_benchmark": 0.21947733762131671
+ },
+ "Y3_fast_loo_r2_vs_position_mean": {
+  "combine_size_ngs_pos": 0.029240008953135277,
+  "ngs_only": 0.01885766475312034,
+  "size_only": 0.03630481395897278,
+  "draft_pick_benchmark": 0.11972309903681744
+ }
+}

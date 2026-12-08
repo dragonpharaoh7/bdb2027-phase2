@@ -1,0 +1,11 @@
+outcome,controls,n_players,n_snaps,beta,se,z,p,ngs_beta,ngs_se
+Y1_pressure,none,83,45459,0.1237,0.034,3.6407,0.0003,,
+Y1_pressure,z_ngs_athleticism_score,83,45459,0.1227,0.0346,3.546,0.0004,-0.0052,0.0353
+Y2_peakprob,none,83,45459,0.0578,0.0178,3.2552,0.0011,,
+Y2_peakprob,z_ngs_athleticism_score,83,45459,0.0561,0.018,3.1157,0.0018,-0.0113,0.0184
+Y3_fast,none,83,45459,0.177,0.0465,3.8039,0.0001,,
+Y3_fast,z_ngs_athleticism_score,83,45459,0.1757,0.0474,3.7067,0.0002,-0.0063,0.0486
+Y4_late,none,83,45459,0.0588,0.0348,1.69,0.091,,
+Y4_late,z_ngs_athleticism_score,83,45459,0.0583,0.0355,1.6401,0.101,-0.003,0.0357
+Y6_hurry,none,83,45459,0.1238,0.0337,3.6722,0.0002,,
+Y6_hurry,z_ngs_athleticism_score,83,45459,0.1236,0.0344,3.5907,0.0003,-0.0011,0.0348
