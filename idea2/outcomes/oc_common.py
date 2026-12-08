@@ -120,7 +120,7 @@ class GLMM:
         self.lml = ll - 0.5 * np.sum(D[self.p:] * u ** 2) - 0.5 * logtau - 0.5 * logdet
         return self
 
-    def optimize(self, tau0=None, sigma0=1.0):
+    def optimize(self, tau0=None, sigma0=1.0, maxiter=60):
         """Maximize the Laplace marginal likelihood over log-SDs (and log sigma if Gaussian). Multi-start L-BFGS-B
         (a first Nelder-Mead version stalled at the boundary for Y2, see docs/oline-outcomes-log.md)."""
         k = len(self.groups); gauss = self.fam == "gauss"
@@ -134,7 +134,7 @@ class GLMM:
         for st in starts:
             x0 = np.log(np.r_[st, [sigma0] if gauss else []]); state["th"] = None
             bnds = [(-7, 1.5)] * k + ([(-3, 3)] if gauss else [])
-            r = minimize(nll, x0, method="L-BFGS-B", bounds=bnds, options=dict(maxiter=60, ftol=1e-9, eps=1e-3))
+            r = minimize(nll, x0, method="L-BFGS-B", bounds=bnds, options=dict(maxiter=maxiter, ftol=1e-9, eps=1e-3))
             if best is None or r.fun < best.fun: best = r
         t = np.exp(best.x[:k]); s = np.exp(best.x[k]) if gauss else 1.0
         self.fit(t, s, None); return self
@@ -168,7 +168,10 @@ def fit_one(f, outcome, feats, groups=G3, context=CONTEXT, tau=None, extra_cols=
     X, names = design(d, list(feats) + list(extra_cols), context)
     fam = OUTCOMES.get(outcome, "binary")
     m = GLMM(X, d[outcome], d, groups, fam, names)
-    if tau is None: m.optimize()
+    if tau is None:
+        w = warm_start(outcome) if list(groups) == G3 else None
+        if w is not None: m.optimize(tau0=w[0], sigma0=w[1], maxiter=12)   # warm start from the null-model SDs (A_context.json)
+        else: m.optimize()
     else: m.fit(np.asarray(tau), 1.0)
     out = dict(outcome=outcome, n_players=int(d.nfl_id.nunique()), n_snaps=len(d), tau=list(map(float, m.tau)))
     for c in list(feats) + list(extra_cols):
@@ -197,3 +200,12 @@ def add_composites(f):
     if sp_.corr(S.a) < 0: sp_ = -sp_
     f["z_pc_size"] = f.nfl_id.map((sz - sz.mean()) / sz.std()); f["z_pc_speed"] = f.nfl_id.map((sp_ - sp_.mean()) / sp_.std())
     return f, dict(size_var_share=float(pc.explained_variance_ratio_[0]), speed_var_share=float(pc2.explained_variance_ratio_[0]), speed_n_players=int(len(sp_)))
+
+
+def warm_start(outcome):
+    import json
+    p = OT / "A_context.json"
+    if not p.exists(): return None
+    for r in json.load(open(p))["variance_components"]:
+        if r["o"] == outcome and len(r["groups"]) == 3: return np.maximum(r["tau"], 0.02), r["sigma"]
+    return None

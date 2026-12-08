@@ -21,7 +21,7 @@ fig, ax = plt.subplots(figsize=(8, 4)); w = 0.26
 for j, (k, c, n) in enumerate([(0, IU_RED, "Player"), (1, MUTED, "Offense team-season"), (2, INK, "Defense team-season")]):
     ax.bar(np.arange(len(A)) + (j - 1) * w, [r["tau"][k] for r in A], w, color=c, label=n)
 ax.set_xticks(range(len(A))); ax.set_xticklabels([lab[r["o"]] for r in A]); ax.set_ylabel("SD of random effect (model scale)")
-ax.legend(frameon=False, fontsize=9); ax.set_title("Where the variation sits: players matter for fast pressure, not for sacks or peak probability", loc="left", fontsize=10.5)
+ax.legend(frameon=False, fontsize=9); ax.set_title("Players carry real variance for fast pressure and hurries; sacks vary by team and defense, not by player", loc="left", fontsize=10.5)
 fig.tight_layout(); fig.savefig(OF / "fig_o2_variance_components.png", dpi=170); plt.close(fig)
 # fig 3: stability of the primary and speed composite by season / experience
 E = pd.read_csv(OT / "E_stability.csv"); E = E[E.outcome.isin(["Y1_pressure", "Y3_fast"])]
