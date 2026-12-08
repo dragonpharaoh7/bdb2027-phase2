@@ -27,7 +27,7 @@ SEED = 2027
 IU_RED, INK, MUTED, RULE = "#990000", "#0E1825", "#75838F", "#E2E7E9"
 
 # Frozen expected-pressure specification (see docs/oline-prespec.md)
-EXP_FORM = "y ~ bs(dropback_duration, df=4) + rush + nfl_position + combine_weight"
+EXP_FORM = "y ~ bs(dbc, df=4, lower_bound=0, upper_bound=6) + rush + nfl_position + combine_weight"
 
 
 def load_snaps(drop_zero_rush: bool = True) -> pd.DataFrame:
@@ -40,6 +40,7 @@ def load_snaps(drop_zero_rush: bool = True) -> pd.DataFrame:
     f = f.merge(pp, on=KEYS, how="left")
     f = f[~(f["time_to_pressure_allowed"] <= 1.5)].copy()
     f["y"] = f["pressure_allowed"].astype(int)
+    f["dbc"] = f["dropback_duration"].clip(upper=6.0)   # dropbacks over 6 s are rare; cap for the spline
     f["rush"] = f["pass_rushers_encountered"].clip(upper=2).astype(int).astype(str)
     if drop_zero_rush:
         f = f[f["rush"] != "0"].copy()
