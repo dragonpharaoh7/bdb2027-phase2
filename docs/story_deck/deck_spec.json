@@ -8,8 +8,8 @@
   {
    "layout": "01 Title",
    "fields": {
-    "Title": "QUICK FEET, FEWER PRESSURES",
-    "Subtitle": "NFL Big Data Bowl 2027 // Offensive line, Combine to game",
+    "Title": "PUSH AND BRAKE",
+    "Subtitle": "NFL Big Data Bowl 2027 // Offensive line, Combine wave drill to pass protection",
     "Presenter": "Logan Johnson // M.S. Sports Analytics, IU Indianapolis"
    }
   },
@@ -17,20 +17,20 @@
    "layout": "04 Executive Summary",
    "eyebrow": "OVERVIEW // SUMMARY",
    "pill": "QUESTION",
-   "title": "Quicker Push-Off Goes With Less Pressure Allowed",
+   "title": "Push and Brake Go With Less Pressure Allowed",
    "subhead": "50 offensive linemen, 2023 to 2025 Combine classes, regular-season pass blocking",
    "footnote": "*NFL Big Data Bowl 2027 Combine and game tracking. Exploratory result, 50 linemen.",
    "fields": {
-    "Headline Finding": "Linemen who push off harder out of direction changes at the Combine allowed less pressure than expected in games (r = -0.27). The draft rewards weight and 40 speed, which do not link to pressure here, and does not reward wave push-off, which does.",
+    "Headline Finding": "Linemen who push off and stop harder in the Combine wave drill allowed less pressure than expected in games. Push is stronger (r = +0.44 within class), Brake its partner (+0.34). Size, 40 speed and draft slot do not link.",
     "Point Head": [
-     "Two simple measures",
-     "A moderate, honest link",
-     "Not size, speed or draft slot"
+     "Two plain scores",
+     "Moderate, honest links",
+     "One idea measured twice"
     ],
     "Point Body": [
-     "Push-off is the peak acceleration after each direction change in the wave drill. Pressure over expected is actual minus predicted pressure per snap.",
-     "r = -0.27 with a 95% interval of -0.51 to -0.02. The quickest third of linemen allowed 1.3 fewer pressure points than the slowest third.",
-     "Wave push-off goes with a faster set in games and is unrelated to weight, 40 speed or draft position. The link stays a lead to test on more data."
+     "Push is the peak acceleration out of each direction change in the wave drill. Brake is the hardest deceleration into it. Pressure over expected is actual minus predicted pressure.",
+     "Planned link: r = -0.27 (interval -0.51 to -0.02). Within class: Push +0.44, Brake +0.34. Predicting a class from the other two, Push explains 18% of the variance, Brake 7%.",
+     "Brake adds little beyond Push, and the other Combine measures tested showed nothing. Both stay leads to test on more data."
     ]
    }
   },
@@ -143,17 +143,32 @@
   },
   {
    "layout": "14 Content // Chart + Insight",
+   "eyebrow": "PART FOUR // SECOND SCORE",
+   "pill": "FINDING",
+   "title": "Brake Joins Push; Other Measures Do Not",
+   "subhead": "Pressure avoided over expected against each Combine measure tested as a second score",
+   "footnote": "*Candidates listed before outcomes were checked; Brake chosen after. 50 linemen with wave scores, 53 for mirror, 52 for 40.",
+   "img": "story_fig6_pair.png",
+   "fields": {
+    "Chart Area": "x",
+    "Insight Label": "THE PAIR",
+    "Insight Head": "Go and stop, same drill",
+    "Insight Body": "Brake +0.34 (0.08 to 0.56), Push +0.44 (0.22 to 0.63). The 2023 class shows no Brake link (0.00), 2024 and 2025 do.\n\nBundles of several measures did worse than Push alone. The mirror-drill stop points the other way."
+   }
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
    "eyebrow": "PART FOUR // CONTEXT",
    "pill": "FINDING",
-   "title": "Wave Push-Off Goes With Fewer Pressures, Faster Sets",
+   "title": "Wave Push-Off Goes With Fewer Pressures",
    "subhead": "Correlation of wave push-off with every other measure built for these linemen",
    "footnote": "*Pressure outcomes use 65 linemen with 100+ snaps, 50 with a wave score. 95% intervals.",
    "img": "story_fig5_map.png",
    "fields": {
     "Chart Area": "x",
     "Insight Label": "WHAT IT SHOWS",
-    "Insight Head": "Quickness, not size or speed",
-    "Insight Body": "Raw pressure rate -0.33, pressure over expected -0.27. In the set, peak speed +0.29 and first-step acceleration +0.23. The mirror drill agrees at +0.25.\n\nNothing with weight, 40 speed or draft position. Intervals for several rows include zero."
+    "Insight Head": "Not size, speed or draft slot",
+    "Insight Body": "Raw pressure rate -0.33, pressure over expected -0.27. In the set, peak speed is +0.29 mixing classes but +0.13 within class, so it is not counted.\n\nNothing with weight, 40 speed or draft position. Intervals for several rows include zero."
    }
   },
   {

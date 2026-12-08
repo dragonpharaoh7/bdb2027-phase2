@@ -20,6 +20,9 @@ L = pd.read_parquet(OUT / "link_table.parquet")
 S2 = json.load(open(ROOT / "docs" / "story_numbers2.json")); S3 = json.load(open(ROOT / "docs" / "story_numbers3.json"))
 W = pd.read_parquet(OUT / "wave_player_scores.parquet")
 push = W.push_c.where(W.n_sub >= 2)
+cls = L.draft_year.reindex(push.index)
+cls = cls.fillna(pd.read_parquet(PQ / "nfl-big-data-bowl-2027__players.parquet").set_index("nfl_id").draft_year.reindex(push.index))
+push_cc = push - push.groupby(cls).transform("mean")
 
 def rci(x, y):
     d = pd.concat([x, y], axis=1).dropna(); r = d.corr().iloc[0, 1]; lo, hi = fisher_ci(r, len(d)); return dict(n=len(d), r=float(r), lo=float(lo), hi=float(hi))
@@ -52,7 +55,7 @@ zz = ol[["combine_weight", "combine_height", "arm_length"]]; ol["sizecomp"] = (z
 ol["capital"] = -np.log(ol.draft_overall_pick)
 
 rows = []
-def add(lab, grp, y): rows.append(dict(label=lab, group=grp, **rci(push, y)))
+def add(lab, grp, y): rows.append(dict(label=lab, group=grp, **rci(push, y), cc=rci(push_cc, y)))
 add("Pressure allowed over expected", "Pressure outcomes", P.poe)
 add("Raw pressure rate", "Pressure outcomes", P.rate)
 add("Peak pressure probability over expected", "Pressure outcomes", P.ppoe)
@@ -60,7 +63,7 @@ add("Sack rate", "Pressure outcomes", P.sack)
 add("Retreat depth in the set", "In-game set movement", mv.retreat)
 add("First-step acceleration in the set", "In-game set movement", mv.accel05)
 add("Peak speed in the set", "In-game set movement", mv.speed)
-g = S2["gap"]["gap_vs_wave_push"]; rows.append(dict(label="Gap control", group="In-game set movement", **g))
+g = S2["gap"]["gap_vs_wave_push"]; rows.append(dict(label="Gap control", group="In-game set movement", **g, cc=S2["gap"]["gap_vs_wave_push_within_class"]))
 add("Mirror drill push-off", "Other Combine measures", ol.mirror)
 add("40-yard peak speed", "Other Combine measures", ol.f_speed)
 add("40-yard peak acceleration", "Other Combine measures", ol.f_accel)
@@ -79,6 +82,7 @@ top = max(ypos); cm = {"Pressure outcomes": IU_RED, "In-game set movement": INK,
 for r_, yy in zip(rows, ypos):
     col = cm[r_["group"]]; yy = top - yy
     ax.plot([r_["lo"], r_["hi"]], [yy, yy], color=col, lw=2.2); ax.plot(r_["r"], yy, "o", color=col, ms=9, zorder=3)
+    ax.plot(r_["cc"]["r"], yy - .27, "o", mfc="white", mec=col, mew=1.6, ms=7, zorder=3)
     ax.text(0.97, yy, f"n {r_['n']}", ha="right", va="center", color=MUTED, fontsize=8.5)
 ax.set_yticks([top - yy for yy in ypos], [r_["label"] for r_ in rows], fontsize=9.5)
 seen = set()
@@ -86,7 +90,9 @@ for r_, yy in zip(rows, ypos):
     if r_["group"] not in seen:
         seen.add(r_["group"]); ax.text(-0.97, top - yy + .62, r_["group"].upper(), fontsize=8, color=cm[r_["group"]], fontweight="bold")
 ax.axvline(0, color=INK, lw=1); ax.set_xlim(-1, 1); ax.set_ylim(-.8, top + 1.1)
+ax.plot([], [], "o", color=INK, label="as measured, same position"); ax.plot([], [], "o", mfc="white", mec=INK, mew=1.6, label="within Combine class")
+ax.legend(frameon=False, loc="upper right", fontsize=9, bbox_to_anchor=(0.86, 0.98))
 ax.set_xlabel("Correlation with wave push-off, same position")
-fig.suptitle("Wave push-off goes with fewer pressures and faster sets, not with size or draft slot", x=0.01, ha="left", fontsize=12.5, fontweight="bold", color=INK)
-fig.text(0.01, 0.005, "Dots are correlations with position-centered wave push-off, bars 95% intervals. Pressure outcomes: 65 linemen with 100+ snaps (50 with a wave score). Source: BDB 2027.", fontsize=7, color=MUTED)
+fig.suptitle("Wave push-off goes with fewer pressures, and not with size, 40 speed or draft slot", x=0.01, ha="left", fontsize=12.5, fontweight="bold", color=INK)
+fig.text(0.01, 0.005, "Dots are correlations with position-centered wave push-off, bars 95% intervals. Open dots compare linemen within their Combine class. Pressure outcomes: 65 linemen with 100+ snaps (50 with a wave score). Source: BDB 2027.", fontsize=7, color=MUTED)
 fig.tight_layout(rect=(0, .03, 1, .94)); fig.savefig(FIG / "story_fig5_map.png", dpi=200); plt.close()

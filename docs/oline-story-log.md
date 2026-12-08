@@ -56,3 +56,18 @@ Sources: `idea2/story/story_measures.py` (named measures against POE, gap contro
 - Team variance: Logan says it is expected for a unit; the paper states it in one matter-of-fact line (61% against 45% by chance) and does not list it as a weakness. The teammates-only result (-0.02) stays in limitations as a result.
 - Multiplicity: nine Combine measures, eight draft links, sixteen wave-map rows, five gap links, uncorrected. The paper keeps one sentence.
 - Paper is about 1,760 words including title and comment, under the 2,000 cap. Five figures, no tables.
+
+
+## 9. Second metric (Brake), final package (2026-12-08)
+
+Logan asked for a second adjacent metric next to the wave push-off, not a catchy composite. Earlier in this round a named composite (wave + mirror + 40 acceleration, and a five-measure version, plus ridge weights learned on two classes) was tested and did not beat wave push-off alone (pressure avoided over expected, pooled r: wave +0.44, three-measure +0.11, five-measure +0.17, ridge +0.14; leave-one-class-out R2 wave +0.18, three-measure -0.14). That test stays in `idea2/story/story_quickset.py` and `docs/story_numbers5.json`, and is one sentence in the paper.
+
+`idea2/story/story_pair.py` (docs/story_numbers6.json). Candidates listed in the file header before outcomes: wave hard stop (Brake), mirror hard stop, mirror push-off, 40 peak speed, 40 peak acceleration. Position-centered, z within Combine class, bootstrap 95% intervals, leave-one-class-out linear R2.
+
+Pressure avoided over expected (n): Push +0.44 (0.22 to 0.63, 50; LOCO R2 +0.18; by class +0.35/+0.61/+0.35), Brake +0.34 (0.08 to 0.56, 50; R2 +0.07; by class 0.00/+0.59/+0.35), mirror stop -0.26 (53), mirror push-off -0.12, 40 speed +0.06, 40 acceleration -0.01. Raw rate: Push +0.33, Brake +0.29. Set peak speed within class: nothing for any candidate (Push +0.08, Brake +0.10).
+
+Caveats. Brake was chosen as the second score after seeing results (second-best candidate, natural partner of Push). Brake and Push correlate at 0.80 (Push with the mirror stop 0.24, Push with 40 acceleration 0.17), so the pair is mostly one idea. The mean of the pair (+0.41) does not beat Push alone. Brake is zero in the 2023 class. Within-class z-scoring was chosen after the class shift was seen.
+
+Correction: the earlier claim that wave push-off goes with a faster set in games holds only when classes are mixed (+0.29); within class it is +0.13 with an interval including zero. Removed from the paper summary and the deck.
+
+Not done: the Kaggle notebook was rebuilt with a Brake cell but could not be executed here (no competition CSVs in the container), so it is untested. Notebook still does not contain the draft-route and map figures.

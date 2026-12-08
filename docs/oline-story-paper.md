@@ -1,10 +1,10 @@
 <!-- Draft for Logan to rewrite in his own voice. Numbers come from docs/story_numbers*.json and docs/phase3_tables/. -->
 
-# Quick Feet at the Combine, Fewer Pressures on Sunday: Linking the Wave Drill to Pass Protection
+# Push and Brake: Two Combine Wave-Drill Scores and Pass Protection
 
 ## Summary
 
-Offensive linemen who push off harder in the Combine wave drill allowed less pressure than expected in their NFL pass-blocking snaps. The link is moderate and uncertain, and it is the first direct line I can draw from a Combine tracking drill to regular-season pass protection. The draft rewards weight and 40-yard speed, which do not link to pressure here, and it does not reward wave push-off, which does. Wave push-off also goes with a faster set in games and is unrelated to size, 40 speed or draft slot. I treat the wave link as a lead worth testing on more data.
+Two simple scores from the Combine wave drill go with pass protection in the NFL. The Push score is how hard a lineman accelerates out of each direction change. The Brake score is how hard the lineman decelerates into it. Linemen with higher scores allowed less pressure than expected in their NFL pass-blocking snaps. The links are moderate and uncertain, and they are the first direct line I can draw from Combine tracking to regular-season pass protection. The two scores overlap heavily (r = 0.80), so they read as one idea measured twice more than two separate findings. The draft rewards weight and 40-yard speed, which do not link to pressure here, and it does not reward wave push-off, which does. I treat both scores as leads worth testing on more data.
 
 ## Motivation
 
@@ -12,7 +12,7 @@ A pass blocker spends each snap reacting to a rusher. The blocker sets, slides, 
 
 Pressure allowed is the usual game measure for a lineman, but it depends on the situation. A lineman who faces a 4.5-second dropback against a blitz is not comparable to one who faces a 2.2-second quick throw. The measure here asks how much more or less pressure a lineman allowed than the situation predicted.
 
-A brief literature search found work on stopwatch drills and college grades and none on sensor-based Combine movement against tracking-based pass protection. The search was short, so the gap is not established.
+A brief literature search found no work linking sensor-based Combine movement to tracking-based pass protection. The search was short, so the gap is not established.
 
 ## Data
 
@@ -20,17 +20,25 @@ The data come from the NFL Big Data Bowl 2027 release. Combine tracking covers t
 
 ## Measures
 
-**Push-off (Combine).** In the wave drill, a lineman slides and shuffles and changes direction several times. After each reversal, the sensor shows a burst of acceleration. Push-off is the peak of that burst in the following 0.6 seconds, averaged over the reversals in a rep, and compared with other linemen at the same position. Figure 1 shows one rep. Other Combine measures are weight, height, arm length, a size composite, peak speed and acceleration in the sensor-tracked 40-yard dash, and the same push-off measure in the mirror drill. Each is compared within position.
+**Push-off (Combine).** In the wave drill, a lineman slides and shuffles and changes direction several times. After each reversal, the sensor shows a burst of acceleration. Push-off is the peak of that burst in the following 0.6 seconds, averaged over the reversals in a rep, and compared with other linemen at the same position. Figure 1 shows one rep. **Brake (Combine).** Brake is the hardest deceleration in the 0.6 seconds before each reversal, averaged the same way, with the sign flipped so that a harder stop scores higher. Push is the go and Brake is the stop. Both are shown as scores where 50 is average for the lineman's position and Combine class and 10 is one standard deviation. Other Combine measures are weight, height, arm length, a size composite, peak speed and acceleration in the sensor-tracked 40-yard dash, and the same push-off measure in the mirror drill. Each is compared within position.
 
 **Pressure allowed over expected (game).** A logistic regression predicts whether a snap ends in pressure from the length of the dropback, the number of rushers the lineman met, position and Combine weight. It is accurate on linemen it has not seen (AUC 0.77), and each tenth of predicted risk is calibrated within one percentage point. A lineman's score is the average of actual minus predicted pressure across all of a lineman's snaps, in percentage points. A negative score is good. Scores are pulled slightly toward the group average for linemen with fewer snaps. Linemen block as a unit under a shared scheme, so teams explain much of the spread in the score (61 percent, against 45 percent by chance). That is expected.
 
 ## Results
 
-The 50 linemen allowed pressure on 9.1 percent of snaps on average. Quicker push-off goes with less pressure (r = -0.27, 95% interval -0.51 to -0.02, n = 50). This was the one link specified before any results were run. The interval just reaches zero, and a permutation test gives p = 0.055. Position and weight change the estimate very little (partial r = -0.29).
+The 50 linemen allowed pressure on 9.1 percent of snaps on average. Quicker push-off goes with less pressure (r = -0.27, 95% interval -0.51 to -0.02, n = 50). This was the one link specified before any results were run. The interval just reaches zero, and a permutation test gives p = 0.055.
 
 Figure 2 shows what that means in football terms. I split the 50 linemen into thirds by push-off, comparing each lineman with others at the same position and from the same Combine class. The quickest third allowed 0.4 percentage points less pressure than expected. The slowest third allowed 0.8 points more. The gap of 1.3 points has a 95% interval of 0.4 to 2.1. In raw pressure rate, the quickest third allowed it on 8.0 percent of snaps and the slowest third on 10.6 percent.
 
 The wave drill looks different from class to class. Average push-off was 4.3 yd/s² for the 2023 class, 3.5 for 2024 and 2.8 for 2025, while 40-yard dash speeds stayed the same. This pattern points to a change in how the drill was run or recorded. Because of it, I also compared linemen within their own Combine class. The link in that view is stronger (r = -0.41, interval -0.61 to -0.19). It is negative in each class on its own (2023: -0.45, 2024: -0.53, 2025: -0.35; Figure 3). I chose this view after seeing the class differences, so it reads as a lead and not a separate test.
+
+## A second measure: Brake
+
+I wanted a second plain measure next to Push. Before checking outcomes I listed the candidates: the hard stop in the wave drill, the hard stop and the push-off in the mirror drill, and peak speed and peak acceleration in the 40. Figure 6 shows all of them against pressure avoided over expected, where higher is better.
+
+Brake is the only one that joins Push. It goes with less pressure (r = +0.34, interval 0.08 to 0.56, n = 50) and with a lower raw pressure rate (+0.29, 0.03 to 0.49). Push gives +0.44 (0.22 to 0.63) on the same outcome in this view. Predicting each class from the other two, Push explains 18 percent of the variance in pressure over expected and Brake explains 7 percent. By class, Brake is +0.00, +0.59 and +0.35 for 2023, 2024 and 2025, against +0.35, +0.61 and +0.35 for Push. The mirror-drill stop goes the other way (-0.26, -0.52 to 0.07), and the mirror push-off, 40 speed and 40 acceleration show nothing.
+
+Brake adds little beyond Push. The two correlate at 0.80, and their average (r = +0.41) does no better than Push alone. A composite of wave, mirror and 40 acceleration did worse (+0.11), and weights learned on two classes and tested on the third did worse still. I chose Brake as the second score after seeing these results. It is the second-best candidate and the one that is a natural partner to Push, and the choice should be read that way.
 
 ## Draft, Combine and game
 
@@ -40,25 +48,25 @@ On the draft side, among 89 linemen with a draft pick, being drafted earlier goe
 
 On the game side, size, 40-yard speed and the mirror drill show no link to pressure over expected. Wave push-off is the one measure with a link (+0.27 for less pressure, interval -0.01 to 0.51). Linemen drafted earlier also allowed less pressure than expected (r = +0.36, 0.13 to 0.56, n = 63).
 
-The route is partial. The draft rewards size and straight-line speed, and those do not predict pressure here. The Combine measure that does, wave push-off, is not what the draft rewards. Draft order still goes with pressure, so it carries information that these measures do not. A wave-drill read could carry information that draft order lacks, but this sample cannot show that. It contains only linemen who played enough to be scored, which leaves out late picks who did not play.
+The route is partial. The draft rewards size and straight-line speed, and those do not predict pressure here. The Combine measure that does, wave push-off, is not what the draft rewards. Draft order still goes with pressure, so it carries information that these measures do not. A wave-drill read could carry information that draft order lacks, but this sample cannot show that.
 
 ## What else the wave drill goes with
 
-Figure 5 sets wave push-off against every other measure I could build for these linemen. It points the same way across pressure outcomes. Raw pressure rate is -0.33 (-0.56 to -0.06), pressure over expected -0.27, peak pressure probability over expected -0.19 and sack rate -0.17, and the last two include zero. In games, quicker push-off goes with a higher peak speed in the set (+0.29, 0.01 to 0.53) and a stronger first-step acceleration (+0.23, -0.06 to 0.48). The mirror drill agrees with the wave drill (+0.25, 0.03 to 0.44). Wave push-off shows nothing with weight (-0.07), the size composite (+0.03), 40-yard speed (+0.09) or draft position (+0.09).
+Figure 5 sets wave push-off against every other measure I could build for these linemen. It points the same way across pressure outcomes. Raw pressure rate is -0.33 (-0.56 to -0.06), pressure over expected -0.27, peak pressure probability over expected -0.19 and sack rate -0.17, and the last two include zero. In games, quicker push-off goes with a higher peak speed in the set (+0.29, 0.01 to 0.53) and a stronger first-step acceleration (+0.23, -0.06 to 0.48), but only when linemen from different Combine classes are mixed. Within a class the peak-speed link drops to +0.13 and its interval includes zero, so I do not count it. The mirror drill agrees with the wave drill (+0.25, 0.03 to 0.44). Wave push-off shows nothing with weight (-0.07), the size composite (+0.03), 40-yard speed (+0.09) or draft position (+0.09).
 
-Read together, the wave measure looks like quickness that shows up in the set and in pressure, and not like size or speed under another name.
+Read together, the wave measure goes with pressure and not with size, 40 speed or draft slot. Whether it also shows up as a faster set is not settled.
 
 ## Limitations
 
 The sample is small. Fifty linemen carry the main result, and the class-level intervals for 2023 and 2025 include zero.
 
-Both measures are noisy. Reliability, estimated by splitting each lineman's data in half, is 0.51 for push-off and 0.51 for pressure over expected. Noise like this tends to hide real links, and it means single linemen cannot be ranked with confidence.
+Both measures are noisy. Reliability, estimated by splitting each lineman's data in half, is 0.51 for push-off and for pressure over expected. Single linemen cannot be ranked with confidence.
 
-The link fades in tighter comparisons. Among linemen with 300 or more snaps it falls to r = -0.15. Among teammates on the same team (35 linemen, 14 teams) it is -0.02, with an interval of -0.35 to 0.32. The rusher is not tracked in this data, so a lineman's score reflects the rushers faced as well as the lineman.
+The link fades in tighter comparisons. Among linemen with 300 or more snaps it falls to r = -0.15. Among teammates on the same team (35 linemen, 14 teams) it is -0.02, with an interval of -0.35 to 0.32.
 
 I looked at roughly a hundred variants of drills, outcomes and subgroups during exploration, including the measures in Figures 4 and 5. Only the first link was written down in advance, so a bigger result in any one variant should be discounted for that.
 
-The model uses Combine weight for every season, though linemen change after the draft. The draft comparison uses only linemen who were drafted or signed and played enough snaps to be scored.
+The model uses Combine weight for every season, though linemen change after the draft.
 
 ## Next steps
 

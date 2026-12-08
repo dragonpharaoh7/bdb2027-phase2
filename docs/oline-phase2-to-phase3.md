@@ -41,7 +41,7 @@ Phase III is a better-validated version of the same idea. The metric is calibrat
 It does not produce a stronger result. The link is smaller than in Phase II, both measures are below the 0.60 reliability gate, and the class-adjusted view that looks best was chosen after seeing the data.
 
 ## 4. Gaps against the plan
-1. Kaggle notebook: run once top to bottom on Kaggle, set Public, replace placeholder prose. Needs Logan's account and voice. The story figures and thirds view are not in the notebook yet.
+1. Kaggle notebook (now includes a Brake cell, untested): run once top to bottom on Kaggle, set Public, replace placeholder prose. Needs Logan's account and voice. The story figures and thirds view are not in the notebook yet.
 2. Contribution narrative: needs the individual or group call.
 3. Run-out versus shuffle split of the link (a plan secondary) is not reported separately in the story. The earlier log has the shuffle-only version.
 4. Class shift cause: needs the NFL or Kaggle drill documentation.
