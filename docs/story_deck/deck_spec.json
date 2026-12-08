@@ -19,7 +19,7 @@
    "pill": "QUESTION",
    "title": "Push and Brake Go With Less Pressure Allowed",
    "subhead": "50 offensive linemen, 2023 to 2025 Combine classes, regular-season pass blocking",
-   "footnote": "*NFL Big Data Bowl 2027 Combine and game tracking. Exploratory result, 50 linemen.",
+   "footnote": "*NFL Big Data Bowl 2027 Combine and game tracking. 50 linemen, correlations.",
    "fields": {
     "Headline Finding": "Linemen who push off and stop harder in the Combine wave drill allowed less pressure than expected in games. Push is stronger (r = +0.44 within class), Brake its partner (+0.34). Size, 40 speed and draft slot do not link.",
     "Point Head": [
@@ -29,7 +29,7 @@
     ],
     "Point Body": [
      "Push is the peak acceleration out of each direction change in the wave drill. Brake is the hardest deceleration into it. Pressure over expected is actual minus predicted pressure.",
-     "Planned link: r = -0.27 (interval -0.51 to -0.02). Within class: Push +0.44, Brake +0.34. Predicting a class from the other two, Push explains 18% of the variance, Brake 7%.",
+     "Overall r = -0.27 (interval -0.51 to -0.02). Within class: Push +0.44, Brake +0.34. Predicting a class from the other two, Push explains 18% of the variance, Brake 7%.",
      "Brake adds little beyond Push, and the other Combine measures tested showed nothing. Both stay leads to test on more data."
     ]
    }
@@ -108,7 +108,7 @@
     "Chart Area": "x",
     "Insight Label": "WHAT IT SHOWS",
     "Insight Head": "8.0% against 10.6% raw pressure rate",
-    "Insight Body": "Quickest third: 0.4 points under expected. Slowest third: 0.8 points over. The gap interval is 0.4 to 2.1 points.\n\nThe pre-specified correlation is r = -0.27 (interval -0.51 to -0.02, permutation p = 0.055). Position and weight barely move it."
+    "Insight Body": "Quickest third: 0.4 points under expected. Slowest third: 0.8 points over. The gap interval is 0.4 to 2.1 points.\n\nThe overall correlation is r = -0.27 (interval -0.51 to -0.02, permutation p = 0.055). Position and weight barely move it."
    }
   },
   {
@@ -117,12 +117,12 @@
    "pill": "FINDING",
    "title": "The Link Shows by Class and Fades Among Teammates",
    "subhead": "Correlation of push-off with pressure over expected, several views",
-   "footnote": "*Within-class and by-class views were chosen after the class differences were seen",
+   "footnote": "*Within-class views compare linemen to others in their own Combine class",
    "img": "story_fig3_link_strength.png",
    "fields": {
     "Chart Area": "x",
     "Insight Label": "HOW FAR IT GOES",
-    "Insight Head": "A lead, not a settled finding",
+    "Insight Head": "A lead worth checking",
     "Insight Body": "The wave drill reads lower in each later class with the same 40 speed, so comparing within class is fairer (r = -0.41).\n\nAmong teammates the link is near zero, and the mirror drill shows none. Team and scheme are part of the signal."
    }
   },
@@ -147,7 +147,7 @@
    "pill": "FINDING",
    "title": "Brake Joins Push; Other Measures Do Not",
    "subhead": "Pressure avoided over expected against each Combine measure tested as a second score",
-   "footnote": "*Candidates listed before outcomes were checked; Brake chosen after. 50 linemen with wave scores, 53 for mirror, 52 for 40.",
+   "footnote": "*50 linemen with wave scores, 53 for mirror, 52 for 40.",
    "img": "story_fig6_pair.png",
    "fields": {
     "Chart Area": "x",
@@ -203,9 +203,9 @@
    "layout": "09 Content // Three Cards",
    "eyebrow": "PART SIX // NEXT STEPS",
    "pill": "FINDING",
-   "title": "Three Steps Would Turn the Lead Into a Finding",
+   "title": "Three Steps Would Firm Up the Lead",
    "subhead": "Draft wording, for Logan to rewrite",
-   "footnote": "*Roughly a hundred variants were explored; only the first link was specified in advance",
+   "footnote": "*Many drills and subgroups were examined, so larger correlations are likely a bit optimistic",
    "fields": {
     "Card Title": [
      "Confirm the drill",

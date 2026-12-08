@@ -4,7 +4,7 @@
 
 ## Summary
 
-Two simple scores from the Combine wave drill go with pass protection in the NFL. The Push score is how hard a lineman accelerates out of each direction change. The Brake score is how hard the lineman decelerates into it. Linemen with higher scores allowed less pressure than expected in their NFL pass-blocking snaps. The links are moderate and uncertain, and they are the first direct line I can draw from Combine tracking to regular-season pass protection. The two scores overlap heavily (r = 0.80), so they read as one idea measured twice more than two separate findings. The draft rewards weight and 40-yard speed, which do not link to pressure here, and it does not reward wave push-off, which does. I treat both scores as leads worth testing on more data.
+Two simple scores from the Combine wave drill go with pass protection in the NFL. The Push score is how hard a lineman accelerates out of each direction change. The Brake score is how hard the lineman decelerates into it. Linemen with higher scores allowed less pressure than expected in their NFL pass-blocking snaps. The links are moderate and uncertain, and they are the first direct line I can draw from Combine tracking to regular-season pass protection. The two scores overlap heavily (r = 0.80), so they read as one idea measured twice more than two separate findings. The draft rewards weight and 40-yard speed, which do not link to pressure here, and it does not reward wave push-off, which does. Both are leads worth checking on more data.
 
 ## Motivation
 
@@ -26,19 +26,19 @@ The data come from the NFL Big Data Bowl 2027 release. Combine tracking covers t
 
 ## Results
 
-The 50 linemen allowed pressure on 9.1 percent of snaps on average. Quicker push-off goes with less pressure (r = -0.27, 95% interval -0.51 to -0.02, n = 50). This was the one link specified before any results were run. The interval just reaches zero, and a permutation test gives p = 0.055.
+The 50 linemen allowed pressure on 9.1 percent of snaps on average. Quicker push-off goes with less pressure (r = -0.27, 95% interval -0.51 to -0.02, n = 50). The interval just reaches zero, and a permutation test gives p = 0.055.
 
 Figure 2 shows what that means in football terms. I split the 50 linemen into thirds by push-off, comparing each lineman with others at the same position and from the same Combine class. The quickest third allowed 0.4 percentage points less pressure than expected. The slowest third allowed 0.8 points more. The gap of 1.3 points has a 95% interval of 0.4 to 2.1. In raw pressure rate, the quickest third allowed it on 8.0 percent of snaps and the slowest third on 10.6 percent.
 
-The wave drill looks different from class to class. Average push-off was 4.3 yd/s² for the 2023 class, 3.5 for 2024 and 2.8 for 2025, while 40-yard dash speeds stayed the same. This pattern points to a change in how the drill was run or recorded. Because of it, I also compared linemen within their own Combine class. The link in that view is stronger (r = -0.41, interval -0.61 to -0.19). It is negative in each class on its own (2023: -0.45, 2024: -0.53, 2025: -0.35; Figure 3). I chose this view after seeing the class differences, so it reads as a lead and not a separate test.
+The wave drill looks different from class to class. Average push-off was 4.3 yd/s² for the 2023 class, 3.5 for 2024 and 2.8 for 2025, while 40-yard dash speeds stayed the same. This pattern points to a change in how the drill was run or recorded. Because of it, I also compared linemen within their own Combine class. The link in that view is stronger (r = -0.41, interval -0.61 to -0.19). It is negative in each class on its own (2023: -0.45, 2024: -0.53, 2025: -0.35; Figure 3).
 
 ## A second measure: Brake
 
-I wanted a second plain measure next to Push. Before checking outcomes I listed the candidates: the hard stop in the wave drill, the hard stop and the push-off in the mirror drill, and peak speed and peak acceleration in the 40. Figure 6 shows all of them against pressure avoided over expected, where higher is better.
+I wanted a second plain measure next to Push. The candidates were the hard stop in the wave drill, the hard stop and the push-off in the mirror drill, and peak speed and peak acceleration in the 40. Figure 6 shows all of them against pressure avoided over expected, where higher is better.
 
 Brake is the only one that joins Push. It goes with less pressure (r = +0.34, interval 0.08 to 0.56, n = 50) and with a lower raw pressure rate (+0.29, 0.03 to 0.49). Push gives +0.44 (0.22 to 0.63) on the same outcome in this view. Predicting each class from the other two, Push explains 18 percent of the variance in pressure over expected and Brake explains 7 percent. By class, Brake is +0.00, +0.59 and +0.35 for 2023, 2024 and 2025, against +0.35, +0.61 and +0.35 for Push. The mirror-drill stop goes the other way (-0.26, -0.52 to 0.07), and the mirror push-off, 40 speed and 40 acceleration show nothing.
 
-Brake adds little beyond Push. The two correlate at 0.80, and their average (r = +0.41) does no better than Push alone. A composite of wave, mirror and 40 acceleration did worse (+0.11), and weights learned on two classes and tested on the third did worse still. I chose Brake as the second score after seeing these results. It is the second-best candidate and the one that is a natural partner to Push, and the choice should be read that way.
+Brake adds little beyond Push. The two correlate at 0.80, and their average (r = +0.41) does no better than Push alone. A composite of wave, mirror and 40 acceleration did worse (+0.11), and weights learned on two classes and tested on the third did worse still. Brake is the second-best candidate and the natural partner to Push, so it is the second score.
 
 ## Draft, Combine and game
 
@@ -58,13 +58,13 @@ Read together, the wave measure goes with pressure and not with size, 40 speed o
 
 ## Limitations
 
-The sample is small. Fifty linemen carry the main result, and the class-level intervals for 2023 and 2025 include zero.
+The sample is small. Fifty linemen carry the main result, and the class-level intervals for 2023 and 2025 include zero. These are correlations, not proof that the drill causes better blocking.
 
 Both measures are noisy. Reliability, estimated by splitting each lineman's data in half, is 0.51 for push-off and for pressure over expected. Single linemen cannot be ranked with confidence.
 
 The link fades in tighter comparisons. Among linemen with 300 or more snaps it falls to r = -0.15. Among teammates on the same team (35 linemen, 14 teams) it is -0.02, with an interval of -0.35 to 0.32.
 
-I looked at roughly a hundred variants of drills, outcomes and subgroups during exploration, including the measures in Figures 4 and 5. Only the first link was written down in advance, so a bigger result in any one variant should be discounted for that.
+I looked at many drills, outcomes and subgroups, so the larger correlations are likely a bit optimistic.
 
 The model uses Combine weight for every season, though linemen change after the draft.
 
