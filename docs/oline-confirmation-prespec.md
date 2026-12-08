@@ -62,4 +62,9 @@ OL with 30 to 99 snaps and `n_sub` >= 2, wave and POE built the same way (shrunk
 - Seeds, code and outputs: `idea2/confirmation/`, tables in `docs/confirmation_tables/`, log in `docs/oline-confirmation-log.md`.
 
 ## Amendments
-(none yet)
+
+### Amendment 1 (2026-12-08 21:50 UTC, before any confirmation test was run; only the full-sample inputs were rebuilt, and L1 reproduced at r -0.271, n 50)
+- **Primary statistic for L1 and L2 is pooled out-of-sample R^2**, not the Pearson correlation of the fitted prediction. Reason: a correlation between a training-fitted prediction and the outcome ignores whether the training slope had the pre-stated sign, so it cannot enforce the expected direction. R^2 against the training-mean (L1) or zero residualized (L2) predictor does (it is negative when the lead's fitted slope does not carry over). Held-out Pearson r, and the within-class mean r, are reported as secondary. R^2 is pooled as 1 minus summed squared error over summed squared deviation, across all held-out players of all folds. For S-RAND it is the mean of per-split R^2. Permutation null and one-sided p as written in section 3.
+- **Compute only:** S-RAND for the snap-level leads (L3, L4) uses 300 permutations instead of 1,000 (500 splits kept). A fast numpy IRLS logistic replaces statsmodels GLM in the loops; it is checked against statsmodels on the full sample before use.
+- C2 is evaluated on the held-out within-class Pearson r of predictor vs outcome (L1, L2) and on the held-out log-loss improvement (L3, L4) per class.
+
