@@ -16,3 +16,6 @@ Run from the repo root, with the cleaned parquet files in `data/processed/` (sam
 Other files: `docs/oline-prespec.md` (written before results, with dated amendments), `docs/oline-work-log.md` (every step, result and dead end), `docs/oline-exec-summary.md`.
 
 Not removed, for Logan's call: `00_preprocess.ipynb` and `01_preprocess.ipynb` (still needed for the parquet files), `PHASE2_REVIEW.ipynb`, `PHASE2_GUIDE.md`, `cleanup_phase2.ps1`, `data_overview.ipynb`. Only the Office lock file `~$BDB2027_PhaseII_TwoIdeas.pptx` was deleted from the repo.
+
+## Behavior features (branch oline-behavior-features)
+`python idea2/behavior/a_reliability.py`, then `a2_variance_components.py`, `b_outcomes.py`, `c_pair_check.py`, `d_figures.py`; `python idea2/behavior/test_ol_behavior.py` for sanity tests. Prespec `docs/oline-behavior-prespec.md`, log `docs/oline-behavior-log.md`.
