@@ -37,3 +37,9 @@ Cohort DL (EDGE/INTERIOR lineup) matched to OL by position at the snap: mutual n
 
 ## Not done, by design
 Run-block outcomes, QB or ball tracking, opponent identity beyond cohort DL, and any outside data are not in the files or not used.
+
+## NF-6 (added 2026-12-08 after NF-1 to NF-5 results, before it was run). Timing-aware, team-season-stratified survival model
+Why: binary pressure discards when pressure happens, and the two-stage link is confounded with team. A Cox model on time to pressure, censored at the end of the dropback, uses timing, and stratifying the baseline hazard by offense team-season removes the team and QB level shifts so only teammates are compared.
+- Sample: regular-season OL pass-block snaps in `player_play` with `dropback_duration` and `pass_rushers_encountered` of 1 or more (no removal of early-pressure snaps, because that would truncate the survival times). Time = `time_to_pressure_allowed` if pressured else `dropback_duration`; event = `pressure_allowed`. Players with wave push-off (2+ subreps).
+- **Named primary:** stratified (offense team-season) Cox, hazard ratio per SD of wave push-off z (position x class centered), covariates: position, weight, rushers (1 vs 2+). Inference: permutation of the player-level exposure within position x class (500 draws) and a player-cluster bootstrap (200).
+- Secondary: unstratified version; stratified by game x team; mirror push-off instead of wave. Variants: 1 primary + 3.
