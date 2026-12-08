@@ -39,11 +39,19 @@ Web search was thin. Verified from the NFL Football Operations page: the 2024 wi
 - The deck renders with substitute fonts here. Benton Sans and Georgia need to be installed on his machine.
 - Decide whether the Kaggle notebook should lead with this story. The notebook still has the earlier structure.
 
-## 7. Phase II to Phase III progression (added after Logan's follow-up)
-Full table, plan criteria and gaps in `docs/oline-phase2-to-phase3.md`. Added a "From Phase II to Phase III" section and table to the paper (about 1,360 words, under the cap) and a progress slide (slide 3) to the deck.
+## 7. Phase II to Phase III progression
+Logan said the paper does not need a Phase II to Phase III section, so it lives only in `docs/oline-phase2-to-phase3.md` and the PR description. The paper section and the deck progress slide were removed. Table, plan criteria and gaps are in the doc.
 - Done against the plan: calibration, shrinkage, reliability, better-than-raw test, convergent and face checks, wave subreps, one planned link with permutation and by-class view, exec summary.
-- Added beyond the plan: class-shift finding, team-variance check, held-out stability, outcomes and framings records (PRs 3 to 6, other branches).
-- Said plainly: the headline link is smaller than Phase II (r -0.27 against -0.35), and both measures sit below the 0.60 gate. The improvement is validation, not a bigger result. A per-reversal measure is finer, not more reliable (0.51 against 0.57).
-- Gaps left: Kaggle notebook not run on Kaggle or Public, contribution narrative (individual or group), drill-protocol documentation, old notebooks for Logan's call.
-- Closed here: README Phase III section and story run order in `docs/phase3_README.md`.
-- Phase II figures come from `idea2/decisions.md` and the plan doc. The Phase II paper itself was not readable (chat 97a948b9 returned only its tail), so the Phase II column rests on those records.
+- Said plainly: the headline link is smaller than Phase II (r -0.27 against -0.35) and both measures sit below the 0.60 gate. The improvement is validation, not a bigger result.
+- Gaps left: Kaggle notebook not run on Kaggle or Public, contribution narrative, drill-protocol documentation, old notebooks for Logan's call.
+- Phase II figures come from `idea2/decisions.md` and the plan doc. The Phase II paper itself was not readable.
+
+## 8. Expansion: broader Combine view and one added measure (`idea2/story/story_measures.py`)
+Logan asked to go beyond the wave drill, include non-movement metrics, and add one further scope step.
+- Combine side, fresh numbers, 65 linemen with 100+ snaps, same position, 95% Fisher intervals, outcome shrunk POE: weight -0.01 (-0.26, 0.23); height -0.17 (-0.40, 0.08); arm length +0.18 (-0.06, 0.41); size composite 0.00 (-0.24, 0.24); 40 sensor peak speed -0.05 and peak accel -0.13 (n 52); mirror push-off +0.12 (n 53); wave push-off -0.27 (n 50, planned) and -0.41 (within class, post hoc). Removing weight moves every speed and quickness r by 0.02 or less. Against the raw pressure rate, weight is -0.19 and the size composite -0.19, which the expected model already absorbs (it uses weight).
+- Draft pick (log, context only): +0.40 with POE (n 63). Wave after weight and pick: -0.24 (-0.49, 0.04, n 49); within class -0.38 (-0.60, -0.11).
+- Reused from other logs but not re-run: the 47-feature Holm screen found nothing after correction (docs/phase3_tables/I_wide_screen.csv); ridge out-of-sample R2 -0.04.
+- Added scope step chosen: gap control (change in lateral gap between neighboring same-team cohort linemen, snap to 1.0 s). Rationale: it is the one in-game behavior measure that is reliable (0.87) and related to POE (+0.40, +0.40 among teammates), it is easy to picture, and it needs no rusher data. Candidates not chosen: DL get-off (a different position group and it tracks weight, PR 4), a second outcome (time to pressure reliability 0.00, sacks -0.11, early pressure 0.38, peak pressure probability is the only reliable one and is a close cousin of POE), a team layer (already in limitations).
+- Gap results: 48 linemen with 30+ gap snaps; wave push-off -0.21 (-0.50, 0.13, n 36), within class -0.06; mirror +0.38 (0.07, 0.62, n 39), wrong direction, 1 of 5 looks; 40 speed +0.28; size -0.07. Teams hold 73% of the variance. Measured in the outcome window, so it may run backward. Earlier log had 47 linemen and 68% team share. The small differences come from the team-abbreviation join and are not material.
+- Multiplicity: this step adds 9 Combine measures and 5 gap links, uncorrected. The paper says so in one sentence.
+- Paper is about 1,880 words including title, under the 2,000 cap. Five figures, no tables.
