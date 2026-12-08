@@ -1,0 +1,64 @@
+combine,game,latent_r,observed_r,n_needed
+Wave push-off (position+class centered),POE (split by game),0.2,0.0428485705712571,4273
+Wave push-off (position+class centered),POE (split by game),0.3,0.06427285585688565,1898
+Wave push-off (position+class centered),POE (split by game),0.4,0.0856971411425142,1067
+Wave push-off (position+class centered),Peak pressure probability (model),0.2,0.0491121166312347,3252
+Wave push-off (position+class centered),Peak pressure probability (model),0.3,0.07366817494685204,1445
+Wave push-off (position+class centered),Peak pressure probability (model),0.4,0.0982242332624694,812
+Wave push-off (position+class centered),In-game pass-set movement (split by game),0.2,0.05848076606885379,2293
+Wave push-off (position+class centered),In-game pass-set movement (split by game),0.3,0.08772114910328067,1018
+Wave push-off (position+class centered),In-game pass-set movement (split by game),0.4,0.11696153213770757,572
+"Wave push-off (position only, class offset inside)",POE (split by game),0.2,0.09687104830649867,835
+"Wave push-off (position only, class offset inside)",POE (split by game),0.3,0.145306572459748,370
+"Wave push-off (position only, class offset inside)",POE (split by game),0.4,0.19374209661299735,207
+"Wave push-off (position only, class offset inside)",Peak pressure probability (model),0.2,0.1110315270542561,635
+"Wave push-off (position only, class offset inside)",Peak pressure probability (model),0.3,0.16654729058138415,281
+"Wave push-off (position only, class offset inside)",Peak pressure probability (model),0.4,0.2220630541085122,157
+"Wave push-off (position only, class offset inside)",In-game pass-set movement (split by game),0.2,0.13221195104830727,447
+"Wave push-off (position only, class offset inside)",In-game pass-set movement (split by game),0.3,0.19831792657246092,198
+"Wave push-off (position only, class offset inside)",In-game pass-set movement (split by game),0.4,0.26442390209661454,110
+Mirror push-off,POE (split by game),0.2,0.11603447763488231,581
+Mirror push-off,POE (split by game),0.3,0.17405171645232345,257
+Mirror push-off,POE (split by game),0.4,0.23206895526976462,144
+Mirror push-off,Peak pressure probability (model),0.2,0.13299624054837042,442
+Mirror push-off,Peak pressure probability (model),0.3,0.1994943608225556,195
+Mirror push-off,Peak pressure probability (model),0.4,0.26599248109674084,109
+Mirror push-off,In-game pass-set movement (split by game),0.2,0.15836666315863324,311
+Mirror push-off,In-game pass-set movement (split by game),0.3,0.23754999473794985,137
+Mirror push-off,In-game pass-set movement (split by game),0.4,0.3167333263172665,76
+"Mirror whole-shuffle peak accel (halves, SB)",POE (split by game),0.2,0.1277497553813705,479
+"Mirror whole-shuffle peak accel (halves, SB)",POE (split by game),0.3,0.19162463307205574,212
+"Mirror whole-shuffle peak accel (halves, SB)",POE (split by game),0.4,0.255499510762741,118
+"Mirror whole-shuffle peak accel (halves, SB)",Peak pressure probability (model),0.2,0.14642404174178503,364
+"Mirror whole-shuffle peak accel (halves, SB)",Peak pressure probability (model),0.3,0.21963606261267754,161
+"Mirror whole-shuffle peak accel (halves, SB)",Peak pressure probability (model),0.4,0.29284808348357005,90
+"Mirror whole-shuffle peak accel (halves, SB)",In-game pass-set movement (split by game),0.2,0.17435595774162693,256
+"Mirror whole-shuffle peak accel (halves, SB)",In-game pass-set movement (split by game),0.3,0.2615339366124404,113
+"Mirror whole-shuffle peak accel (halves, SB)",In-game pass-set movement (split by game),0.4,0.34871191548325386,63
+"40 sensor peak speed (2 reps, SB)",POE (split by game),0.2,0.13994284547628721,399
+"40 sensor peak speed (2 reps, SB)",POE (split by game),0.3,0.20991426821443082,176
+"40 sensor peak speed (2 reps, SB)",POE (split by game),0.4,0.27988569095257443,98
+"40 sensor peak speed (2 reps, SB)",Peak pressure probability (model),0.2,0.16039950124610738,303
+"40 sensor peak speed (2 reps, SB)",Peak pressure probability (model),0.3,0.24059925186916106,134
+"40 sensor peak speed (2 reps, SB)",Peak pressure probability (model),0.4,0.32079900249221477,74
+"40 sensor peak speed (2 reps, SB)",In-game pass-set movement (split by game),0.2,0.19099738218101314,213
+"40 sensor peak speed (2 reps, SB)",In-game pass-set movement (split by game),0.3,0.2864960732715197,94
+"40 sensor peak speed (2 reps, SB)",In-game pass-set movement (split by game),0.4,0.3819947643620263,52
+40 sensor peak accel (1 rep ICC),POE (split by game),0.2,0.11063453348751465,640
+40 sensor peak accel (1 rep ICC),POE (split by game),0.3,0.16595180023127196,283
+40 sensor peak accel (1 rep ICC),POE (split by game),0.4,0.2212690669750293,159
+40 sensor peak accel (1 rep ICC),Peak pressure probability (model),0.2,0.12680693987317887,486
+40 sensor peak accel (1 rep ICC),Peak pressure probability (model),0.3,0.19021040980976828,215
+40 sensor peak accel (1 rep ICC),Peak pressure probability (model),0.4,0.25361387974635774,120
+40 sensor peak accel (1 rep ICC),In-game pass-set movement (split by game),0.2,0.150996688705415,343
+40 sensor peak accel (1 rep ICC),In-game pass-set movement (split by game),0.3,0.22649503305812246,151
+40 sensor peak accel (1 rep ICC),In-game pass-set movement (split by game),0.4,0.30199337741083,84
+Pass-rush drop peak accel (cross-side),POE (split by game),0.2,0.024738633753705965,12823
+Pass-rush drop peak accel (cross-side),POE (split by game),0.3,0.037107950630558946,5698
+Pass-rush drop peak accel (cross-side),POE (split by game),0.4,0.04947726750741193,3205
+Pass-rush drop peak accel (cross-side),Peak pressure probability (model),0.2,0.02835489375751565,9761
+Pass-rush drop peak accel (cross-side),Peak pressure probability (model),0.3,0.04253234063627347,4337
+Pass-rush drop peak accel (cross-side),Peak pressure probability (model),0.4,0.0567097875150313,2439
+Pass-rush drop peak accel (cross-side),In-game pass-set movement (split by game),0.2,0.033763886032268264,6883
+Pass-rush drop peak accel (cross-side),In-game pass-set movement (split by game),0.3,0.050645829048402397,3058
+Pass-rush drop peak accel (cross-side),In-game pass-set movement (split by game),0.4,0.06752777206453653,1720

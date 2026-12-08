@@ -1,0 +1,27 @@
+drill,metric,design,n,r_halves,reliability,lo,hi,family
+40-yard dash,speed_1s,rep 1 vs rep 2 (ICC),84,0.5682848178522543,0.5630356511148151,0.3576199748479172,0.6847917829315938,speed/distance/time
+40-yard dash,speed_2s,rep 1 vs rep 2 (ICC),84,0.689625912221677,0.6855377095187601,0.5542946097193996,0.7766026057652131,speed/distance/time
+40-yard dash,dist_2s,rep 1 vs rep 2 (ICC),84,0.5673162053809451,0.5669590557536899,0.339805469376112,0.7006459079428118,speed/distance/time
+40-yard dash,dist_3s,rep 1 vs rep 2 (ICC),84,0.6186147992376673,0.6178172265041345,0.42469684588196466,0.7394128406394298,speed/distance/time
+40-yard dash,peak_speed,rep 1 vs rep 2 (ICC),84,0.921327448766603,0.921818423661383,0.8797615133050303,0.949725640168458,speed/distance/time
+40-yard dash,peak_accel,rep 1 vs rep 2 (ICC),84,0.632446356669099,0.5991418487348533,0.35991215761850526,0.7096763804396592,acceleration
+40-yard dash,mean_accel_0_2s,rep 1 vs rep 2 (ICC),84,0.5657253323320381,0.5671362820654728,0.40494742173331055,0.6856823557104653,acceleration
+pass-rush drop,speed_1s,"left vs right (ICC, cross-side)",111,0.07143512522028031,0.018170822180906744,-0.039910395488660204,0.07050663840051911,speed/distance/time
+pass-rush drop,speed_1_5s,"left vs right (ICC, cross-side)",111,-0.020306322422724274,-0.020220105877176067,-0.19502898935638366,0.16909985881898984,speed/distance/time
+pass-rush drop,dist_1_5s,"left vs right (ICC, cross-side)",111,0.046357061503905346,0.01304658703797855,-0.04496956969234987,0.06550112899514443,speed/distance/time
+pass-rush drop,time_to_3yd,"left vs right (ICC, cross-side)",111,0.06661577270225737,0.06058140816799787,-0.13186179938587814,0.2612005774991282,speed/distance/time
+pass-rush drop,mean_speed_2s,"left vs right (ICC, cross-side)",111,-0.031295460852868,-0.014776195633845975,-0.13494122222103136,0.08039966959099387,speed/distance/time
+pass-rush drop,peak_speed,"left vs right (ICC, cross-side)",111,0.564995599785425,0.4148776379370076,0.2629268673662763,0.5556683228751326,speed/distance/time
+pass-rush drop,peak_accel_05,"left vs right (ICC, cross-side)",111,0.05508675569117168,0.029082392335283088,-0.03072615513326693,0.09751131007324586,acceleration
+wave drill,mean_speed,"first vs second half of shuffle (SB, pos+class centered)",120,0.09431577701411037,0.17237396918731301,-0.22082419211282828,0.44488062492156316,speed/distance/time
+wave drill,peak_speed,"first vs second half of shuffle (SB, pos+class centered)",120,0.29048561159066366,0.45019581618210924,0.20934434741397512,0.6293161947135243,speed/distance/time
+wave drill,path,"first vs second half of shuffle (SB, pos+class centered)",120,0.055340225938979255,0.10487655938584317,-0.3318610378934473,0.40212027813699575,speed/distance/time
+wave drill,peak_accel,"first vs second half of shuffle (SB, pos+class centered)",120,0.1557701377980493,0.2695521067793281,0.002009726922471486,0.49228713133192753,acceleration
+wave drill,top3_accel,"first vs second half of shuffle (SB, pos+class centered)",120,0.2041755124370264,0.3391125468476157,0.12411334217957502,0.5378823930421005,acceleration
+wave drill,mean_abs_accel,"first vs second half of shuffle (SB, pos+class centered)",120,0.21140785368767342,0.3490283690073861,0.06285126527128537,0.5531616683063144,acceleration
+mirror drill,mean_speed,"first vs second half of shuffle (SB, pos+class centered)",121,0.42376879635604453,0.5952775442763276,0.3731244127775239,0.7355123264240451,speed/distance/time
+mirror drill,peak_speed,"first vs second half of shuffle (SB, pos+class centered)",121,0.5982142528020455,0.7486033261851285,0.6121586833129792,0.8323940543273798,speed/distance/time
+mirror drill,path,"first vs second half of shuffle (SB, pos+class centered)",121,0.43241643841849337,0.6037579949807292,0.3895581368315141,0.7410724050387446,speed/distance/time
+mirror drill,peak_accel,"first vs second half of shuffle (SB, pos+class centered)",121,0.6652718771566256,0.7989949104197285,0.6913183167852673,0.8695758248002754,acceleration
+mirror drill,top3_accel,"first vs second half of shuffle (SB, pos+class centered)",121,0.6590535690357133,0.7944934164106262,0.6906608259025864,0.8710267037719752,acceleration
+mirror drill,mean_abs_accel,"first vs second half of shuffle (SB, pos+class centered)",121,0.6015316385251399,0.7511954482261668,0.6371235163169537,0.8431471029853042,acceleration
