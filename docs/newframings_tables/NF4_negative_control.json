@@ -1,0 +1,25 @@
+{
+ "shared>=30": {
+  "n": 42,
+  "r_wave_own_on_shared_snaps": -0.16163864606358108,
+  "r_wave_teammate_res": -0.05663018477825933,
+  "diff_own_minus_mate": -0.10500846128532175,
+  "diff_boot_ci": [
+   -0.4221077741929383,
+   0.20621624592859303
+  ],
+  "r_own_mate": 0.3760184745065763
+ },
+ "shared>=60": {
+  "n": 35,
+  "r_wave_own_on_shared_snaps": -0.2980992771909481,
+  "r_wave_teammate_res": -0.18473458114441177,
+  "diff_own_minus_mate": -0.11336469604653632,
+  "diff_boot_ci": [
+   -0.47738737844270335,
+   0.22752758327329048
+  ],
+  "r_own_mate": 0.4423165121396576
+ },
+ "note": "expected model fit in sample on all snaps; residual = pressure - predicted; teammate residual averaged over the other cohort OL on the same snap"
+}

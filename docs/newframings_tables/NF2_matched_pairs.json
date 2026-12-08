@@ -1,0 +1,70 @@
+{
+ "pairs": 13260,
+ "discordant": 1740,
+ "2a_primary_wave": {
+  "coef_logodds_per_SD": -0.13659100259656096,
+  "n_discordant_pairs": 766,
+  "n_players": 50,
+  "distinct_pairs": 43,
+  "p_perm": 0.3153423288355822,
+  "boot_pair_ci": [
+   -0.3110725496477012,
+   0.06961106171130975
+  ]
+ },
+ "2a_with_position_diff": {
+  "coef": -0.00617778809902419
+ },
+ "2b_same_position": {
+  "coef": -0.38844565587427277,
+  "n": 286,
+  "p_perm": 0.07092907092907093
+ },
+ "2x_mirror": {
+  "coef": 0.1400881427790256,
+  "n": 1403,
+  "p_perm": 0.2937062937062937
+ },
+ "movement": {
+  "2c_PRIMARY_peak_speed~drop_peak_speed": {
+   "slope_per_SD_of_x": 0.01821222373385127,
+   "sd_of_pair_diff_y": 0.8426396739365062,
+   "n_pairs": 12774,
+   "n_players": 77,
+   "distinct_pairs": 77,
+   "p_perm": 0.7666166916541729
+  },
+  "2d_peak_accel_05~wave": {
+   "slope_per_SD_of_x": -0.015599456320721612,
+   "sd_of_pair_diff_y": 0.9858590176546793,
+   "n_pairs": 6198,
+   "n_players": 54,
+   "distinct_pairs": 51,
+   "p_perm": 0.9001996007984032
+  },
+  "2d_retreat_depth~drop_peak_speed": {
+   "slope_per_SD_of_x": 0.03855402907782322,
+   "sd_of_pair_diff_y": 1.040009441934489,
+   "n_pairs": 12774,
+   "n_players": 77,
+   "distinct_pairs": 77,
+   "p_perm": 0.7225548902195609
+  },
+  "2d_peak_speed~wave": {
+   "slope_per_SD_of_x": -0.03951812446435141,
+   "sd_of_pair_diff_y": 0.8426396739365062,
+   "n_pairs": 6198,
+   "n_players": 54,
+   "distinct_pairs": 51,
+   "p_perm": 0.6147704590818364
+  },
+  "2d_peak_accel_05~drop_peak_speed": {
+   "slope_per_SD_of_x": 0.07038983754159936,
+   "sd_of_pair_diff_y": 0.9858590176546793,
+   "n_pairs": 12774,
+   "n_players": 77,
+   "distinct_pairs": 77,
+   "p_perm": 0.5289421157684631
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "ol_snaps": 46364,
+ "cand_pairs": 6249,
+ "mutual_matched_snaps": 5582,
+ "ol_with_40plus": 48,
+ "ol_with_any": 82,
+ "distinct_dl": 109,
+ "gate_passed": true
+}
