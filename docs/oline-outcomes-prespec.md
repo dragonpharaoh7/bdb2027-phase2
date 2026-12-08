@@ -40,3 +40,10 @@ Hierarchical (mixed) model: `outcome ~ context + (1 | player) + (1 | offense tea
 
 ## Counting rule
 Every model fitted that touches a Combine feature is tallied in `docs/oline-outcomes-log.md` ("variant count"), including the dead ends. Headline statements use only P1 and BH-corrected E1.
+
+## Amendment 1 (2026-12-08, after the context check and variance components, before any feature-outcome result other than the primary Laplace fit; the Laplace primary fit had been run when this was written, and its value is reported in the log)
+Reason: the variance components (null models, no Combine features) showed that the player-level SD is clearly nonzero for **Y3 fast pressure** (0.26 log-odds) and Y1 (0.20), smaller for Y4 late (0.14) and Y6 hurry-only (0.20), and about **zero for Y2 peak pressure probability and Y5 sack** once offense and defense team-season effects are in. An outcome with no player-level variance cannot carry a Combine link.
+- E3 (position), E5 (stability) and E6 (Combine-informed prior) run on **Y1 and Y3** (Y3 added because of this variance result, not because of any link).
+- E4 reliability uses nearly unpenalized player effects (player SD fixed at 1.0, team effects at their estimated size), because a fully shrunk player effect is constant when the player variance is about 0. Reliability is therefore comparable across outcomes.
+- E5 coefficient-by-season and by-experience runs use the primary feature (NGS athleticism) and the two composites.
+- E1 re-estimates variance components in every fit (not fixed from the null model).
