@@ -37,3 +37,18 @@ Primary (frozen in Amendment 2, run once): shrunk POE vs mean wave push-off, wit
 - Weak replication, none independent (same players, same drill): by draft class r -0.45 (2023, n 13), -0.53 (2024, n 19), -0.35 (2025, n 18); by season POE r +0.05 (2023, n 9), -0.46 (2024, n 27), -0.37 (2025, n 44); POE from random game halves vs wave: mean -0.23, negative in 99% of 200 splits. All same sign, intervals wide.
 - Secondary / sensitivity (uncorrected, labeled): raw POE -0.30; continuous-outcome POE -0.19; players with 3+ reversals -0.48 (n 28); entry-speed-adjusted push-off -0.33; braking +0.19; entry speed alone -0.12; Phase II whole-shuffle peak accel -0.23 (n 64); the Phase II feature under the new POE -0.30 (n 65); mirror peak accel +0.05, mirror brake -0.12.
 - **Post hoc, exploratory (not a result of record):** removing the Combine-class offset from both sides gives r -0.41 (bootstrap -0.61 to -0.20, permutation p 0.002, n 50) for push-off and -0.32 (-0.54 to -0.07, p 0.008) for the whole-shuffle measure. These are larger than the 0.32 ceiling implied by the class-centered reliability (0.20) and POE (0.51), which means the estimate is probably inflated by chance in a 50-player sample, or the reliability estimates are too low. Treated as hypothesis-generating. Counting every variant tried this session (about 14), none of the secondary numbers should be read as a finding.
+
+## Block D: Kaggle notebook (kaggle/build_notebook.py, kaggle/bdb2027_oline_pass_pro.ipynb)
+- Built with nbformat from `build_notebook.py`, sections named as the rubric (1 Motivation to 7 References / Reproducibility). It reads only `player_play`, `players`, `games`, `combine_results`, `combine_tracking` CSVs. Game tracking is **not** needed: every game-side variable in POE comes from `player_play`.
+- Executed end to end locally from the raw CSVs through nbconvert: 0 errors, about 37 s, 5 figures, all numbers in Sections 2 to 4 printed by code. **Not run on Kaggle itself** (no Kaggle runtime available here), so the `/kaggle/input` path search and the Kaggle package versions are untested.
+- Difference from the repo run: the repo pipeline drops 81 lineman plays with incomplete tracking windows, so the notebook has 46,434 snaps and 66 players with 100+ snaps (repo: 46,364 and 65). Notebook primary link r = -0.30, permutation p = 0.031 (n 51). Repo primary r = -0.27, p = 0.055 (n 50). **One extra lineman moves the permutation p across 0.05.** The repo run is the run of record (pre-specified); both are disclosed in the notebook (Section 7).
+- Prose is a first pass for Logan to put in his own voice. No em dashes, no second person, short sentences. Not set to Public (needs Logan's Kaggle account).
+
+## Block E
+- `docs/oline-exec-summary.md`: one page, written from computed numbers.
+- `docs/phase3_README.md`: run order. requirements.txt gained patsy, nbformat, nbconvert, ipykernel.
+- Repo cleanup: only the Office lock file `~$BDB2027_PhaseII_TwoIdeas.pptx` removed (it was tracked). Other candidates listed in the README, left for Logan.
+- Not done: contribution narrative (depends on group vs individual, an open item for Logan), Kaggle public set and submission, mirror drill subreps, rusher-to-blocker matching with the DL cohort, a team-season fixed-effect model.
+
+## Correction to an earlier log line
+- Setup said a push may be refused (`push_check`). The push of branch `oline-phase3` to origin worked.

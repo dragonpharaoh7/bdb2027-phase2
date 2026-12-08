@@ -1,0 +1,14 @@
+# Executive summary: pass protection over expected and the Combine wave drill
+
+**Question.** Can an offensive lineman's pass protection be measured as pressure over expected (POE) in a way that is stable and better than raw pressure rate, and does the Combine wave drill push-off line up with it?
+
+**Metric.** Expected pressure comes from a logistic model of dropback time, rushers encountered, position and Combine weight (held-out AUC 0.77, every decile calibrated within one point). A lineman's POE is observed minus expected pressure over his snaps, pulled toward the average in proportion to its noise. 65 linemen have 100 or more usable snaps.
+
+**Three numbers.**
+- Reliability of POE: 0.51 (halves cut by game; 0.66 for raw pressure rate). It reaches about 0.6 only for the 51 linemen with 300 or more snaps.
+- POE vs raw rate on held-out snaps: POE predicts better in 97 of 100 to 200 random splits, by about 0.0004 log loss, which is about 0.2 percent of the loss. A real but small gain.
+- Link to the Combine wave push-off: r = -0.27 (95% interval -0.51 to -0.02, permutation p = 0.055, n = 50). Same direction as the earlier lead, smaller, and not clear of zero. The wave measure itself is below the reliability bar (0.51), and its values shift by Combine class (push-off 4.3, 3.5 and 2.8 yd/s2 for the 2023 to 2025 classes with the same 40 speed).
+
+**What a front office does with it.** Use POE with its interval to compare linemen across offenses. Do not draft on the wave push-off. Ask how the wave drill is run each year before using any of its numbers.
+
+**One limitation.** Rushers are not tracked. Teams explain more of the spread in POE than chance would (61 percent vs 45 percent), so part of POE is the offense and the opponents faced, not the lineman.
