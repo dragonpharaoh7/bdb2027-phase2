@@ -125,3 +125,10 @@ Variant count before this round: about 25. Round 3 adds the counts shown per ite
 - Link to wave push-off: r = -0.11 (p 0.48, n 47), null as expected.
 - Link to POE: r = +0.39 (p 0.007, n 47), and +0.40 within team (p 0.008, n 44). Linemen whose gaps open more by 1.0 s allow more pressure. This is an in-play behavior measured during the same snap window as the outcome, so it may be partly a consequence of rushers collapsing the pocket (snaps with pressure at or before 1.5 s are already removed). It is not a Combine link and is not interpreted as causal. It is the one behavior measure that is both reliable and related to POE, so it is worth a mention as a candidate mechanism for a future writeup, flagged exploratory.
 - Variant count after this block: about 95 looked at overall.
+
+### R3-H. Combine wave push-off vs in-game set movement (n_ingame_movement.py, N_ingame_movement.json). Variants: 3 (class-centered wave push-off, post hoc choice).
+- In-game features per lineman (30+ snaps): retreat depth, peak acceleration in the first 0.5 s, peak speed. Reliabilities are very high (0.94 to 0.96) because they mostly reflect team and scheme.
+- Links to Combine wave push-off: retreat depth r +0.06 (p 0.65), peak acceleration +0.06 (p 0.64), peak speed +0.04 (p 0.74), n 64. Null. The Combine wave push-off does not show up in how linemen move in their pass sets in this sample.
+- This matters for the Kaggle bridge: the only tracking-to-tracking link tested is null, and the only tracking-to-outcome link is borderline. Both should be stated.
+- Not done: stunt reaction and rusher matchup difficulty / double teams need opponent tracking, which is not in the cohort-only game tracking staged here. Left as an open limit.
+- Variant count after this block: about 98.

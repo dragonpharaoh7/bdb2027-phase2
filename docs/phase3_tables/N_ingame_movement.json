@@ -1,0 +1,29 @@
+{
+ "retreat_depth": {
+  "players": 74,
+  "reliability": 0.96,
+  "link_wave_push_c": {
+   "n": 64,
+   "r": 0.06,
+   "p": 0.653
+  }
+ },
+ "peak_accel_05": {
+  "players": 74,
+  "reliability": 0.95,
+  "link_wave_push_c": {
+   "n": 64,
+   "r": 0.06,
+   "p": 0.637
+  }
+ },
+ "peak_speed": {
+  "players": 74,
+  "reliability": 0.94,
+  "link_wave_push_c": {
+   "n": 64,
+   "r": 0.04,
+   "p": 0.74
+  }
+ }
+}
