@@ -57,6 +57,6 @@ for i, (lab, r, lo, hi, k) in enumerate(rows):
     ax.text(0.62, i, f"r = {r:.2f}", va="center", fontsize=9.5, color=MUTED)
 ax.axvline(0, color=INK, lw=1); ax.set_yticks(range(len(rows)), [r[0] for r in rows], fontsize=9.5); ax.invert_yaxis()
 ax.set_xlim(-0.85, 0.85); ax.set_xlabel("Correlation with shrunk POE, 95% interval")
-ax.set_title("The wave link leans negative; the mirror drill, the more reliable measure, shows none")
+ax.set_title("Wave link leans negative; the more reliable mirror drill shows none", loc="left")
 fig.text(0.01, 0.005, "Crimson: the one pre-specified test. Grey: secondary or post hoc. Dark: mirror drill. About 25 variants examined in total.", fontsize=7, color=MUTED)
 fig.tight_layout(rect=(0, .03, 1, 1)); fig.savefig(FIG / "fig8_link_estimates.png", dpi=200); plt.close()
