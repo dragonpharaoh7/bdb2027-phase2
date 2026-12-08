@@ -1,0 +1,85 @@
+combine,rel_x,game,rel_y,sample,n,mde_observed_r,mde_latent_r,perfect_measures_latent
+Wave push-off (position+class centered),0.09,POE (split by game),0.51,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,1.594035403978798,0.34151069250233923
+Wave push-off (position+class centered),0.09,POE (split by game),0.51,"Linked OL, all",89,0.29323569327871796,1.3687070040811162,0.29323569327871796
+Wave push-off (position+class centered),0.09,POE (split by game),0.51,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,1.4971499631755683,0.3207536792644165
+Wave push-off (position+class centered),0.09,POE (split by game),0.51,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,1.1778067337314186,0.25233667474796256
+Wave push-off (position+class centered),0.09,Peak pressure probability (model),0.67,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,1.3907390514915932,0.34151069250233923
+Wave push-off (position+class centered),0.09,Peak pressure probability (model),0.67,"Linked OL, all",89,0.29323569327871796,1.1941480571098972,0.29323569327871796
+Wave push-off (position+class centered),0.09,Peak pressure probability (model),0.67,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,1.306209959032477,0.3207536792644165
+Wave push-off (position+class centered),0.09,Peak pressure probability (model),0.67,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,1.0275943781558767,0.25233667474796256
+Wave push-off (position+class centered),0.09,In-game pass-set movement (split by game),0.95,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,1.167941925043366,0.34151069250233923
+Wave push-off (position+class centered),0.09,In-game pass-set movement (split by game),0.95,"Linked OL, all",89,0.29323569327871796,1.0028449112088225,0.29323569327871796
+Wave push-off (position+class centered),0.09,In-game pass-set movement (split by game),0.95,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,1.0969544375898537,0.3207536792644165
+Wave push-off (position+class centered),0.09,In-game pass-set movement (split by game),0.95,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.8629732190952072,0.25233667474796256
+"Wave push-off (position only, class offset inside)",0.46,POE (split by game),0.51,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.705083094428387,0.34151069250233923
+"Wave push-off (position only, class offset inside)",0.46,POE (split by game),0.51,"Linked OL, all",89,0.29323569327871796,0.6054145142538857,0.29323569327871796
+"Wave push-off (position only, class offset inside)",0.46,POE (split by game),0.51,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.662228157683514,0.3207536792644165
+"Wave push-off (position only, class offset inside)",0.46,POE (split by game),0.51,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.5209743863813113,0.25233667474796256
+"Wave push-off (position only, class offset inside)",0.46,Peak pressure probability (model),0.67,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.6151598587587801,0.34151069250233923
+"Wave push-off (position only, class offset inside)",0.46,Peak pressure probability (model),0.67,"Linked OL, all",89,0.29323569327871796,0.5282025764365591,0.29323569327871796
+"Wave push-off (position only, class offset inside)",0.46,Peak pressure probability (model),0.67,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.5777704545262692,0.3207536792644165
+"Wave push-off (position only, class offset inside)",0.46,Peak pressure probability (model),0.67,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.45453157574723263,0.25233667474796256
+"Wave push-off (position only, class offset inside)",0.46,In-game pass-set movement (split by game),0.95,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.5166109263111304,0.34151069250233923
+"Wave push-off (position only, class offset inside)",0.46,In-game pass-set movement (split by game),0.95,"Linked OL, all",89,0.29323569327871796,0.44358424628583876,0.29323569327871796
+"Wave push-off (position only, class offset inside)",0.46,In-game pass-set movement (split by game),0.95,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.4852113242731292,0.3207536792644165
+"Wave push-off (position only, class offset inside)",0.46,In-game pass-set movement (split by game),0.95,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.38171537859805793,0.25233667474796256
+Mirror push-off,0.66,POE (split by game),0.51,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.5886365836487796,0.34151069250233923
+Mirror push-off,0.66,POE (split by game),0.51,"Linked OL, all",89,0.29323569327871796,0.5054285575386007,0.29323569327871796
+Mirror push-off,0.66,POE (split by game),0.51,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.5528592635608013,0.3207536792644165
+Mirror push-off,0.66,POE (split by game),0.51,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.43493396082149477,0.25233667474796256
+Mirror push-off,0.66,Peak pressure probability (model),0.67,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.5135644302338496,0.34151069250233923
+Mirror push-off,0.66,Peak pressure probability (model),0.67,"Linked OL, all",89,0.29323569327871796,0.44096839439919183,0.29323569327871796
+Mirror push-off,0.66,Peak pressure probability (model),0.67,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.48234999416808205,0.3207536792644165
+Mirror push-off,0.66,Peak pressure probability (model),0.67,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.37946437238756137,0.25233667474796256
+Mirror push-off,0.66,In-game pass-set movement (split by game),0.95,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.43129113879257996,0.34151069250233923
+Mirror push-off,0.66,In-game pass-set movement (split by game),0.95,"Linked OL, all",89,0.29323569327871796,0.3703250260251915,0.29323569327871796
+Mirror push-off,0.66,In-game pass-set movement (split by game),0.95,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.40507727177799147,0.3207536792644165
+Mirror push-off,0.66,In-game pass-set movement (split by game),0.95,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.31867398064099023,0.25233667474796256
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,POE (split by game),0.51,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.5346557282756896,0.34151069250233923
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,POE (split by game),0.51,"Linked OL, all",89,0.29323569327871796,0.4590782853608187,0.29323569327871796
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,POE (split by game),0.51,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.5021593635257816,0.3207536792644165
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,POE (split by game),0.51,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.395048388147067,0.25233667474796256
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,Peak pressure probability (model),0.67,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.46646805871481734,0.34151069250233923
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,Peak pressure probability (model),0.67,"Linked OL, all",89,0.29323569327871796,0.40052943463455465,0.29323569327871796
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,Peak pressure probability (model),0.67,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.43811613919257497,0.3207536792644165
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,Peak pressure probability (model),0.67,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.34466563242797477,0.25233667474796256
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,In-game pass-set movement (split by game),0.95,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.39173963072533957,0.34151069250233923
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,In-game pass-set movement (split by game),0.95,"Linked OL, all",89,0.29323569327871796,0.3363644088529002,0.29323569327871796
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,In-game pass-set movement (split by game),0.95,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.36792970360064453,0.3207536792644165
+"Mirror whole-shuffle peak accel (halves, SB)",0.8,In-game pass-set movement (split by game),0.95,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.2894500170988054,0.25233667474796256
+"40 sensor peak speed (2 reps, SB)",0.96,POE (split by game),0.51,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.48807167145991315,0.34151069250233923
+"40 sensor peak speed (2 reps, SB)",0.96,POE (split by game),0.51,"Linked OL, all",89,0.29323569327871796,0.4190792209215235,0.29323569327871796
+"40 sensor peak speed (2 reps, SB)",0.96,POE (split by game),0.51,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.45840668477584584,0.3207536792644165
+"40 sensor peak speed (2 reps, SB)",0.96,POE (split by game),0.51,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.36062818915700845,0.25233667474796256
+"40 sensor peak speed (2 reps, SB)",0.96,Peak pressure probability (model),0.67,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.42582513018958296,0.34151069250233923
+"40 sensor peak speed (2 reps, SB)",0.96,Peak pressure probability (model),0.67,"Linked OL, all",89,0.29323569327871796,0.36563167715689426,0.29323569327871796
+"40 sensor peak speed (2 reps, SB)",0.96,Peak pressure probability (model),0.67,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.39994348707141086,0.3207536792644165
+"40 sensor peak speed (2 reps, SB)",0.96,Peak pressure probability (model),0.67,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.31463523612930977,0.25233667474796256
+"40 sensor peak speed (2 reps, SB)",0.96,In-game pass-set movement (split by game),0.95,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.35760772069502056,0.34151069250233923
+"40 sensor peak speed (2 reps, SB)",0.96,In-game pass-set movement (split by game),0.95,"Linked OL, all",89,0.29323569327871796,0.30705729045103974,0.29323569327871796
+"40 sensor peak speed (2 reps, SB)",0.96,In-game pass-set movement (split by game),0.95,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.33587233039710457,0.3207536792644165
+"40 sensor peak speed (2 reps, SB)",0.96,In-game pass-set movement (split by game),0.95,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.2642305060587863,0.25233667474796256
+40 sensor peak accel (1 rep ICC),0.6,POE (split by game),0.51,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.6173672572874896,0.34151069250233923
+40 sensor peak accel (1 rep ICC),0.6,POE (split by game),0.51,"Linked OL, all",89,0.29323569327871796,0.5300979432643611,0.29323569327871796
+40 sensor peak accel (1 rep ICC),0.6,POE (split by game),0.51,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.5798436874154024,0.3207536792644165
+40 sensor peak accel (1 rep ICC),0.6,POE (split by game),0.51,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.4561625864792738,0.25233667474796256
+40 sensor peak accel (1 rep ICC),0.6,Peak pressure probability (model),0.67,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.538630918534724,0.34151069250233923
+40 sensor peak accel (1 rep ICC),0.6,Peak pressure probability (model),0.67,"Linked OL, all",89,0.29323569327871796,0.4624915538092576,0.29323569327871796
+40 sensor peak accel (1 rep ICC),0.6,Peak pressure probability (model),0.67,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.5058929417983056,0.3207536792644165
+40 sensor peak accel (1 rep ICC),0.6,Peak pressure probability (model),0.67,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.39798559132540773,0.25233667474796256
+40 sensor peak accel (1 rep ICC),0.6,In-game pass-set movement (split by game),0.95,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,0.4523419625030388,0.34151069250233923
+40 sensor peak accel (1 rep ICC),0.6,In-game pass-set movement (split by game),0.95,"Linked OL, all",89,0.29323569327871796,0.3884001639940625,0.29323569327871796
+40 sensor peak accel (1 rep ICC),0.6,In-game pass-set movement (split by game),0.95,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,0.4248486268333827,0.3207536792644165
+40 sensor peak accel (1 rep ICC),0.6,In-game pass-set movement (split by game),0.95,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,0.33422809057787417,0.25233667474796256
+Pass-rush drop peak accel (cross-side),0.03,POE (split by game),0.51,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,2.760950308754859,0.34151069250233923
+Pass-rush drop peak accel (cross-side),0.03,POE (split by game),0.51,"Linked OL, all",89,0.29323569327871796,2.3706700717438762,0.29323569327871796
+Pass-rush drop peak accel (cross-side),0.03,POE (split by game),0.51,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,2.593139802769958,0.3207536792644165
+Pass-rush drop peak accel (cross-side),0.03,POE (split by game),0.51,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,2.0400211043195653,0.25233667474796256
+Pass-rush drop peak accel (cross-side),0.03,Peak pressure probability (model),0.67,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,2.4088306972535887,0.34151069250233923
+Pass-rush drop peak accel (cross-side),0.03,Peak pressure probability (model),0.67,"Linked OL, all",89,0.29323569327871796,2.0683251066740036,0.29323569327871796
+Pass-rush drop peak accel (cross-side),0.03,Peak pressure probability (model),0.67,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,2.2624220143967118,0.3207536792644165
+Pass-rush drop peak accel (cross-side),0.03,Peak pressure probability (model),0.67,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,1.7798456725381246,0.25233667474796256
+Pass-rush drop peak accel (cross-side),0.03,In-game pass-set movement (split by game),0.95,Linked OL with 100+ snaps (POE sample),65,0.34151069250233923,2.0229347544649112,0.34151069250233923
+Pass-rush drop peak accel (cross-side),0.03,In-game pass-set movement (split by game),0.95,"Linked OL, all",89,0.29323569327871796,1.7369783383255801,0.29323569327871796
+Pass-rush drop peak accel (cross-side),0.03,In-game pass-set movement (split by game),0.95,"Linked OL with movement features, 30+ snaps",74,0.3207536792644165,1.8999808194937697,0.3207536792644165
+Pass-rush drop peak accel (cross-side),0.03,In-game pass-set movement (split by game),0.95,"All Combine OL (no game link, drill-only studies)",121,0.25233667474796256,1.4947134610441672,0.25233667474796256
