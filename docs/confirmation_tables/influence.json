@@ -1,0 +1,497 @@
+{
+ "L1": {
+  "r_full": -0.27090156091159984,
+  "p_t_full": 0.05705828168986787,
+  "loo_r_min": -0.3215956843702403,
+  "loo_r_max": -0.22286653451882596,
+  "loo_p_min": 0.024241278357194408,
+  "loo_p_max": 0.1237497773451031,
+  "n_removals_p_below_05": 10,
+  "n_removals_p_above_05": 40,
+  "most_influential": [
+   {
+    "id": 58214,
+    "name": "Tyler Booker",
+    "r": -0.322,
+    "p": 0.024
+   },
+   {
+    "id": 58261,
+    "name": "Ozzy Trapilo",
+    "r": -0.223,
+    "p": 0.124
+   },
+   {
+    "id": 58359,
+    "name": "Marcus Mbow",
+    "r": -0.233,
+    "p": 0.108
+   },
+   {
+    "id": 55971,
+    "name": "Blake Freeland",
+    "r": -0.306,
+    "p": 0.033
+   },
+   {
+    "id": 55891,
+    "name": "Anton Harrison",
+    "r": -0.24,
+    "p": 0.097
+   }
+  ],
+  "greedy_toward_null": [
+   {
+    "k": 1,
+    "removed": "Ozzy Trapilo",
+    "r": -0.22286653451882596,
+    "p": 0.1237497773451031
+   },
+   {
+    "k": 2,
+    "removed": "Marcus Mbow",
+    "r": -0.1809848489775378,
+    "p": 0.21830644108643063
+   },
+   {
+    "k": 3,
+    "removed": "Anton Harrison",
+    "r": -0.14101264273134392,
+    "p": 0.3444354969091153
+   },
+   {
+    "k": 4,
+    "removed": "Joe Alt",
+    "r": -0.09802700511015018,
+    "p": 0.5169084931667743
+   },
+   {
+    "k": 5,
+    "removed": "T.J. Bass",
+    "r": -0.05567388833164093,
+    "p": 0.7164224838283056
+   },
+   {
+    "k": 6,
+    "removed": "Tyler Steen",
+    "r": -0.011991513727369514,
+    "p": 0.9384202839552761
+   },
+   {
+    "k": 7,
+    "removed": "Jarrett Patterson",
+    "r": 0.0006475932233437452,
+    "p": 0.9967115955536896
+   },
+   {
+    "k": 8,
+    "removed": "Mason McCormick",
+    "r": -0.00020172408803888388,
+    "p": 0.9989883887556371
+   },
+   {
+    "k": 9,
+    "removed": "Tyler Guyton",
+    "r": -0.000152652367652093,
+    "p": 0.9992442255375594
+   },
+   {
+    "k": 10,
+    "removed": "Jalen Travis",
+    "r": 8.143782799405373e-05,
+    "p": 0.9996020750653045
+   }
+  ],
+  "leave_two_out": {
+   "pairs": 1225,
+   "r_min": -0.36065560338520136,
+   "r_max": -0.1809848489775378,
+   "share_p_below_05": 0.2693877551020408
+  }
+ },
+ "L2": {
+  "slope_pp_full": -0.8182498137380555,
+  "p_cluster_full": 0.005484493515587336,
+  "loo_b_min": -1.1015991814244837,
+  "loo_b_max": -0.6973688650739448,
+  "loo_p_max": 0.024508899332675756,
+  "n_removals_p_above_05": 0,
+  "top_dfbeta": [
+   {
+    "name": "Anthony Belton",
+    "dfbeta_push": 1.07,
+    "cooks": 0.22,
+    "snaps": 217
+   },
+   {
+    "name": "Ozzy Trapilo",
+    "dfbeta_push": -0.447,
+    "cooks": 0.044,
+    "snaps": 248
+   },
+   {
+    "name": "Joe Alt",
+    "dfbeta_push": -0.335,
+    "cooks": 0.069,
+    "snaps": 716
+   },
+   {
+    "name": "Tyler Booker",
+    "dfbeta_push": 0.314,
+    "cooks": 0.043,
+    "snaps": 545
+   },
+   {
+    "name": "Marcus Mbow",
+    "dfbeta_push": -0.261,
+    "cooks": 0.064,
+    "snaps": 192
+   }
+  ],
+  "greedy_toward_null": [
+   {
+    "k": 1,
+    "removed": "Ozzy Trapilo",
+    "slope": -0.6973688650739448,
+    "p": 0.024508899332675756
+   },
+   {
+    "k": 2,
+    "removed": "Joe Alt",
+    "slope": -0.5792238922532265,
+    "p": 0.032340358829406925
+   },
+   {
+    "k": 3,
+    "removed": "Asim Richards",
+    "slope": -0.5084979465360052,
+    "p": 0.03905676652123136
+   },
+   {
+    "k": 4,
+    "removed": "Marcus Mbow",
+    "slope": -0.4349466399855886,
+    "p": 0.035168488527788394
+   },
+   {
+    "k": 5,
+    "removed": "J.C. Latham",
+    "slope": -0.37466275600880344,
+    "p": 0.04809808659392186
+   },
+   {
+    "k": 6,
+    "removed": "Nathan Thomas",
+    "slope": -0.3121672439492971,
+    "p": 0.11128452478078656
+   },
+   {
+    "k": 7,
+    "removed": "Layden Robinson",
+    "slope": -0.24328124608586846,
+    "p": 0.192945462103435
+   },
+   {
+    "k": 8,
+    "removed": "Josh Conerly",
+    "slope": -0.1723739561690754,
+    "p": 0.3792865263568078
+   },
+   {
+    "k": 9,
+    "removed": "Christian Mahogany",
+    "slope": -0.09778304934439751,
+    "p": 0.6533062098728086
+   },
+   {
+    "k": 10,
+    "removed": "Anton Harrison",
+    "slope": -0.006995542136584404,
+    "p": 0.9727991923646837
+   }
+  ],
+  "leave_two_out": {
+   "pairs": 1225,
+   "b_min": -1.2686086279258353,
+   "b_max": -0.5792238922532265,
+   "share_p_below_05": 1.0,
+   "share_negative": 1.0
+  }
+ },
+ "threshold_sweep": [
+  {
+   "min_snaps": 60,
+   "n": 53,
+   "L1_r": -0.28539068961858377,
+   "L1_p_t": 0.03831870581058885,
+   "L2_slope": -0.7793324400494038,
+   "L2_p": 0.002589783322516068
+  },
+  {
+   "min_snaps": 80,
+   "n": 52,
+   "L1_r": -0.3033718352923403,
+   "L1_p_t": 0.028795451662409384,
+   "L2_slope": -0.8632139192160175,
+   "L2_p": 0.0009937771260684638
+  },
+  {
+   "min_snaps": 100,
+   "n": 50,
+   "L1_r": -0.27090156091159984,
+   "L1_p_t": 0.05705828168986787,
+   "L2_slope": -0.8182498137380555,
+   "L2_p": 0.003955440002116931
+  },
+  {
+   "min_snaps": 120,
+   "n": 49,
+   "L1_r": -0.26498133210337754,
+   "L1_p_t": 0.06576384116980785,
+   "L2_slope": -0.8554948149628484,
+   "L2_p": 0.005858933895616905
+  },
+  {
+   "min_snaps": 150,
+   "n": 49,
+   "L1_r": -0.26498133210337754,
+   "L1_p_t": 0.06576384116980785,
+   "L2_slope": -0.8554948149628484,
+   "L2_p": 0.005858933895616905
+  },
+  {
+   "min_snaps": 200,
+   "n": 44,
+   "L1_r": -0.23288469261008723,
+   "L1_p_t": 0.12818094716474743,
+   "L2_slope": -0.7814059178171917,
+   "L2_p": 0.003730064372131739
+  }
+ ],
+ "L3": {
+  "coef_full": -0.14801148836155625,
+  "jackknife_se": 0.05212072332346905,
+  "t_jack": -2.839781931708328,
+  "loo_min": -0.17926373355006797,
+  "loo_max": -0.1314917722755668,
+  "most_influential": [
+   {
+    "name": "Anthony Belton",
+    "coef_without": -0.179
+   },
+   {
+    "name": "Joe Alt",
+    "coef_without": -0.131
+   },
+   {
+    "name": "Tyler Booker",
+    "coef_without": -0.162
+   },
+   {
+    "name": "Jarrett Patterson",
+    "coef_without": -0.162
+   },
+   {
+    "name": "Anton Harrison",
+    "coef_without": -0.135
+   }
+  ],
+  "greedy_toward_null": [
+   {
+    "k": 1,
+    "removed": "Joe Alt",
+    "coef": -0.1314917722755668
+   },
+   {
+    "k": 2,
+    "removed": "Anton Harrison",
+    "coef": -0.11583722559649495
+   },
+   {
+    "k": 3,
+    "removed": "Ozzy Trapilo",
+    "coef": -0.1011199276953439
+   },
+   {
+    "k": 4,
+    "removed": "J.C. Latham",
+    "coef": -0.08520509640138005
+   },
+   {
+    "k": 5,
+    "removed": "Josh Conerly",
+    "coef": -0.07376486603580408
+   },
+   {
+    "k": 6,
+    "removed": "Troy Fautanu",
+    "coef": -0.06243852905672691
+   },
+   {
+    "k": 7,
+    "removed": "Asim Richards",
+    "coef": -0.05219013127692314
+   },
+   {
+    "k": 8,
+    "removed": "Torricelli Simpkins",
+    "coef": -0.042613735340135905
+   },
+   {
+    "k": 9,
+    "removed": "Nathan Thomas",
+    "coef": -0.03271202514138148
+   },
+   {
+    "k": 10,
+    "removed": "Delmar Glaze",
+    "coef": -0.02233478809684832
+   }
+  ]
+ },
+ "L4": {
+  "coef_full": 0.08220221518366355,
+  "jackknife_se": 0.04744529334701138,
+  "t_jack": 1.7325683831785508,
+  "loo_min": 0.06486433236469993,
+  "loo_max": 0.11054674165920479,
+  "most_influential": [
+   {
+    "name": "J.C. Latham",
+    "coef_without": 0.111
+   },
+   {
+    "name": "Peter Skoronski",
+    "coef_without": 0.1
+   },
+   {
+    "name": "Joe Alt",
+    "coef_without": 0.065
+   },
+   {
+    "name": "Darnell Wright",
+    "coef_without": 0.072
+   },
+   {
+    "name": "Marcus Mbow",
+    "coef_without": 0.072
+   }
+  ],
+  "greedy_toward_null": [
+   {
+    "k": 1,
+    "removed": "Joe Alt",
+    "coef": 0.06486433236469993
+   },
+   {
+    "k": 2,
+    "removed": "Darnell Wright",
+    "coef": 0.05268927527488818
+   },
+   {
+    "k": 3,
+    "removed": "Marcus Mbow",
+    "coef": 0.04093701238751544
+   },
+   {
+    "k": 4,
+    "removed": "Asim Richards",
+    "coef": 0.028987016978367922
+   },
+   {
+    "k": 5,
+    "removed": "Blake Freeland",
+    "coef": 0.01694153619615058
+   },
+   {
+    "k": 6,
+    "removed": "Zach Frazier",
+    "coef": 0.004917212489989382
+   },
+   {
+    "k": 7,
+    "removed": "Jalen Travis",
+    "coef": -0.00011422368323299501
+   },
+   {
+    "k": 8,
+    "removed": "Dominick Puni",
+    "coef": 4.247397491505157e-05
+   },
+   {
+    "k": 9,
+    "removed": "Trevor Keegan",
+    "coef": -1.546363988994674e-06
+   },
+   {
+    "k": 10,
+    "removed": "Ricky Stromberg",
+    "coef": -1.2671898810761408e-05
+   }
+  ]
+ },
+ "sloco_contribution": {
+  "L1": {
+   "full": -0.11960371233331024,
+   "loo_min": -0.19439382301503105,
+   "loo_max": -0.054963858385667086,
+   "most_influential": [
+    {
+     "name": "Patrick Paul",
+     "r2_without": -0.19439382301503105
+    },
+    {
+     "name": "Marcus Mbow",
+     "r2_without": -0.16785823865942917
+    },
+    {
+     "name": "Christian Mahogany",
+     "r2_without": -0.16118079125983686
+    },
+    {
+     "name": "Tate Ratledge",
+     "r2_without": -0.08097328070627619
+    },
+    {
+     "name": "Grey Zabel",
+     "r2_without": -0.07483771713608167
+    },
+    {
+     "name": "Tyler Booker",
+     "r2_without": -0.054963858385667086
+    }
+   ]
+  },
+  "L2": {
+   "full": 0.1576482672394649,
+   "loo_min": 0.061156341421085836,
+   "loo_max": 0.2443409411523073,
+   "most_influential": [
+    {
+     "name": "Marcus Mbow",
+     "r2_without": 0.061156341421085836
+    },
+    {
+     "name": "Ozzy Trapilo",
+     "r2_without": 0.062782460906049
+    },
+    {
+     "name": "Cooper Beebe",
+     "r2_without": 0.1336684322969215
+    },
+    {
+     "name": "Tyler Booker",
+     "r2_without": 0.20339587874099174
+    },
+    {
+     "name": "Jalen Travis",
+     "r2_without": 0.2294351181511084
+    },
+    {
+     "name": "Anthony Belton",
+     "r2_without": 0.2443409411523073
+    }
+   ]
+  }
+ }
+}
