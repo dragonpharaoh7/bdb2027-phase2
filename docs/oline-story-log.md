@@ -38,3 +38,12 @@ Web search was thin. Verified from the NFL Football Operations page: the 2024 wi
 - Rewrite prose in his voice, including slides 7 and 8.
 - The deck renders with substitute fonts here. Benton Sans and Georgia need to be installed on his machine.
 - Decide whether the Kaggle notebook should lead with this story. The notebook still has the earlier structure.
+
+## 7. Phase II to Phase III progression (added after Logan's follow-up)
+Full table, plan criteria and gaps in `docs/oline-phase2-to-phase3.md`. Added a "From Phase II to Phase III" section and table to the paper (about 1,360 words, under the cap) and a progress slide (slide 3) to the deck.
+- Done against the plan: calibration, shrinkage, reliability, better-than-raw test, convergent and face checks, wave subreps, one planned link with permutation and by-class view, exec summary.
+- Added beyond the plan: class-shift finding, team-variance check, held-out stability, outcomes and framings records (PRs 3 to 6, other branches).
+- Said plainly: the headline link is smaller than Phase II (r -0.27 against -0.35), and both measures sit below the 0.60 gate. The improvement is validation, not a bigger result. A per-reversal measure is finer, not more reliable (0.51 against 0.57).
+- Gaps left: Kaggle notebook not run on Kaggle or Public, contribution narrative (individual or group), drill-protocol documentation, old notebooks for Logan's call.
+- Closed here: README Phase III section and story run order in `docs/phase3_README.md`.
+- Phase II figures come from `idea2/decisions.md` and the plan doc. The Phase II paper itself was not readable (chat 97a948b9 returned only its tail), so the Phase II column rests on those records.

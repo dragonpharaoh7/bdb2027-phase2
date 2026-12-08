@@ -35,6 +35,71 @@
    }
   },
   {
+   "layout": "17 Compare // Metric Rows",
+   "eyebrow": "PART THREE // PROGRESS",
+   "pill": "METHOD",
+   "title": "Phase III Validates What Phase II Only Suggested",
+   "subhead": "Same question, four changes. The headline link is smaller, not larger.",
+   "footnote": "*Phase II: idea2/decisions.md. Phase III: docs/oline-phase2-to-phase3.md",
+   "fields": {
+    "Side A Label": "Phase II",
+    "Side A Compare": "BEST OF 11 TESTS",
+    "Side B Label": "Phase III",
+    "Side B Compare": "ONE PLANNED TEST",
+    "Row Label": [
+     "Worst calibration gap",
+     "Player score",
+     "Combine measure",
+     "Link to pressure",
+     "New check",
+     "Worst calibration gap",
+     "Player score",
+     "Combine measure",
+     "Link to pressure",
+     "New check"
+    ],
+    "Row Value": [
+     "4.4 pts",
+     "Raw mean",
+     "Whole drill",
+     "r -0.35",
+     "None",
+     "1.0 pt",
+     "Shrunk",
+     "Per reversal",
+     "r -0.27",
+     "Class shift"
+    ],
+    "Row Delta": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     {
+      "text": "better",
+      "tone": "good"
+     },
+     {
+      "text": "better",
+      "tone": "good"
+     },
+     {
+      "text": "finer",
+      "tone": "muted"
+     },
+     {
+      "text": "smaller",
+      "tone": "muted"
+     },
+     {
+      "text": "new",
+      "tone": "good"
+     }
+    ]
+   }
+  },
+  {
    "layout": "06 Content // Stat Row",
    "eyebrow": "PART TWO // DATA",
    "pill": "METHOD",

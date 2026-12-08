@@ -32,6 +32,19 @@ Figure 2 shows what that means in football terms. I split the 50 linemen into th
 
 The wave drill looks different from class to class. Average push-off was 4.3 yd/s² for the 2023 class, 3.5 for 2024 and 2.8 for 2025, while 40-yard dash speeds stayed the same. This pattern points to a change in how the drill was run or recorded. Because of it, I also compared linemen within their own Combine class. The link in that view is stronger (r = -0.41, interval -0.61 to -0.19). It is negative in each class on its own (2023: -0.45, 2024: -0.53, 2025: -0.35). I chose this view after seeing the class differences, so it reads as a lead and not a separate test.
 
+## From Phase II to Phase III
+
+The Phase II version of this idea tested eleven Combine features against pressure over expected from a linear model and led with the best one (r = -0.35, n 66). Phase III changes the work in four ways.
+
+| | Phase II | Phase III |
+|---|---|---|
+| Pressure model | Linear, worst decile off by 4.4 points | Spline, worst decile off by 1.0 point |
+| Player score | Raw average | Shrunk toward the group average, and checked against the raw rate on held-out snaps |
+| Combine measure | One peak per drill | Push-off scored at each reversal |
+| Link test | Best of 11 | One planned test, a permutation check and a by-class view |
+
+The new checks also found that the wave drill reads lower in each later class, and that both measures are less reliable than hoped. The headline link is smaller than in Phase II (r = -0.27 against -0.35). The gain is in how well the pieces are validated and how plainly the limits are stated.
+
 ## Limitations
 
 The sample is small. Fifty linemen carry the main result, and the class-level intervals for 2023 and 2025 include zero.

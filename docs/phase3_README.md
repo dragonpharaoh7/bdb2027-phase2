@@ -11,6 +11,7 @@ Run from the repo root, with the cleaned parquet files in `data/processed/` (sam
 | 5 | `python idea2/phase3/c_link.py` | Block C: the one primary link test and labeled secondary checks | `C_results.json`, `fig5` |
 | 6 | `python idea2/phase3/d_figures.py` | Reliability summary and class-shift figures | `fig6`, `fig7` |
 | 6b | `python idea2/phase3/e_robustness.py`, `f_estimators.py`, `DRILL=PASS_PRO_MIRROR_DRILL TAG=_mirror python idea2/phase3/b_wave_subreps.py` then `g_mirror.py` | Robustness, errors-in-variables and class/team models, mirror drill | `E_*`, `F*`, `G_mirror.json` |
+| 6c | `PYTHONPATH=. python idea2/story/story_figures.py` | Story figures and numbers (needs steps 1, 3, 5) | `figures/story/`, `docs/story_numbers.json` |
 | 7 | `python kaggle/build_notebook.py` | Rebuilds the self-contained Kaggle notebook (unexecuted). The committed copy was executed once locally from the raw CSVs, 0 errors. | `kaggle/bdb2027_oline_pass_pro.ipynb` |
 
 Other files: `docs/oline-prespec.md` (written before results, with dated amendments), `docs/oline-work-log.md` (every step, result and dead end), `docs/oline-exec-summary.md`.
