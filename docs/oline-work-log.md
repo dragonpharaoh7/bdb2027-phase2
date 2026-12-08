@@ -104,3 +104,13 @@ Variant count before this round: about 25. Round 3 adds the counts shown per ite
 - Named hypothesis arm length: r = +0.18 (95% interval -0.06 to +0.41, p 0.15), the wrong direction. No evidence that longer arms mean less pressure allowed in this sample.
 - Ridge regression on the full position-centered set, nested alpha, leave-one-out: R2 = -0.04, r = 0.00 (n 65, 44 features). Nothing in the Combine measurements, tracked or not, predicts POE out of sample.
 - Reading: the wave remains the only drill feature that ranks at the top, and it did so already in Phase II, so this screen is not independent of it. The NGS scores are not tracking data and cannot serve as the Kaggle bridge, but their sign is plausible (better college production score, less pressure allowed) and worth a line in Discussion.
+
+### R3-E. One-stage multilevel logistic (j_multilevel.py, k_onestage_inference.py; J_multilevel.json, K_onestage_inference.json). Variants: 3 predictors (wave, mirror, arm length)
+- Model: snap-level logistic, pressure ~ spline(dropback) + rush + position + weight + player-level predictor (z-scored), players with 30+ snaps. Skips the two-stage shrinkage step.
+- Dead end first: statsmodels `BinomialBayesMixedGLM` default `fit_vb` left coefficients at the starting values (coef 0, SD 1.0). `fit_map` collapsed the variance components to zero. `fit_vb(scale_fe=True)` with `vcp_p=1.0, fe_p=5.0` converges, but its posterior SDs are mean-field and too narrow, so they are not used for inference.
+- Inference used instead: permutation of the player-level predictor within position x class (400 draws) and a player-cluster bootstrap (300 draws).
+- Results, coefficient per SD of predictor (log-odds):
+  - Wave push-off: -0.176, permutation p 0.0025, bootstrap interval -0.316 to -0.093 (58 players, 32,116 snaps). About -1.4 pp of pressure probability per SD.
+  - Mirror push-off: +0.021, p 0.54, interval -0.059 to +0.115 (61 players).
+  - Arm length: +0.046, p 0.22, interval -0.013 to +0.109 (74 players), wrong direction again.
+- Read: the one-stage model agrees in direction with the class-adjusted two-stage slope and gives a smaller p than the pre-specified two-stage test. That model was chosen after seeing the class shift and the earlier results, about 85 variants have now been looked at, and the wave measure still fails the reliability gate, so this is exploratory support for a lead, not a confirmation. The mirror null and arm-length null are unchanged.
