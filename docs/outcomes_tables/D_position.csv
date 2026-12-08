@@ -1,0 +1,17 @@
+outcome,position,feature,n_players,n_snaps,beta,se,z,p
+Y1_pressure,T,arm_length,35,19665,-0.0197,0.0607,-0.3245,0.7455
+Y1_pressure,T,ten_yd_split,29,16278,0.0496,0.0566,0.875,0.3816
+Y1_pressure,T,forty,29,16278,0.1074,0.0502,2.14,0.0324
+Y1_pressure,T,wing_span,35,19665,0.0033,0.0553,0.0597,0.9524
+Y1_pressure,G,combine_weight,39,20786,-0.0192,0.0401,-0.4784,0.6323
+Y1_pressure,G,bench_reps,15,11891,0.0269,0.0549,0.4894,0.6245
+Y1_pressure,C,three_cone,10,3434,-0.1965,0.1069,-1.8385,0.066
+Y1_pressure,C,short_shuttle,11,4826,-0.2325,0.0898,-2.5885,0.0096
+Y3_fast,T,arm_length,35,19665,0.0461,0.091,0.5066,0.6125
+Y3_fast,T,ten_yd_split,29,16278,0.0895,0.0968,0.924,0.3555
+Y3_fast,T,forty,29,16278,0.2095,0.085,2.4637,0.0138
+Y3_fast,T,wing_span,35,19665,0.0687,0.0818,0.8394,0.4012
+Y3_fast,G,combine_weight,39,20786,0.0228,0.0413,0.5534,0.58
+Y3_fast,G,bench_reps,15,11891,0.0297,0.0626,0.4749,0.6349
+Y3_fast,C,three_cone,10,3434,-0.2086,0.179,-1.1651,0.244
+Y3_fast,C,short_shuttle,11,4826,-0.314,0.1391,-2.2569,0.024

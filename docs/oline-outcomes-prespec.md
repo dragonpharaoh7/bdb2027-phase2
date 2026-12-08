@@ -47,3 +47,8 @@ Reason: the variance components (null models, no Combine features) showed that t
 - E4 reliability uses nearly unpenalized player effects (player SD fixed at 1.0, team effects at their estimated size), because a fully shrunk player effect is constant when the player variance is about 0. Reliability is therefore comparable across outcomes.
 - E5 coefficient-by-season and by-experience runs use the primary feature (NGS athleticism) and the two composites.
 - E1 re-estimates variance components in every fit (not fixed from the null model).
+
+## Amendment 2 (2026-12-08, bug found in my own variance-component optimizer, before any rerun result)
+The first optimizer (Nelder-Mead on log-SDs) stalled at the boundary for the Gaussian outcome Y2: it reported a player SD of 4e-9, but a profile of the marginal likelihood showed it rising by more than 20 log-likelihood units at a player SD near 0.1, and a multi-start L-BFGS-B fit confirms player, offense and defense SDs of about 0.10 for Y2 (log marginal likelihood -36,463 vs -36,581). Y1 was unaffected (0.2018 vs 0.2012). So Amendment 1's statement that Y2 has about zero player variance was wrong. **Y5 (sack) must be rechecked with the new optimizer.**
+- Everything was rerun with the new optimizer (same scripts, same specification). The earlier Nelder-Mead results for E1, E3, E5 were seen before the rerun (the numbers are listed in the log as the first run); the rerun is what is reported.
+- E3, E5 and E6 stay on Y1 and Y3 as written in Amendment 1 (changing them after seeing partial results would be a new fork). Y2 enters E1, E2 and E4 only.

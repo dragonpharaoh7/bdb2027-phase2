@@ -121,16 +121,23 @@ class GLMM:
         return self
 
     def optimize(self, tau0=None, sigma0=1.0):
+        """Maximize the Laplace marginal likelihood over log-SDs (and log sigma if Gaussian). Multi-start L-BFGS-B
+        (a first Nelder-Mead version stalled at the boundary for Y2, see docs/oline-outcomes-log.md)."""
         k = len(self.groups); gauss = self.fam == "gauss"
-        x0 = np.log(np.r_[tau0 if tau0 is not None else np.full(k, 0.3), [sigma0] if gauss else []])
         state = {"th": None}
         def nll(x):
             t = np.exp(x[:k]); s = np.exp(x[k]) if gauss else 1.0
             self.fit(t, s, state["th"]); state["th"] = self.theta
             return -self.lml
-        r = minimize(nll, x0, method="Nelder-Mead", options=dict(xatol=0.02, fatol=0.02, maxiter=80))
-        t = np.exp(r.x[:k]); s = np.exp(r.x[k]) if gauss else 1.0
-        self.fit(t, s, state["th"]); return self
+        best = None
+        starts = [np.full(k, 0.3), np.full(k, 0.08)] if tau0 is None else [np.asarray(tau0)]
+        for st in starts:
+            x0 = np.log(np.r_[st, [sigma0] if gauss else []]); state["th"] = None
+            bnds = [(-7, 1.5)] * k + ([(-3, 3)] if gauss else [])
+            r = minimize(nll, x0, method="L-BFGS-B", bounds=bnds, options=dict(maxiter=60, ftol=1e-9, eps=1e-3))
+            if best is None or r.fun < best.fun: best = r
+        t = np.exp(best.x[:k]); s = np.exp(best.x[k]) if gauss else 1.0
+        self.fit(t, s, None); return self
 
     def coef(self, name):
         i = self.fixed_names.index(name); cov = np.linalg.inv(self.A)
