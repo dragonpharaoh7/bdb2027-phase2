@@ -40,3 +40,23 @@ fig.suptitle("The same drill produces lower push-off and entry speed in each lat
 fig.text(0.01, 0.005, "Each dot is one reversal. Crimson line is the class mean. Wave run-out and 40-yard peak speeds are equal across classes, and 2025 wave clips are shorter (124 vs 161 to 165 frames).", fontsize=7, color=MUTED)
 fig.tight_layout(rect=(0, .03, 1, .93)); fig.savefig(FIG / "fig7_wave_class_shift.png", dpi=200); plt.close()
 print("ok")
+
+# fig8: every link estimate on one axis (correlation scale)
+C = json.load(open(TABLES / "C_results.json")); G = json.load(open(TABLES / "G_mirror.json"))
+sec = C["secondary"]
+rows = [("Wave push-off, pre-specified primary (n 50)", C["primary"]["r"], C["primary"]["boot_lo"], C["primary"]["boot_hi"], "p"),
+        ("Same, Kaggle notebook sample (n 51, one more lineman)", -0.30, -0.54, -0.06, "g"),
+        ("Wave, 3+ reversals only (n 28), uncorrected", sec["players with 3+ subreps"]["r"], sec["players with 3+ subreps"]["fisher_lo"], sec["players with 3+ subreps"]["fisher_hi"], "g"),
+        ("Wave, class offset removed (post hoc, n 50)", sec["POST HOC class-centered push-off vs class-centered POE"]["r"], sec["POST HOC class-centered push-off vs class-centered POE"]["boot_lo"], sec["POST HOC class-centered push-off vs class-centered POE"]["boot_hi"], "g"),
+        ("Phase II whole-shuffle peak accel (n 64)", sec["Phase II whole-shuffle peak accel (rel 0.57), all 120 reps"]["r"], sec["Phase II whole-shuffle peak accel (rel 0.57), all 120 reps"]["fisher_lo"], sec["Phase II whole-shuffle peak accel (rel 0.57), all 120 reps"]["fisher_hi"], "g"),
+        ("Mirror push-off, reliable and stable (n 53)", G["link_position_centered"]["r"], G["link_position_centered"]["lo"], G["link_position_centered"]["hi"], "m")]
+fig, ax = plt.subplots(figsize=(10, 4.6))
+for i, (lab, r, lo, hi, k) in enumerate(rows):
+    col = {"p": IU_RED, "g": "#A9B2BA", "m": INK}[k]
+    ax.plot([lo, hi], [i, i], color=col, lw=3, solid_capstyle="round"); ax.plot(r, i, "o", color=col, ms=9)
+    ax.text(0.62, i, f"r = {r:.2f}", va="center", fontsize=9.5, color=MUTED)
+ax.axvline(0, color=INK, lw=1); ax.set_yticks(range(len(rows)), [r[0] for r in rows], fontsize=9.5); ax.invert_yaxis()
+ax.set_xlim(-0.85, 0.85); ax.set_xlabel("Correlation with shrunk POE, 95% interval")
+ax.set_title("The wave link leans negative; the mirror drill, the more reliable measure, shows none")
+fig.text(0.01, 0.005, "Crimson: the one pre-specified test. Grey: secondary or post hoc. Dark: mirror drill. About 25 variants examined in total.", fontsize=7, color=MUTED)
+fig.tight_layout(rect=(0, .03, 1, 1)); fig.savefig(FIG / "fig8_link_estimates.png", dpi=200); plt.close()
