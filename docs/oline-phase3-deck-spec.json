@@ -1,0 +1,226 @@
+{
+ "pills": [
+  "QUESTION",
+  "METHOD",
+  "FINDING"
+ ],
+ "slides": [
+  {
+   "layout": "01 Title",
+   "title": "OL PASS PROTECTION",
+   "fields": {
+    "Subtitle": "Pressure over expected and the Combine wave drill // NFL Big Data Bowl 2027",
+    "Presenter": "M.S. Sports Analytics, IU Indianapolis"
+   },
+   "notes": "Draft built from docs/oline-work-log.md. Present the Combine link as a lead, not a finding."
+  },
+  {
+   "layout": "04 Executive Summary",
+   "eyebrow": "OVERVIEW // SUMMARY",
+   "title": "A Sound Metric, a Weak Bridge to the Combine",
+   "subhead": "65 linemen with 100+ regular-season pass-block snaps, 2023 to 2025",
+   "footnote": "*NFL Big Data Bowl 2027 tracking; code in bdb2027-phase2, branch oline-phase3",
+   "pill": "FINDING",
+   "fields": {
+    "Headline Finding": "Pressure over expected is calibrated and slightly beats raw pressure rate, but its reliability is about 0.5. The wave drill push-off leans negative against it (r = -0.27) and the evidence does not clear zero.",
+    "Point Head": [
+     "The metric holds up",
+     "Reliability is the weak spot",
+     "The bridge is a lead"
+    ],
+    "Point Body": [
+     "Held-out AUC 0.77, every decile within one point. Shrunk POE predicts held-out snaps better than raw rate in 97% of 200 splits, by a small margin.",
+     "Split-half reliability is 0.51 at 100 snaps, against 0.66 for raw rate. Teams explain 61% of POE spread, about 45% is expected by chance.",
+     "One pre-specified test: r = -0.27, interval -0.51 to -0.02, p = 0.055. The mirror drill, the more reliable one, shows no link."
+    ]
+   }
+  },
+  {
+   "layout": "06 Content // Stat Row",
+   "eyebrow": "DATA // SAMPLE",
+   "title": "The Sample Is Small by Construction",
+   "subhead": "Regular season, no pressure inside the first 1.5 s, at least one rusher",
+   "footnote": "*player_play.csv, players.csv, combine_tracking.csv; 0-rusher snaps dropped (none had pressure)",
+   "pill": "METHOD",
+   "fields": {
+    "Stat Label": [
+     "PASS-BLOCK SNAPS",
+     "LINEMEN, 100+ SNAPS",
+     "PRESSURE RATE",
+     "LINEMEN WITH WAVE DATA"
+    ],
+    "Stat Value": [
+     "46,364",
+     "65",
+     "8.7%",
+     "119"
+    ],
+    "Stat Qualifier": [
+     "after sample rules",
+     "89 linemen overall",
+     "after the sample rules",
+     "50 with 2+ reversals and POE"
+    ],
+    "Supporting Area": "Rushers are not tracked. Pressure depends on who the lineman faced, and only the number of rushers is in the data."
+   }
+  },
+  {
+   "layout": "12 Content // Process Flow",
+   "eyebrow": "METHOD // METRIC",
+   "title": "POE Compares Each Snap to What Was Expected",
+   "subhead": "Logistic model, out-of-sample by player",
+   "footnote": "*Spline on dropback time capped at 6 s; 5-fold CV holds out whole players; seed 2027",
+   "pill": "METHOD",
+   "fields": {
+    "Step Title": [
+     "Expected",
+     "Observe vs expect",
+     "Shrink",
+     "Validate"
+    ],
+    "Step Body": [
+     "Logistic on a 4-df spline of dropback time, rushers (1 or 2+), position and Combine weight.",
+     "Pressure (0 or 1) minus expected pressure on every snap, averaged per lineman.",
+     "Empirical Bayes pulls low-snap linemen toward the mean in proportion to their noise.",
+     "Calibration by decile, split-half reliability by game, held-out test against raw pressure rate."
+    ],
+    "Outcome Label": "RESULT",
+    "Outcome Body": "Calibrated within one point; reliability 0.51; small gain over raw rate."
+   }
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "RESULTS // VALIDATION",
+   "title": "Expected Pressure Is Calibrated on Held-Out Players",
+   "subhead": "Observed vs predicted pressure by decile of predicted pressure",
+   "footnote": "*5-fold CV grouped by player; AUC 0.767, log loss 0.2570",
+   "pill": "FINDING",
+   "fields": {
+    "Insight Label": "WHAT IT SHOWS",
+    "Insight Head": "Every decile sits within one point of the line",
+    "Insight Body": "A linear dropback term missed by more than four points at the extremes. The spline fixes that.\n\nCalibration does not make the metric reliable. Reliability is the next slide."
+   },
+   "image": "/home/user/bdb2027-phase2/figures/phase3/fig1_calibration.png"
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "RESULTS // RELIABILITY",
+   "title": "POE and the Wave Push-Off Both Sit Near 0.5",
+   "subhead": "Reliability of every measure tried, against the 0.60 gate",
+   "footnote": "*Halves cut by game (POE) or by reversals (Combine); Spearman-Brown",
+   "pill": "FINDING",
+   "fields": {
+    "Insight Label": "WHAT IT SHOWS",
+    "Insight Head": "Raw rate is steadier than POE",
+    "Insight Body": "Raw pressure rate carries stable team and scheme context. POE removes part of it and keeps a noisier remainder.\n\nPOE reaches 0.6 only for linemen with 300+ snaps."
+   },
+   "image": "/home/user/bdb2027-phase2/figures/phase3/fig6_reliability_all.png"
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "RESULTS // DRILL DATA",
+   "title": "The Wave Drill Changes by Combine Class",
+   "subhead": "Push-off and entry speed per reversal, by draft class",
+   "footnote": "*Wave drill, Combine tracking; 40 peak speed 9.41, 9.40, 9.38 yd/s by class",
+   "pill": "FINDING",
+   "fields": {
+    "Insight Label": "WHAT IT SHOWS",
+    "Insight Head": "Same athletes, different drill",
+    "Insight Body": "Push-off falls from 4.3 to 3.5 to 2.8 yd/s2. 40 speed does not move, and 2025 clips are shorter. This looks like a protocol change.\n\nRemoving the class offset drops push-off reliability from 0.51 to 0.20. The mirror drill does not shift."
+   },
+   "image": "/home/user/bdb2027-phase2/figures/phase3/fig7_wave_class_shift.png"
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "RESULTS // THE LINK",
+   "title": "The Wave Link Leans Negative; the Mirror Shows None",
+   "subhead": "Correlation with shrunk POE, 95% interval",
+   "footnote": "*About 25 variants examined; one pre-specified test (crimson). Others are secondary or post hoc",
+   "pill": "FINDING",
+   "fields": {
+    "Insight Label": "WHAT IT SHOWS",
+    "Insight Head": "Borderline, unreplicated, drill-dependent",
+    "Insight Body": "Pre-specified: r = -0.27, p = 0.055, n = 50. One extra lineman moves p to 0.031.\n\nWith class fixed effects the slope doubles, but that model came after seeing the class shift. The mirror drill is reliable and shows r = +0.11."
+   },
+   "image": "/home/user/bdb2027-phase2/figures/phase3/fig8_link_estimates.png"
+  },
+  {
+   "layout": "08 Content // Two Column",
+   "eyebrow": "RESULTS // WHAT HELD",
+   "title": "Three Things Held, Three Did Not",
+   "subhead": "Against the pre-specified checks",
+   "footnote": "*docs/oline-prespec.md, committed before results",
+   "pill": "FINDING",
+   "fields": {
+    "Column Head": [
+     "What held",
+     "What did not"
+    ],
+    "Column Body": [
+     "Calibration within one point on held-out players.\n\nShrunk POE beats raw rate on held-out snaps.\n\nThe wave push-off direction matches the Phase II lead.",
+     "POE reliability did not reach 0.60 at 100 snaps.\n\nThe wave push-off reliability did not reach 0.60.\n\nThe link did not clear p = 0.05, and the mirror drill showed none."
+    ]
+   }
+  },
+  {
+   "layout": "24 Methodology + Definitions",
+   "eyebrow": "APPENDIX // TERMS",
+   "title": "Terms Used in the Headline Figures",
+   "subhead": "Definitions as implemented in the repository",
+   "footnote": "*idea2/phase3/*.py; docs/oline-prespec.md",
+   "pill": "METHOD",
+   "fields": {
+    "Term": [
+     "POE",
+     "Shrunk POE",
+     "Reliability",
+     "Gate",
+     "Subrep",
+     "Push-off",
+     "Class offset",
+     "Primary test"
+    ],
+    "Definition": [
+     "Pressure allowed minus expected pressure, mean per lineman. Lower is better.",
+     "Empirical-Bayes estimate pulled toward the mean by sampling noise.",
+     "Split-half correlation stepped up with Spearman-Brown.",
+     "Reliability of at least 0.60, the bar used for every measure.",
+     "One stretch of the wave drill between two speed troughs below 1.2 yd/s.",
+     "Peak smoothed acceleration in the 0.6 s after a trough.",
+     "Difference in a drill metric between draft classes.",
+     "Shrunk POE vs mean wave push-off, within position, n = 50."
+    ]
+   }
+  },
+  {
+   "layout": "23 Recommendations",
+   "eyebrow": "NEXT STEPS // THE ASK",
+   "title": "Four Things I Would Do With More Time",
+   "subhead": "Replace this copy before presenting. Recommendations are written by a human",
+   "footnote": "*Placeholder copy. Layout 23 gives recommendations a shape, not a draft",
+   "pill": "FINDING",
+   "fields": {
+    "Rec Head": [
+     "[ Write the first recommendation here ]",
+     "[ Write the second recommendation here ]",
+     "[ Write the third recommendation here ]",
+     "[ Write the fourth recommendation here ]"
+    ],
+    "Rec Body": [
+     "The evidence and the ask, in your own words.",
+     "One or two sentences. Name the number it rests on.",
+     "If it needs more than two sentences it is probably two recommendations.",
+     "Four is the ceiling."
+    ]
+   }
+  },
+  {
+   "layout": "27 Closing",
+   "title": "THANK YOU",
+   "fields": {
+    "Closing Line": "Questions are welcome, along with the work log for any step.",
+    "Contact": "Logan Johnson // IU Indianapolis"
+   }
+  }
+ ]
+}
