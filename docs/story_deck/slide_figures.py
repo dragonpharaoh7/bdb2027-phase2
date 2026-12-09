@@ -53,7 +53,7 @@ def flipd(d): return dict(r=-d["r"], lo=-d["hi"], hi=-d["lo"], n=d.get("n", 0))
 N3 = json.load(open(ROOT/"docs"/"story_numbers3.json"))["measures"]
 fig, axs = plt.subplots(1, 2, figsize=(8.2, 4.8), sharey=True)
 labs = [m["label"] for m in N3]
-for ax, key, ttl, flip in [(axs[0], "draft", "Drafted earlier", False), (axs[1], "poe", "Less pressure allowed", True)]:
+for ax, key, ttl, flip in [(axs[0], "draft", "Drafted earlier", False), (axs[1], "poe", "Less pressure allowed", False)]:
     for i, m in enumerate(N3):
         d = m[key]; yy = len(N3)-1-i
         if d is None: continue
@@ -71,3 +71,25 @@ items = [("All 50 linemen", dict(flipd(N1["pooled"]), n=50), IU_RED), ("Within C
          ("  2023 class", flipd(bc["2023"]), INK), ("  2024 class", flipd(bc["2024"]), INK), ("  2025 class", flipd(bc["2025"]), INK),
          ("Teammates only", flipd(N1["teammates"]), MUTED)]
 forest(ax, items, (-0.8, 1.0), "Correlation of Push with pressure avoided"); save(fig, "s_lead.png")
+
+# annotated wave rep for the opening slide
+import pandas as pd
+CLEAN, OUTP = T["g"]["CLEAN"], T["g"]["OUT"]
+c = pd.read_parquet(CLEAN/"combine_tracking.parquet")
+w = c[c.drill_name.eq("FIVE_YARD_WAVE_DRILL_SLIDE_AND_SHUFFLE") & c.entity_type.eq("PLAYER") & ~c.glitch_track].copy()
+w["time"] = pd.to_datetime(w.time); w = w.sort_values(["event_id", "time"]); w["t"] = (w.time - w.groupby("event_id").time.transform("first")).dt.total_seconds().round(1)
+Sb = pd.read_parquet(OUTP/"wave_subreps.parquet"); cnt = Sb.groupby("event_id").size(); ev = cnt[cnt == 4].index
+pick = Sb[Sb.event_id.isin(ev)].groupby("event_id").push.mean().sort_values().index; e = pick[len(pick)//2]
+r1 = w[w.event_id == e]; t = r1.t.to_numpy(); a = r1.a_sg.to_numpy(); ss = Sb[Sb.event_id == e].sort_values("t_trough"); m = t <= ss.t_trough.max() + 1.2
+fig, ax = plt.subplots(figsize=(12.3, 5.0)); ax.plot(t[m], a[m], color=GRAY, lw=3); ax.axhline(0, color=RULE, lw=1)
+for k, (_, row) in enumerate(ss.iterrows()):
+    tt = row.t_trough; ax.axvline(tt, color=MUTED, ls=":", lw=1.2)
+    tp = tt + row.t_push; ax.plot(tp, row.push, "o", color=IU_RED, ms=13, zorder=3)
+    past = (t < tt) & (t >= tt - .6); tb = t[past][np.argmin(a[past])]; ax.plot(tb, a[past].min(), "o", color=INK, ms=13, zorder=3)
+    if k == 0:
+        ax.annotate("PUSH\nthe burst out of the turn", (tp, row.push), xytext=(0.05, 3.1), fontsize=14, fontweight="bold", color=IU_RED, va="bottom", arrowprops=dict(arrowstyle="-", color=IU_RED, lw=1.2))
+        ax.annotate("BRAKE\nthe stop into it", (tb, a[past].min()), xytext=(0.05, -2.6), fontsize=14, fontweight="bold", color=INK, va="top", arrowprops=dict(arrowstyle="-", color=INK, lw=1.2))
+t0, t1 = ss.t_trough.min(), ss.t_trough.max(); ymax = a[m].max() + 1.4
+ax.annotate("", (t1, ymax - .5), (t0, ymax - .5), arrowprops=dict(arrowstyle="<->", color=MUTED, lw=1.6)); ax.text((t0 + t1)/2, ymax - .35, "TEMPO: how many turns per second", ha="center", va="bottom", fontsize=13, fontweight="bold", color=MUTED)
+ax.set_ylim(a[m].min() - 1.0, ymax + .6); ax.set_xlabel("Seconds into one Combine wave-drill rep", fontsize=13); ax.set_ylabel("Acceleration (yd/s$^2$)", fontsize=13)
+save(fig, "s_trace.png")

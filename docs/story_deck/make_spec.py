@@ -64,31 +64,63 @@ S.append(slide("09 Content // Three Cards", "What the Wave Drill Says and Does N
  notes="Backup slide. What the drill says, what it does not say, and what is unclear."))
 
 # ---- five-slide main talk, closing, then appendix (skippable) ----
-M = []
-M.append(slide("14 Content // Chart + Insight", "Does the Wave Drill Predict Pass Protection?", "INSIDE THE WAVE DRILL // BDB 2027", "QUESTION", "Combine sensor tracking against NFL pressure, 50 offensive linemen, 2023 to 2025 classes", "*NFL Big Data Bowl 2027 Combine tracking, 5-yard wave drill, one lineman's rep.",
+OM = []
+OM.append(slide("14 Content // Chart + Insight", "Does the Wave Drill Predict Pass Protection?", "INSIDE THE WAVE DRILL // BDB 2027", "QUESTION", "Combine sensor tracking against NFL pressure, 50 offensive linemen, 2023 to 2025 classes", "*NFL Big Data Bowl 2027 Combine tracking, 5-yard wave drill, one lineman's rep.",
  ins("THREE WAVE-DRILL SCORES", "Push, Brake and Tempo", "Each reversal is a turn. Push is the burst out of it. Brake is the stop into it. Tempo is turns per second.\n\nGame side: pressure allowed over expected, 65 linemen with 100+ snaps, 50 scored in the drill."), img="story_fig1_pushoff.png",
  notes="One question. Does a Combine drill tell us anything about pass protection in the NFL? The wave drill is a string of direction changes, like a pass set. I score three things. Push is the burst out of a turn. Brake is the stop into it. Tempo is turns per second. Fifty linemen. Logan Johnson, IU Indianapolis."))
-M.append(slide("14 Content // Chart + Insight", "Pressure Is Scored Against the Situation", "PART ONE // MEASURE", "METHOD", "Predicted against observed pressure rate, held-out linemen, ten risk groups", "*Source: NFL Big Data Bowl 2027, regular-season OL pass-block snaps, 2023 to 2025.",
+OM.append(slide("14 Content // Chart + Insight", "Pressure Is Scored Against the Situation", "PART ONE // MEASURE", "METHOD", "Predicted against observed pressure rate, held-out linemen, ten risk groups", "*Source: NFL Big Data Bowl 2027, regular-season OL pass-block snaps, 2023 to 2025.",
  ins("HOW FAR TO TRUST IT", "Accurate, but noisy per lineman", "A long dropback against a blitz is not a quick throw, so each lineman is scored against what the situation predicted.\n\nAUC 0.77, calibrated within one point. Reliability of the lineman score is 0.51, so this is a lead."), img="s_calibration.png",
  notes="A long dropback against a blitz is not a quick throw. So I score each lineman against what the situation predicted. The model is calibrated within one point. The lineman score is noisy. Reliability is 0.51. So everything after this is a lead."))
-M.append(slide("14 Content // Chart + Insight", "Lead: Higher Push, Less Pressure Than Expected", "PART TWO // LEAD FINDING", "FINDING", "Correlation of Push with pressure avoided over expected, several views", "*Intervals 95%. Within class compares linemen with others in their own Combine class.",
+OM.append(slide("14 Content // Chart + Insight", "Lead: Higher Push, Less Pressure Than Expected", "PART TWO // LEAD FINDING", "FINDING", "Correlation of Push with pressure avoided over expected, several views", "*Intervals 95%. Within class compares linemen with others in their own Combine class.",
  ins("THE LEAD", "Quickest third: 1.3 fewer points", "Quickest third of Push allowed 0.4 points under expected, slowest 0.8 over. Raw rate 8.0% against 10.6%.\n\nr = +0.41 within class, same sign in all three classes. Near zero among teammates."), img="s_lead.png",
  notes="This is the lead. The quickest third by Push allowed 1.3 fewer pressure points than the slowest third. Eight percent against ten point six in raw rate. Within class the correlation is about plus 0.4. It is positive in every class. Among teammates it fades. It is a lead, not a proof."))
-M.append(dict(layout="10 Content // Quad Grid", eyebrow="PART THREE // INSIDE THE DRILL", pill="FINDING", title="Four Findings From Inside the Drill", subhead="Eleven drill parts against ten in-game aspects, within position and Combine class",
+OM.append(dict(layout="10 Content // Quad Grid", eyebrow="PART THREE // INSIDE THE DRILL", pill="FINDING", title="Four Findings From Inside the Drill", subhead="Eleven drill parts against ten in-game aspects, within position and Combine class",
  footnote="*Exploratory. 16 of 110 map cells clear zero, about 5 by chance. Details in the appendix.",
  fields={"Quad Label": ["1. STOP AND GO ARE ONE SIGNAL", "2. TEMPO IS SEPARATE", "3. TACKLES CARRY THE LINK", "4. THE SET IS NOT DESCRIBED"],
   "Quad Value": ["+0.03", "-0.38", "+0.57", "about 0"],
   "Quad Body": ["Brake goes with less pressure (+0.34), but nothing is left once Push is removed. They correlate at 0.80.", "More turns per second, more pressure, same sign in every class. The same linemen set faster (+0.37).", "Push against pressure avoided among tackles (n 23). Guards +0.17 (n 22). Centers too few.", "Retreat depth, first movement, gap held and sacks show nothing with Push or Brake."]},
  notes="Four findings from taking the drill apart. One. Stop and go are one signal. Brake adds nothing after Push. Two. Tempo is separate. More turns per second means more pressure, yet a faster set. I cannot explain that. Three. Tackles carry the Push link. Four. The drill says little about how a set looks. All exploratory."))
-M.append(dict(layout="08 Content // Two Column", eyebrow="PART FOUR // LIMITS AND NEXT STEPS", pill="FINDING", title="A Lead Worth Checking, Not Yet a Finding", subhead="What limits it and what would firm it up", footnote="*These are correlations, not causes. Many drills and subgroups were examined.",
+OM.append(dict(layout="08 Content // Two Column", eyebrow="PART FOUR // LIMITS AND NEXT STEPS", pill="FINDING", title="A Lead Worth Checking, Not Yet a Finding", subhead="What limits it and what would firm it up", footnote="*These are correlations, not causes. Many drills and subgroups were examined.",
  fields={"Column Head": ["What limits it", "What comes next"],
   "Column Body": ["Fifty linemen carry the result, and two of three class intervals include zero.\n\nBoth measures are noisy, with reliability near 0.5.\n\nTeams explain much of pressure, and the rusher is not tracked.\n\nThe drill reads lower in each later class for an undocumented reason.",
    "Confirm how the drill was run in each class.\n\nRepeat on the next Combine class and more seasons.\n\nTest Tempo and the tackle split directly, since they are the most independent.\n\nAdd the rusher each lineman faced. If it holds, a high Push is a reason to watch film, not a draft grade."]},
  notes="Limits. Fifty linemen. Noisy measures. Team context. A drill that changed between classes. These are correlations. Next steps. Confirm the drill protocol. Repeat on the next class. Test Tempo and tackles. Add the rusher. If it holds, a high Push is a reason to watch film. It is not a draft grade."))
-closing = S[14]; closing['notes'] = "That is the story. A hard push goes with less pressure. I am happy to take questions. Backup slides follow."
-def app(x, sub=None, eyebrow="APPENDIX"):
-    x = dict(x); x['eyebrow'] = eyebrow + " // " + x.get('eyebrow', '').split('// ')[-1] if x.get('eyebrow') else eyebrow; x['pill'] = "none"; return x
-A = [app(S[4]), app(S[2]), app(S[5]), app(S[7]), app(S[8]), app(S[9]), app(S[10]), app(S[11]), app(S[12]), app(S[13]), app(S[15])]
-S = M + [closing] + A
-json.dump(dict(pills=["QUESTION", "METHOD", "FINDING"], slides=S), open('docs/story_deck/deck_spec.json', 'w'), indent=1)
+closing = S[14]; closing['notes'] = "That is the story. A hard push goes with less pressure. It is a lead, not a proof. I am happy to take questions. Backup slides follow."
+def app(x, eyebrow="APPENDIX"):
+    x = copy.deepcopy(x); x['eyebrow'] = eyebrow + " // " + x.get('eyebrow', '').split('// ')[-1] if x.get('eyebrow') else eyebrow; x['pill'] = "none"
+    if x['layout'].startswith('14'):      # no boxed right rail: full-width image slide, the takeaway moves into the subhead
+        f = x['fields']; body = f['Insight Body'].split("\n\n")[0].replace("\n", " ")
+        x['layout'] = "05 Content // Open Canvas"; x['subhead'] = f['Insight Head'][:88]; x['fields'] = {"Content": "x"}
+    return x
+NM = []
+NM.append(dict(layout="05 Content // Open Canvas", eyebrow="INSIDE THE WAVE DRILL // BDB 2027", pill="none", title="A Pass Set Is a String of Turns. So Is the Wave Drill.", subhead="One lineman, one Combine rep: every turn has a stop, a push, and a pace", footnote="*NFL Big Data Bowl 2027 Combine tracking, one lineman's rep.",
+ fields={"Content": "x"}, img="s_trace.png",
+ notes="A pass blocker sets, slides, and turns, over and over. The Combine wave drill asks a lineman to do a version of that, with sensors recording ten times a second. Every turn has a stop into it, a push out of it, and a pace. I call them Brake, Push and Tempo. The question is simple. Does any of that show up in the NFL? Logan Johnson, IU Indianapolis."))
+NM.append(dict(layout="13 Content // Before + After", eyebrow="THE TENSION", pill="none", title="The Draft Pays for Size and Speed. Pressure Does Not Care.", subhead="Correlation with being drafted earlier, against correlation with allowing less pressure",
+ footnote="*Combine weight and sensor 40-yard peak speed, Push from the wave drill. Overall correlations, 50 to 89 linemen.",
+ fields={"Period Label": ["WHAT THE DRAFT REWARDS", "WHAT PREDICTS LESS PRESSURE"],
+  "BA Label": ["WEIGHT", "40-YARD PEAK SPEED", "WAVE-DRILL PUSH", "WEIGHT", "40-YARD PEAK SPEED", "WAVE-DRILL PUSH"],
+  "BA Value": ["+0.21", "+0.26", "+0.09", "+0.01", "+0.06", "+0.27"],
+  "BA Note": ["Heavier linemen go earlier.", "Faster linemen go earlier.", "Quick feet are barely rewarded.", "Heavier linemen do not allow less pressure.", "Faster linemen do not either.", "The one Combine score that does."],
+  "BA Delta": [{"text": "no link", "tone": "muted"}, {"text": "no link", "tone": "muted"}, {"text": "a link", "tone": "good"}]},
+ notes="Here is the tension. The draft rewards weight and forty speed. Heavier and faster linemen go earlier. But neither one goes with less pressure. The one Combine score that does is Push from the wave drill, and the draft barely rewards it. I mean overall correlations here, among 50 to 89 linemen. So the question is whether quick feet are being missed."))
+NM.append(dict(layout="07 Content // KPI Hero", eyebrow="THE REVEAL", pill="none", title="Quick Feet Showed Up in the Pressure Numbers", subhead="Pressure allowed over expected, by third of Push, same position and Combine class",
+ footnote="*50 linemen, exploratory. Overall r = +0.27 with pressure avoided (interval 0.02 to 0.51); +0.41 within class.",
+ fields={"KPI Value": "1.3", "KPI Caption": "fewer points of pressure than expected for the quickest third of linemen on Push, against the slowest third.",
+  "Side Label": ["RAW PRESSURE RATE", "WITHIN COMBINE CLASS", "CLASSES WITH THE SAME SIGN"], "Side Value": ["8.0%", "+0.41", "3 of 3"],
+  "Side Delta": [{"text": "vs 10.6%", "tone": "muted"}, {"text": "r", "tone": "muted"}, {"text": "2023 to 25", "tone": "muted"}]},
+ notes="This is the reveal. Sort the fifty linemen into thirds by Push. The quickest third allowed one point three fewer pressure points than the slowest third. In raw rate that is eight percent against ten point six. Within each Combine class the link points the same way, all three times. I call it a lead. Fifty linemen, a noisy measure, and the interval just reaches zero overall."))
+NM.append(dict(layout="12 Content // Process Flow", eyebrow="TAKING THE DRILL APART", pill="none", title="Taking the Drill Apart: Four Findings", subhead="Eleven parts of the drill against ten in-game aspects", footnote="*Exploratory. 16 of 110 cells clear zero, about 5 by chance. Details in the appendix.",
+ fields={"Step Title": ["Stop and go are one signal", "Tempo breaks the pattern", "Tackles carry it", "The set stays quiet"],
+  "Step Body": ["Brake goes with less pressure, but adds nothing once Push is removed.", "More turns per second means more pressure, yet a faster set. Unexplained.", "Push against pressure avoided: tackles +0.57, guards +0.17.", "Retreat depth, first movement, gap and sacks show nothing."],
+  "Outcome Label": "WHAT IT TELLS US", "Outcome Body": "The wave drill says something about the pressure outcome. It says little about how a set looks."},
+ notes="I took the drill apart. Four things. One. Stopping hard and pushing hard are one signal. Two. Tempo is separate. More turns per second goes with more pressure, yet a faster set. I cannot explain that. Three. Tackles carry the link, plus point five seven against plus point one seven for guards. Four. The set itself stays quiet. Retreat depth, first movement, gap and sacks show nothing. Sixteen of one hundred ten cells clear zero, and chance gives about five. All exploratory."))
+NM.append(dict(layout="23 Recommendations", eyebrow="WHAT IT MEANS", pill="none", title="What It Means for Scouting, and What Comes Next", subhead="A lead worth checking, not yet a finding", footnote="*Fifty linemen, noisy measures, correlations only. The drill also reads lower in each later class.",
+ fields={"Rec Head": ["Watch the film", "Ask how the drill was run", "Test it again", "Add the rusher"],
+  "Rec Body": ["A high Push is a reason to look at a prospect's pass sets on film. It is not a draft grade.", "The drill reads lower in each later class. Confirm the protocol before comparing years.", "Repeat on the next Combine class, and test Tempo and the tackle split first.", "Pressure depends on who the lineman faced. Match each lineman to the rushers faced."]},
+ notes="What does it mean for scouting? A high Push is a reason to watch film. It is not a draft grade. Ask how the drill was run, because it reads lower in each later class. Test it again on the next class. Test Tempo and tackles first. And add the rusher, because pressure depends on who the lineman faced. Fifty linemen. Correlations only. A lead worth checking."))
+A = [app(OM[0]), app(OM[1]), app(OM[2]), app(OM[3]), app(OM[4])] if False else [app(OM[1]), app(OM[2]), app(OM[3]), app(OM[4]), app(S[4]), app(S[2]), app(S[5]), app(S[7]), app(S[8]), app(S[9]), app(S[10]), app(S[11]), app(S[15])]
+S = NM + [closing] + A
+for x in S: x.pop("pill", None)
+json.dump(dict(pills=[], slides=S), open('docs/story_deck/deck_spec.json', 'w'), indent=1)
 print(len(S))
