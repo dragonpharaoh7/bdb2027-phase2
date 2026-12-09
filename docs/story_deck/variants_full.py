@@ -1,5 +1,6 @@
 """Same message, three designs per beat. A = slides_full.py (f1..f5); B and C drawn here. Run: PYTHONPATH=. python docs/story_deck/variants_full.py -> figures/story/deck/v{beat}{A,B,C}.png"""
-import runpy
+import runpy, os
+NOTAG = os.environ.get("NOTAG") == "1"
 from pathlib import Path
 import numpy as np, pandas as pd, matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -12,7 +13,8 @@ INK, CR, CREAM, MUTE, SLATE, GN, RD, LR = "#0E1825", "#990000", "#EDEBEB", "#A0A
 OUT = ROOT/"figures/story/deck"; W, H = 13.333, 7.5; plt.rcParams.update({"font.family": "DejaVu Sans"})
 def canvas(bg, tag):
     fig = plt.figure(figsize=(W,H), facecolor=bg); ax = fig.add_axes([0,0,1,1]); ax.set_xlim(0,W); ax.set_ylim(0,H); ax.axis("off")
-    ax.text(W-0.3, H-0.25, f"OPTION {tag}", fontsize=10, fontweight="bold", color=MUTE if bg in (INK, CR) else SLATE, ha="right", va="top"); return fig, ax
+    if not NOTAG: ax.text(W-0.3, H-0.25, f"OPTION {tag}", fontsize=10, fontweight="bold", color=MUTE if bg in (INK, CR) else SLATE, ha="right", va="top")
+    return fig, ax
 def inset(fig, box, bg, fg):
     ax = fig.add_axes(box, facecolor=bg)
     for s in ["top","right"]: ax.spines[s].set_visible(False)
@@ -21,7 +23,8 @@ def inset(fig, box, bg, fg):
 def save(fig, n): fig.savefig(OUT/f"v{n}.png", dpi=150, facecolor=fig.get_facecolor()); plt.close(fig)
 def asA(n, src):
     im = plt.imread(OUT/src); fig = plt.figure(figsize=(W,H)); ax = fig.add_axes([0,0,1,1]); ax.imshow(im); ax.axis("off")
-    ax.text(im.shape[1]-40, 35, f"OPTION {n}", fontsize=10, fontweight="bold", color=SLATE, ha="right", va="top"); save(fig, n)
+    if not NOTAG: ax.text(im.shape[1]-40, 35, f"OPTION {n}", fontsize=10, fontweight="bold", color=SLATE, ha="right", va="top")
+    save(fig, n)
 for k, f in zip("12345", ["f1","f2","f3","f4","f5"]): asA(k+"A", f+".png")
 def trace(ax, fg, push_c, brake_c, line_c, fs=15):
     ax.plot(t[m], a[m], color=line_c, lw=3.6); ax.axhline(0, color=SLATE, lw=.8)
