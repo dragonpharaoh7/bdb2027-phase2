@@ -1,0 +1,26 @@
+{
+ "quarters": [
+  1.032903412152002,
+  0.3828493603110992,
+  -1.1217708573030925,
+  -1.2987636726009189
+ ],
+ "rule_late_quick": {
+  "names": [
+   "Aireontae Ersery",
+   "Ozzy Trapilo",
+   "Jalen Travis"
+  ],
+  "better": 2,
+  "n": 3
+ },
+ "rule_early_slow": {
+  "names": [
+   "Paris Johnson",
+   "J.C. Latham",
+   "Armand Membou"
+  ],
+  "worse": 2,
+  "n": 3
+ }
+}
