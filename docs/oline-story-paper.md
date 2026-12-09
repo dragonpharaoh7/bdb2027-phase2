@@ -24,9 +24,9 @@ The data come from the NFL Big Data Bowl 2027 release. Combine tracking covers t
 
 ## Lead finding: Push and pressure
 
-Quicker push-off goes with less pressure over expected (r = -0.27, 95% interval -0.51 to -0.02, n = 50, permutation p = 0.055). Figure 2 puts that in football terms. Split into thirds by push, the quickest third allowed 0.4 points less pressure than expected and the slowest 0.8 points more, a gap of 1.3 points (0.4 to 2.1). Raw pressure rate was 8.0 percent against 10.6 percent.
+Quicker push-off goes with less pressure over expected (r = +0.27 with pressure avoided, 95% interval 0.02 to 0.51, n = 50, permutation p = 0.055). Figure 2 puts that in football terms. Split into thirds by push, the quickest third allowed 0.4 points less pressure than expected and the slowest 0.8 points more, a gap of 1.3 points (0.4 to 2.1). Raw pressure rate was 8.0 percent against 10.6 percent.
 
-The drill reads lower in each later class. Average push was 4.3 yd/s² for the 2023 class, 3.5 for 2024 and 2.8 for 2025 at equal 40-yard speed, which points to a change in how the drill was run or recorded. Comparing linemen within their own class, the link is r = +0.42 with pressure avoided (bootstrap 0.21 to 0.61), positive in each class (+0.45, +0.53, +0.35; Figure 3). The draft does not explain it. Among 89 linemen with a pick, earlier picks go with weight (+0.21, 0.00 to 0.40) and sensor 40-yard peak speed (+0.26, 0.02 to 0.46), and neither links to pressure here. Push is not rewarded (+0.09, -0.15 to 0.31; Figure 4). Earlier picks still allowed less pressure (+0.36, 0.13 to 0.56, n = 63), so draft order carries information the Combine measures lack. A wave-drill read could add to draft order, but this sample, which contains only linemen who played enough to be scored, cannot show that.
+The drill reads lower in each later class. Average push was 4.3 yd/s² for the 2023 class, 3.5 for 2024 and 2.8 for 2025 at equal 40-yard speed, which points to a change in how the drill was run or recorded. Comparing linemen within their own class, the link is r = +0.41 with pressure avoided (0.19 to 0.61), positive in each class (+0.45, +0.53, +0.35; Figure 3). The draft does not explain it. Among 89 linemen with a pick, earlier picks go with weight (+0.21, 0.00 to 0.40) and sensor 40-yard peak speed (+0.26, 0.02 to 0.46), and neither links to pressure here. Push is not rewarded (+0.09, -0.15 to 0.31; Figure 4). Earlier picks still allowed less pressure (+0.36, 0.13 to 0.56, n = 63), so draft order carries information the Combine measures lack. A wave-drill read could add to draft order, but this sample, which contains only linemen who played enough to be scored, cannot show that.
 
 ## Findings from inside the drill
 
@@ -46,7 +46,7 @@ Fifty linemen carry the results, and several class-level intervals include zero.
 
 Both sides are noisy. Split-half reliability is 0.51 for Push and for pressure over expected, so single linemen cannot be ranked with confidence.
 
-The link fades in tighter comparisons. Among linemen with 300 or more snaps it falls to r = -0.15, and comparing teammates on the same team (35 linemen, 14 teams) the original measure shows about zero (-0.02, -0.35 to 0.32), while class-centered Push shows +0.26. The rusher is not tracked in the data used here.
+The link fades in tighter comparisons. Among linemen with 300 or more snaps it falls to r = +0.15, and comparing teammates on the same team (35 linemen, 14 teams) the original measure shows about zero (+0.02, -0.32 to 0.35), while class-centered Push shows +0.26. The rusher is not tracked in the data used here.
 
 I looked at many drills, outcomes and subgroups, so the larger correlations are likely a bit optimistic. The wave drill also changed between classes for a reason I could not document.
 

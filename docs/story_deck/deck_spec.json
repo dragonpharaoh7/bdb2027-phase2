@@ -11,35 +11,37 @@
     "Title": "INSIDE THE WAVE DRILL",
     "Subtitle": "NFL Big Data Bowl 2027 // Combine tracking and offensive line pass protection",
     "Presenter": "Logan Johnson // M.S. Sports Analytics, IU Indianapolis"
-   }
+   },
+   "notes": "I looked at one Combine drill, the wave drill, and asked what it tells us about pass protection in the NFL. The answer is something, but not everything. I will show one lead finding and four smaller ones that fill in the picture."
   },
   {
    "layout": "04 Executive Summary",
    "eyebrow": "OVERVIEW // SUMMARY",
    "pill": "QUESTION",
-   "title": "Push Leads; Four More Findings Add Depth",
+   "title": "Push Leads; Four Findings Add Depth",
    "subhead": "50 offensive linemen, 2023 to 2025 Combine classes, regular-season pass blocking",
-   "footnote": "*NFL Big Data Bowl 2027 Combine and game tracking. 50 linemen, correlations.",
+   "footnote": "*NFL Big Data Bowl 2027 Combine and game tracking. Correlations among 50 linemen.",
    "fields": {
-    "Headline Finding": "Linemen who accelerate harder out of turns in the Combine wave drill (Push) allowed less pressure than expected in games: the lead finding. Taking the drill apart adds four findings.",
+    "Headline Finding": "Linemen who accelerate harder out of turns in the Combine wave drill (Push) allowed less pressure than expected in games. That is the lead. Taking the drill apart adds four findings.",
     "Point Head": [
      "Lead: Push and pressure",
      "Findings 1 and 2",
      "Findings 3 and 4"
     ],
     "Point Body": [
-     "Overall r = -0.27 (interval -0.51 to -0.02). Within class, Push +0.44 with pressure avoided, positive in all three classes.",
-     "Stop and go are one signal: Brake adds nothing after Push. Tempo, turns per second, is separate: more pressure (-0.38) and a faster set (+0.37).",
-     "Tackles carry the Push link (+0.57, guards +0.17). The drill says little about how a set looks. Size, 40 speed and draft slot explain none of it."
+     "Within class, Push goes with pressure avoided at r = +0.41 and is positive in all three classes.",
+     "Stop and go are one signal: Brake adds nothing after Push. Tempo, turns per second, is separate: more pressure, but a faster set.",
+     "Tackles carry the Push link. The drill says little about how a set looks. Size, 40 speed and draft slot explain none of it."
     ]
-   }
+   },
+   "notes": "The lead is Push. Push is how hard a lineman accelerates out of each direction change. Linemen with a higher Push allowed less pressure than the situation predicted. Then four findings. Stopping hard tells the same story as Push. Tempo is a separate thread. Tackles carry the link. And the drill does not describe how a set looks. All of it is exploratory. Fifty linemen."
   },
   {
    "layout": "06 Content // Stat Row",
-   "eyebrow": "PART TWO // DATA",
+   "eyebrow": "PART ONE // MEASURE",
    "pill": "METHOD",
-   "title": "Fifty Linemen Carry the Result",
-   "subhead": "Regular-season pass-blocking snaps matched to Combine wave-drill tracking",
+   "title": "Pressure Is Scored Against the Situation",
+   "subhead": "Each lineman is scored against what dropback, rushers, position and weight predicted",
    "footnote": "*Snaps with pressure inside 1.5 s, no rushers, or a nullifying penalty were dropped",
    "fields": {
     "Stat Label": [
@@ -79,140 +81,157 @@
      "deciles calibrated within 1 pt"
     ],
     "Supporting Area": "Expected pressure comes from dropback length, rushers met, position and Combine weight. Every lineman is scored against what the situation predicted, so a long dropback against a blitz is not held against the blocker."
-   }
+   },
+   "notes": "Pressure allowed depends on the situation. A long dropback against a blitz is not a quick throw. So I score each lineman against what the situation predicted. I kept 65 linemen with 100 or more snaps. Fifty had enough wave drill reversals to score."
   },
   {
    "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART THREE // MEASURE",
+   "eyebrow": "PART ONE // MEASURE",
    "pill": "METHOD",
-   "title": "Push-Off Is the Burst Out of Each Direction Change",
-   "subhead": "One lineman's wave-drill rep, acceleration over time",
-   "footnote": "*NFL Combine tracking, 5-yard wave drill, Savitzky-Golay smoothing",
-   "img": "story_fig1_pushoff.png",
+   "title": "Expected Pressure Is Calibrated Within One Point",
+   "subhead": "Predicted against observed pressure rate, held-out linemen, ten risk groups",
+   "footnote": "*Source: NFL Big Data Bowl 2027, regular-season OL pass-block snaps, 2023 to 2025.",
    "fields": {
     "Chart Area": "x",
-    "Insight Label": "WHAT IT SHOWS",
-    "Insight Head": "Pass sets are a string of reversals",
-    "Insight Body": "The wave drill makes a lineman slide, stop and reverse. Push-off is the peak acceleration in the 0.6 seconds after each reversal, averaged over the rep and compared with linemen at the same position.\n\nReliability, by splitting each lineman's reversals in half, is 0.51."
-   }
+    "Insight Label": "HOW FAR TO TRUST IT",
+    "Insight Head": "Accurate, but noisy per lineman",
+    "Insight Body": "AUC 0.77 on linemen the model has not seen. Each tenth of predicted risk is within one point.\n\nSplit-half reliability of the lineman score is 0.51. Teams explain 61% of its spread against 45% by chance, which is expected for a unit."
+   },
+   "notes": "Before I use the score I check it. The model is calibrated. Predicted and observed pressure match within one point in every group. The lineman score itself is noisy. Reliability is 0.51. Teams explain much of it, and that makes sense because linemen block as a unit. So I read everything after this as a lead.",
+   "img": "s_calibration.png"
   },
   {
    "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FOUR // RESULTS",
+   "eyebrow": "PART ONE // MEASURE",
+   "pill": "METHOD",
+   "title": "Push Is the Burst Out of Each Direction Change",
+   "subhead": "One lineman's wave-drill rep, acceleration over time",
+   "footnote": "*NFL Combine tracking, 5-yard wave drill, Savitzky-Golay smoothing.",
+   "fields": {
+    "Chart Area": "x",
+    "Insight Label": "THE COMBINE SIDE",
+    "Insight Head": "Pass sets are a string of reversals",
+    "Insight Body": "The drill makes a lineman slide, stop and reverse. Push is the peak acceleration in the 0.6 seconds after each reversal. Brake is the hardest stop before it. Tempo is reversals per second."
+   },
+   "notes": "This is one rep. Every dip in speed is a reversal. The red dot is the push after it. Push is the burst out of the turn. Brake is the stop into the turn. Tempo is how many turns per second. I compare each lineman with others at the same position and from the same Combine class.",
+   "img": "story_fig1_pushoff.png"
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "PART TWO // LEAD FINDING",
    "pill": "FINDING",
-   "title": "Quickest Third Allowed 1.3 Fewer Pressure Points",
+   "title": "Lead: Quickest Third Allowed 1.3 Fewer Points",
    "subhead": "Pressure allowed over expected, by third of wave-drill push-off",
    "footnote": "*50 linemen. Thirds are within position and Combine class. 95% intervals by bootstrap.",
-   "img": "story_fig2_terciles.png",
    "fields": {
     "Chart Area": "x",
-    "Insight Label": "WHAT IT SHOWS",
+    "Insight Label": "THE LEAD",
     "Insight Head": "8.0% against 10.6% raw pressure rate",
-    "Insight Body": "Quickest third: 0.4 points under expected. Slowest third: 0.8 points over. The gap interval is 0.4 to 2.1 points.\n\nThe overall correlation is r = -0.27 (interval -0.51 to -0.02, permutation p = 0.055). Position and weight barely move it."
-   }
+    "Insight Body": "Quickest third: 0.4 points under expected. Slowest third: 0.8 points over. The gap interval is 0.4 to 2.1 points.\n\nOverall r = +0.27 with pressure avoided (interval 0.02 to 0.51, permutation p = 0.055)."
+   },
+   "notes": "This is the lead. Sort the 50 linemen into thirds by Push. The quickest third allowed 0.4 points less pressure than expected. The slowest third allowed 0.8 points more. That is a gap of 1.3 points. In raw rate it is 8.0 percent against 10.6 percent. The overall correlation is moderate and the interval just reaches zero. I call it a lead.",
+   "img": "story_fig2_terciles.png"
   },
   {
    "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FOUR // RESULTS",
+   "eyebrow": "PART TWO // LEAD FINDING",
    "pill": "FINDING",
-   "title": "The Link Shows by Class and Fades Among Teammates",
-   "subhead": "Correlation of push-off with pressure over expected, several views",
-   "footnote": "*Within-class views compare linemen to others in their own Combine class",
-   "img": "story_fig3_link_strength.png",
+   "title": "The Lead Holds in Each Class, Fades Among Teammates",
+   "subhead": "Correlation of Push with pressure avoided over expected, several views",
+   "footnote": "*Intervals 95%. Within-class views compare linemen with others in their own Combine class.",
    "fields": {
     "Chart Area": "x",
     "Insight Label": "HOW FAR IT GOES",
     "Insight Head": "A lead worth checking",
-    "Insight Body": "The wave drill reads lower in each later class with the same 40 speed, so comparing within class is fairer (r = -0.41).\n\nAmong teammates the link is near zero, and the mirror drill shows none. Team and scheme are part of the signal."
-   }
+    "Insight Body": "The drill reads lower in each later class at the same 40 speed, so within class is fairer: r = +0.41 with pressure avoided.\n\nSame sign in all three classes. Among teammates on the same team it is near zero."
+   },
+   "notes": "The wave drill reads lower in each later class, with the same 40 speed. Something changed in how it was run or recorded. So I compare linemen within their own class. There the link is stronger, and it points the same way in all three classes. Among teammates on the same team it fades. Team and scheme are part of the signal.",
+   "img": "s_lead.png"
   },
   {
    "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FOUR // DRAFT ROUTE",
+   "eyebrow": "PART THREE // FINDING 1",
    "pill": "FINDING",
-   "title": "The Draft Leans on Weight and 40 Speed, Not Push-Off",
+   "title": "Finding 1: Stopping and Going Are One Signal",
+   "subhead": "Pressure avoided over expected against each Combine measure tested",
+   "footnote": "*Intervals 95%. No bundle of measures beat Push alone.",
+   "fields": {
+    "Chart Area": "x",
+    "Insight Label": "STOP AND GO",
+    "Insight Head": "Brake adds nothing after Push",
+    "Insight Body": "Brake +0.34 with pressure avoided, but +0.03 once Push is removed. They correlate at 0.80.\n\nThe mirror drill and the 40 show nothing. Bundles did worse than Push alone."
+   },
+   "notes": "Brake is the hardest stop into a turn. It also goes with less pressure. But Brake and Push are the same signal. After I remove Push, Brake has nothing left. The mirror drill and the forty show nothing. So the first finding is that stopping and going are one idea.",
+   "img": "s_pair.png"
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "PART THREE // FINDING 2",
+   "pill": "FINDING",
+   "title": "Finding 2: More Turns, More Pressure, Faster Set",
+   "subhead": "Tempo against pressure avoided and against peak speed in the set",
+   "footnote": "*Position-centered, then within Combine class. Tempo = reversals per second of shuffle.",
+   "fields": {
+    "Chart Area": "x",
+    "Insight Label": "TEMPO",
+    "Insight Head": "A separate thread from Push",
+    "Insight Body": "Pressure -0.38 (bootstrap -0.57 to -0.16), same sign in every class and -0.37 after removing Push. Set peak speed +0.37.\n\nShorter, narrower shuffles. I cannot explain why a faster set allows more pressure."
+   },
+   "notes": "Tempo is turns per second. Linemen who turn more often per second allowed more pressure. The sign holds in every class. It holds after I remove Push. Yet the same linemen set faster in games. More turns per second means shorter, narrower shuffles. Maybe choppy reversals against committed slides. I cannot confirm that. This is the oddest finding and the most independent.",
+   "img": "s_tempo.png"
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "PART THREE // FINDING 3",
+   "pill": "FINDING",
+   "title": "Finding 3: Tackles Carry the Push Link",
+   "subhead": "Push and Tempo against pressure avoided, by class and position",
+   "footnote": "*Tackles n 23, guards n 22, five centers too few to read. 95% Fisher intervals.",
+   "fields": {
+    "Chart Area": "x",
+    "Insight Label": "WHO CARRIES IT",
+    "Insight Head": "Tackles +0.57, guards +0.17",
+    "Insight Body": "Push with pressure avoided: tackles 0.20 to 0.79, guards -0.27 to 0.55.\n\nPush with Tempo predicts a held-out class better than Push alone (R2 0.19 against 0.13). Exploratory split."
+   },
+   "notes": "Split by position, the Push link is strongest among tackles. It is plus 0.57 for tackles and plus 0.17 for guards. Five centers is too few to say. Tackles face edge rushers in more space, which fits. But it is an exploratory split. The checks on the right also show the lead holds by class and that Tempo adds to Push.",
+   "img": "s_checks.png"
+  },
+  {
+   "layout": "05 Content // Open Canvas",
+   "eyebrow": "PART THREE // FINDING 4",
+   "pill": "FINDING",
+   "title": "Finding 4: Pressure Tracks the Drill, Not the Set",
+   "subhead": "Eleven drill parts against ten in-game aspects, same position and Combine class",
+   "footnote": "*Bold: interval excludes zero. 16 of 110 cells, about 5 by chance.",
+   "fields": {
+    "Content": "x"
+   },
+   "img": "s_heat.png",
+   "notes": "This is the whole map. Eleven parts of the drill against ten in-game aspects. Bold cells clear zero. Pressure lines up with push, brake, exit speed, peak speed and abruptness. They overlap heavily. The set shows little. Retreat depth, first movement, gap and sacks show nothing. Sixteen of 110 cells clear zero. Chance gives about five. Fourteen are in the pressure columns, which move together. So I do not count them as independent."
+  },
+  {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "PART FOUR // CONTEXT",
+   "pill": "FINDING",
+   "title": "Context: Draft Leans on Weight and 40 Speed",
    "subhead": "Combine measures against being drafted earlier and against pressure allowed",
    "footnote": "*Left: 89 linemen with a pick. Right: 65 linemen with 100+ snaps. 95% intervals.",
-   "img": "story_fig4_route.png",
    "fields": {
     "Chart Area": "x",
     "Insight Label": "THE ROUTE",
     "Insight Head": "Partial, not a clean chain",
-    "Insight Body": "Earlier picks go with weight (+0.21) and 40 speed (+0.26). Neither links to pressure. Wave push-off, the one that does (+0.27), is not rewarded (+0.09).\n\nEarlier picks also allowed less pressure (+0.36), so draft order carries information these measures lack."
-   }
-  },
-  {
-   "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FOUR // FINDING 1",
-   "pill": "FINDING",
-   "title": "Finding 1: Stopping and Going Are One Signal",
-   "subhead": "Pressure avoided over expected against each Combine measure tested as a second score",
-   "footnote": "*50 linemen with wave scores, 53 for mirror, 52 for 40.",
-   "img": "story_fig6_pair.png",
-   "fields": {
-    "Chart Area": "x",
-    "Insight Label": "THE PAIR",
-    "Insight Head": "Go and stop, same drill",
-    "Insight Body": "Brake +0.34 (0.08 to 0.56), Push +0.44 (0.22 to 0.63). The 2023 class shows no Brake link (0.00), 2024 and 2025 do.\n\nBundles of several measures did worse than Push alone. The mirror-drill stop points the other way."
-   }
-  },
-  {
-   "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FIVE // DEEP DIVE",
-   "pill": "FINDING",
-   "title": "Pressure Tracks the Drill, Set Movement Does Not",
-   "subhead": "Eleven wave-drill parts against ten in-game aspects, same position and Combine class",
-   "footnote": "*16 of 110 cells clear zero (about 5 by chance); 14 are in correlated pressure columns.",
-   "img": "extra/story_fig5_dissect_slide.png",
-   "fields": {
-    "Chart Area": "x",
-    "Insight Label": "WHAT IT SHOWS",
-    "Insight Head": "One signal, seen several ways",
-    "Insight Body": "Push, brake, exit speed, peak speed and abruptness go with less pressure (+0.31 to +0.42). Push and exit speed correlate at 0.95.\n\nWidth, hold-up and left-right symmetry show nothing. Turns per second goes with more pressure and a faster set, which is unexplained."
-   }
-  },
-  {
-   "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FIVE // FINDINGS 2 AND 3",
-   "pill": "FINDING",
-   "title": "Findings 2 and 3: Tempo, and Tackles",
-   "subhead": "Two threads from the map, checked by class, by position and after removing Push",
-   "footnote": "*Position-centered, then within class. Tackles n 23, guards n 22, five centers too few.",
-   "img": "story_fig7_threads.png",
-   "fields": {
-    "Chart Area": "x",
-    "Insight Label": "THE THREADS",
-    "Insight Head": "Tempo is separate from Push",
-    "Insight Body": "More turns per second: more pressure (-0.38), same sign in every class, unchanged after removing Push (-0.37), and a faster set (+0.37).\n\nPush with Tempo predicts a held-out class better than Push alone (R2 0.19 vs 0.13). Push link: tackles +0.57, guards +0.17."
-   }
-  },
-  {
-   "layout": "09 Content // Three Cards",
-   "eyebrow": "PART FIVE // DEEP DIVE",
-   "pill": "FINDING",
-   "title": "What the Wave Drill Says and Does Not Say",
-   "subhead": "A plain read of the component map",
-   "footnote": "*Correlations among about 50 linemen, centered within position and Combine class.",
-   "fields": {
-    "Card Title": [
-     "It says",
-     "It does not say",
-     "Unclear"
-    ],
-    "Card Body": [
-     "Hard push and hard stop go with less pressure, in several overlapping parts of one drill. Tempo adds a second, separate thread. Tackles carry the link.",
-     "Much about how a set looks: retreat depth, braking in the set, first movement, gap held and sacks show nothing. Width, hold-up and symmetry add nothing.",
-     "Why more turns per second goes with more pressure but a faster set, and why the drill changed between classes."
-    ]
-   }
+    "Insight Body": "Earlier picks go with weight (+0.21) and 40 speed (+0.26). Neither links to pressure. Push, which does, is not rewarded (+0.09).\n\nEarlier picks also allowed less pressure (+0.36)."
+   },
+   "notes": "One piece of context. Does the draft already price this in? Earlier picks go with weight and forty speed. Neither links to pressure here. Push is not what the draft rewards. Earlier picks still allowed less pressure, so draft order carries information the Combine measures do not. A wave read could add to it, but this sample cannot show that.",
+   "img": "s_route.png"
   },
   {
    "layout": "11 Content // Numbered Rows",
    "eyebrow": "PART FIVE // LIMITATIONS",
    "pill": "FINDING",
    "title": "Four Things That Would Change the Answer",
-   "subhead": "Draft wording, for Logan to rewrite",
-   "footnote": "*Details in docs/oline-story-paper.md and docs/oline-work-log.md",
+   "subhead": "Plain limits on what these correlations can say",
+   "footnote": "*Many drills and subgroups were examined, so larger correlations are likely a bit optimistic",
    "fields": {
     "Row Head": [
      "Small sample",
@@ -232,35 +251,59 @@
      "61%",
      "shift"
     ]
-   }
+   },
+   "notes": "Four limits. Fifty linemen carry the result. Both measures are noisy, with reliability near 0.5. Team context is part of the pressure score. And the drill changed between classes for a reason I could not document. I also looked at many drills and subgroups, so the larger correlations are probably a bit optimistic. These are correlations, not causes."
   },
   {
    "layout": "09 Content // Three Cards",
    "eyebrow": "PART SIX // NEXT STEPS",
    "pill": "FINDING",
    "title": "Three Steps Would Firm Up the Lead",
-   "subhead": "Draft wording, for Logan to rewrite",
-   "footnote": "*Many drills and subgroups were examined, so larger correlations are likely a bit optimistic",
+   "subhead": "What I would do next",
+   "footnote": "*Rusher matching needs the defensive linemen who also have Combine tracking",
    "fields": {
     "Card Title": [
      "Confirm the drill",
      "Replicate",
-     "Rusher and gap measure"
+     "Test Tempo and tackles"
     ],
     "Card Body": [
      "Find out how the wave drill was run in each class. The class shift limits every comparison.",
-     "Test the same link on the next Combine class and on more seasons. Check whether push-off adds anything once draft position is included.",
-     "Match each lineman to the rushers faced, using the defensive linemen who are also tracked. Build a Combine measure for holding position beside a teammate."
+     "Repeat the test on the next Combine class and on more seasons.",
+     "Tempo and the tackle split are the most independent threads. Add the rusher each lineman faced."
     ]
-   }
+   },
+   "notes": "Three next steps. First, confirm how the drill was run in each class. Second, repeat the test on the next class. Third, test Tempo and the tackle split directly, and add the rusher each lineman faced. If it holds, the wave drill becomes a flag for film study. It is not a draft grade."
   },
   {
    "layout": "27 Closing",
    "title": "THANK YOU",
    "fields": {
-    "Closing Line": "Questions welcome, and collaborators on the rusher matching and drill protocol are welcome too.",
+    "Closing Line": "Questions welcome, and collaborators on rusher matching and drill protocol are welcome too.",
     "Contact": "Logan Johnson, IU Indianapolis"
-   }
+   },
+   "notes": "That is the story. A hard push goes with less pressure. Tempo is a separate thread. The drill says little about the set. I am happy to take questions."
+  },
+  {
+   "layout": "09 Content // Three Cards",
+   "eyebrow": "APPENDIX",
+   "pill": "none",
+   "title": "Appendix: What the Wave Drill Says and Does Not Say",
+   "subhead": "A plain read of the component map",
+   "footnote": "*Correlations among about 50 linemen, centered within position and Combine class.",
+   "fields": {
+    "Card Title": [
+     "It says",
+     "It does not say",
+     "Unclear"
+    ],
+    "Card Body": [
+     "Hard push and hard stop go with less pressure, in several overlapping parts of one drill. Tempo adds a separate thread. Tackles carry the link.",
+     "Much about how a set looks: retreat depth, braking in the set, first movement, gap held and sacks show nothing. Width, hold-up and symmetry add nothing.",
+     "Why more turns per second goes with more pressure but a faster set, and why the drill changed between classes."
+    ]
+   },
+   "notes": "Backup slide. What the drill says, what it does not say, and what is unclear."
   }
  ]
 }
