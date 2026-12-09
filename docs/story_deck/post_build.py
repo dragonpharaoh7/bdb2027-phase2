@@ -16,7 +16,7 @@ for sl,sp in zip(prs.slides,spec['slides']):
                 if ph>h: ph,pw=h,int(h*ar)
                 pic=sl.shapes.add_picture(FIG+sp['img'],l,t,pw,ph)
                 pic._element.nvPicPr.cNvPr.set('descr',sp['title'])
-cp=prs.core_properties; cp.title='Push and Brake'; cp.author='Logan Johnson'; cp.last_modified_by='Logan Johnson'
+cp=prs.core_properties; cp.title='Inside the Wave Drill'; cp.author='Logan Johnson'; cp.last_modified_by='Logan Johnson'
 prs.save('deck_pic.pptx')
 subprocess.run([sys.executable,B+'/scripts/deplaceholder.py','deck_pic.pptx'],check=True)
 zin=zipfile.ZipFile('deck_pic.pptx'); seen=set()

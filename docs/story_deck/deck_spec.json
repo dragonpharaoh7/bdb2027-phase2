@@ -8,8 +8,8 @@
   {
    "layout": "01 Title",
    "fields": {
-    "Title": "PUSH AND BRAKE",
-    "Subtitle": "NFL Big Data Bowl 2027 // Offensive line, Combine wave drill to pass protection",
+    "Title": "INSIDE THE WAVE DRILL",
+    "Subtitle": "NFL Big Data Bowl 2027 // Combine tracking and offensive line pass protection",
     "Presenter": "Logan Johnson // M.S. Sports Analytics, IU Indianapolis"
    }
   },
@@ -17,20 +17,20 @@
    "layout": "04 Executive Summary",
    "eyebrow": "OVERVIEW // SUMMARY",
    "pill": "QUESTION",
-   "title": "Push and Brake Go With Less Pressure Allowed",
+   "title": "Push Leads; Four More Findings Add Depth",
    "subhead": "50 offensive linemen, 2023 to 2025 Combine classes, regular-season pass blocking",
    "footnote": "*NFL Big Data Bowl 2027 Combine and game tracking. 50 linemen, correlations.",
    "fields": {
-    "Headline Finding": "Linemen who push off and stop harder in the Combine wave drill allowed less pressure than expected in games. Push is stronger (r = +0.44 within class), Brake its partner (+0.34). Size, 40 speed and draft slot do not link.",
+    "Headline Finding": "Linemen who accelerate harder out of turns in the Combine wave drill (Push) allowed less pressure than expected in games: the lead finding. Taking the drill apart adds four findings.",
     "Point Head": [
-     "Two plain scores",
-     "Moderate, honest links",
-     "One idea measured twice"
+     "Lead: Push and pressure",
+     "Findings 1 and 2",
+     "Findings 3 and 4"
     ],
     "Point Body": [
-     "Push is the peak acceleration out of each direction change in the wave drill. Brake is the hardest deceleration into it. Pressure over expected is actual minus predicted pressure.",
-     "Overall r = -0.27 (interval -0.51 to -0.02). Within class: Push +0.44, Brake +0.34. Predicting a class from the other two, Push explains 18% of the variance, Brake 7%.",
-     "Brake adds little beyond Push, and the other Combine measures tested showed nothing. Both stay leads to test on more data."
+     "Overall r = -0.27 (interval -0.51 to -0.02). Within class, Push +0.44 with pressure avoided, positive in all three classes.",
+     "Stop and go are one signal: Brake adds nothing after Push. Tempo, turns per second, is separate: more pressure (-0.38) and a faster set (+0.37).",
+     "Tackles carry the Push link (+0.57, guards +0.17). The drill says little about how a set looks. Size, 40 speed and draft slot explain none of it."
     ]
    }
   },
@@ -143,9 +143,9 @@
   },
   {
    "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FOUR // SECOND SCORE",
+   "eyebrow": "PART FOUR // FINDING 1",
    "pill": "FINDING",
-   "title": "Brake Joins Push; Other Measures Do Not",
+   "title": "Finding 1: Stopping and Going Are One Signal",
    "subhead": "Pressure avoided over expected against each Combine measure tested as a second score",
    "footnote": "*50 linemen with wave scores, 53 for mirror, 52 for 40.",
    "img": "story_fig6_pair.png",
@@ -172,6 +172,21 @@
    }
   },
   {
+   "layout": "14 Content // Chart + Insight",
+   "eyebrow": "PART FIVE // FINDINGS 2 AND 3",
+   "pill": "FINDING",
+   "title": "Findings 2 and 3: Tempo, and Tackles",
+   "subhead": "Two threads from the map, checked by class, by position and after removing Push",
+   "footnote": "*Position-centered, then within class. Tackles n 23, guards n 22, five centers too few.",
+   "img": "story_fig7_threads.png",
+   "fields": {
+    "Chart Area": "x",
+    "Insight Label": "THE THREADS",
+    "Insight Head": "Tempo is separate from Push",
+    "Insight Body": "More turns per second: more pressure (-0.38), same sign in every class, unchanged after removing Push (-0.37), and a faster set (+0.37).\n\nPush with Tempo predicts a held-out class better than Push alone (R2 0.19 vs 0.13). Push link: tackles +0.57, guards +0.17."
+   }
+  },
+  {
    "layout": "09 Content // Three Cards",
    "eyebrow": "PART FIVE // DEEP DIVE",
    "pill": "FINDING",
@@ -185,9 +200,9 @@
      "Unclear"
     ],
     "Card Body": [
-     "Linemen who accelerate out of and brake into turns hard allow less pressure than expected. The effect shows in several overlapping parts of one drill.",
-     "Little about how a set looks: retreat depth, braking in the set, first movement, gap held and sacks show nothing. Width, hold-up and symmetry add nothing.",
-     "Why turns per second goes with more pressure and a faster set, and whether the wave drill changed between classes."
+     "Hard push and hard stop go with less pressure, in several overlapping parts of one drill. Tempo adds a second, separate thread. Tackles carry the link.",
+     "Much about how a set looks: retreat depth, braking in the set, first movement, gap held and sacks show nothing. Width, hold-up and symmetry add nothing.",
+     "Why more turns per second goes with more pressure but a faster set, and why the drill changed between classes."
     ]
    }
   },

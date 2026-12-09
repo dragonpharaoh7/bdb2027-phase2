@@ -40,3 +40,12 @@ Pressure over expected, raw pressure rate and peak pressure probability over exp
 - About 50 linemen, reliability about 0.5. Within-class centering was chosen after the class shift in the wave drill was seen. Components share a lot of signal; read the map as one idea seen in several ways.
 - Correlations, not causes. The mean-by-class numbers in the paper show the drill reads lower in each later Combine class, cause undocumented.
 - Not in the map because the data do not support it here: reaction to rushers (rusher tracking absent from these files) and left-right lateral movement in the set (orientation not available in the cleaned window).
+
+## Following the threads (idea2/story/story_threads.py, docs/story_numbers8.json)
+Ranked findings, all within position and Combine class:
+- Lead: Push vs pressure avoided over expected, r +0.42 (Fisher 0.16 to 0.62, bootstrap 0.21 to 0.61, n 50). By class +0.45, +0.53, +0.35 (n 13, 19, 18). Class-centered Push within team +0.26 (n 35, 14 teams).
+- 1. Stop and go are one signal: Brake +0.33; after removing Push +0.03. Exit speed after Push -0.28 (exit speed is nearly Push). Leave-one-class-out R2 for POE: Push 0.13, Brake 0.05, exit 0.10, peak speed 0.08, abruptness 0.06.
+- 2. Tempo (reversals per second): vs POE -0.38 (bootstrap -0.57 to -0.16); by class -0.46, -0.32, -0.41; after Push -0.37; vs set peak speed +0.37 (+0.31, +0.43, +0.36 by class), set first-step acceleration +0.30. Tempo correlates -0.37 with shuffle duration, -0.30 with width, -0.21 with shuffle peak speed (n 99): more turns per second means shorter, narrower shuffles. Push + Tempo LOCO R2 0.19 vs Push 0.13; Tempo and Quick peak do not shift by class while Push, Brake, entry, exit, peak speed and width do (class means in the json). Unexplained: more pressure but a faster set.
+- 3. Position: Push vs POE tackles +0.57 (0.20 to 0.79, n 23), guards +0.17 (-0.27 to 0.55, n 22), centers n 5 (too few).
+- 4. The drill does not describe the set: no clear link from Push or Brake to retreat depth, in-set braking, first movement, gap held or sacks.
+- Left out: symmetry vs set peak speed (+0.38 in the map) rests on 24 linemen with both turn directions (5, 8, 11 by class); treat all symmetry cells as thin.
