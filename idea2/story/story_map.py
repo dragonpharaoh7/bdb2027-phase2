@@ -1,7 +1,7 @@
 """Map of wave push-off against other outcomes, in-game movement, Combine measures and draft capital.
 Run from repo root after idea2/phase3 a, b, c and idea2/story/story_measures.py, story_draft.py:
     PYTHONPATH=. python idea2/story/story_map.py
-Writes figures/story/story_fig5_map.png and docs/story_numbers4.json. Exploratory. Every row is the correlation
+Writes figures/story/extra/story_map_wave_vs_all.png and docs/story_numbers4.json. Exploratory. Every row is the correlation
 of wave push-off (position-centered mean push-off, higher is quicker) with the named measure, same position.
 """
 import json, sys
@@ -95,4 +95,4 @@ ax.legend(frameon=False, loc="upper right", fontsize=9, bbox_to_anchor=(0.86, 0.
 ax.set_xlabel("Correlation with wave push-off, same position")
 fig.suptitle("Wave push-off goes with fewer pressures, and not with size, 40 speed or draft slot", x=0.01, ha="left", fontsize=12.5, fontweight="bold", color=INK)
 fig.text(0.01, 0.005, "Dots are correlations with position-centered wave push-off, bars 95% intervals. Open dots compare linemen within their Combine class. Pressure outcomes: 65 linemen with 100+ snaps (50 with a wave score). Source: BDB 2027.", fontsize=7, color=MUTED)
-fig.tight_layout(rect=(0, .03, 1, .94)); fig.savefig(FIG / "story_fig5_map.png", dpi=200); plt.close()
+fig.tight_layout(rect=(0, .03, 1, .94)); fig.savefig(FIG / "extra/story_map_wave_vs_all.png", dpi=200); plt.close()

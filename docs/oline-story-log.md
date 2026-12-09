@@ -71,3 +71,7 @@ Caveats. Brake was chosen as the second score after seeing results (second-best 
 Correction: the earlier claim that wave push-off goes with a faster set in games holds only when classes are mixed (+0.29); within class it is +0.13 with an interval including zero. Removed from the paper summary and the deck.
 
 Not done: the Kaggle notebook was rebuilt with a Brake cell but could not be executed here (no competition CSVs in the container), so it is untested. Notebook still does not contain the draft-route and map figures.
+
+
+## 10. Wave-drill deep dive (2026-12-09)
+Logan asked to dissect the wave drill into components and look for matching in-game aspects. `idea2/story/story_dissect.py` builds 11 components (push, brake, quick peak, entry/exit speed, shuffle peak speed, width, tempo, hold-up, symmetry, abruptness) and 10 aspects (3 pressure outcomes plus sacks, retreat depth, first-step accel, set peak speed, set braking, first movement, gap held), all position- then class-centered. Results in `docs/oline-wave-deep-dive.md`, Figure 5, `docs/story_numbers7.json`. 16 of 110 cells clear zero (about 5 by chance), 14 in correlated pressure columns; tempo is -0.38 with POE and +0.30/+0.37 with set accel/speed, unexplained. The earlier wave-vs-everything map (old Figure 5) moved to `figures/story/extra/story_map_wave_vs_all.png`; the faster-set claim stays dropped. Not built: reaction to rushers and lateral movement in the set (not derivable from these files).

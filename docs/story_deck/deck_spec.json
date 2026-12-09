@@ -158,17 +158,37 @@
   },
   {
    "layout": "14 Content // Chart + Insight",
-   "eyebrow": "PART FOUR // CONTEXT",
+   "eyebrow": "PART FIVE // DEEP DIVE",
    "pill": "FINDING",
-   "title": "Wave Push-Off Goes With Fewer Pressures",
-   "subhead": "Correlation of wave push-off with every other measure built for these linemen",
-   "footnote": "*Pressure outcomes use 65 linemen with 100+ snaps, 50 with a wave score. 95% intervals.",
-   "img": "story_fig5_map.png",
+   "title": "Pressure Tracks the Drill, Set Movement Does Not",
+   "subhead": "Eleven wave-drill parts against ten in-game aspects, same position and Combine class",
+   "footnote": "*16 of 110 cells clear zero (about 5 by chance); 14 are in correlated pressure columns.",
+   "img": "extra/story_fig5_dissect_slide.png",
    "fields": {
     "Chart Area": "x",
     "Insight Label": "WHAT IT SHOWS",
-    "Insight Head": "Not size, speed or draft slot",
-    "Insight Body": "Raw pressure rate -0.33, pressure over expected -0.27. In the set, peak speed is +0.29 mixing classes but +0.13 within class, so it is not counted.\n\nNothing with weight, 40 speed or draft position. Intervals for several rows include zero."
+    "Insight Head": "One signal, seen several ways",
+    "Insight Body": "Push, brake, exit speed, peak speed and abruptness go with less pressure (+0.31 to +0.42). Push and exit speed correlate at 0.95.\n\nWidth, hold-up and left-right symmetry show nothing. Turns per second goes with more pressure and a faster set, which is unexplained."
+   }
+  },
+  {
+   "layout": "09 Content // Three Cards",
+   "eyebrow": "PART FIVE // DEEP DIVE",
+   "pill": "FINDING",
+   "title": "What the Wave Drill Says and Does Not Say",
+   "subhead": "A plain read of the component map",
+   "footnote": "*Correlations among about 50 linemen, centered within position and Combine class.",
+   "fields": {
+    "Card Title": [
+     "It says",
+     "It does not say",
+     "Unclear"
+    ],
+    "Card Body": [
+     "Linemen who accelerate out of and brake into turns hard allow less pressure than expected. The effect shows in several overlapping parts of one drill.",
+     "Little about how a set looks: retreat depth, braking in the set, first movement, gap held and sacks show nothing. Width, hold-up and symmetry add nothing.",
+     "Why turns per second goes with more pressure and a faster set, and whether the wave drill changed between classes."
+    ]
    }
   },
   {

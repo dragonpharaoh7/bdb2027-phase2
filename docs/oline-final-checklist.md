@@ -4,7 +4,7 @@ Sources: the competition rules and scoring pages and the Phase II and III docume
 
 | Requirement | Status | Note |
 |---|---|---|
-| Writeup, at most 2,000 words | Done, thin margin | `docs/oline-story-paper.md`, about 1,860 words including headings |
+| Writeup, at most 2,000 words | Done, thin margin | `docs/oline-story-paper.md`, about 1,940 words including headings, thin margin |
 | Fewer than 10 figures or tables | Done | 6 figures (`figures/story/story_fig1` to `fig6`) |
 | Uses tracking data | Done | Combine sensor tracking and game tracking |
 | Explicit Combine-to-regular-season link | Done, moderate | Push and Brake wave-drill scores vs pressure allowed over expected (r +0.44 and +0.34 within class; planned test r -0.27, interval -0.51 to -0.02) |

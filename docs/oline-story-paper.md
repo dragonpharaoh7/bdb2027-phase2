@@ -50,11 +50,13 @@ On the game side, size, 40-yard speed and the mirror drill show no link to press
 
 The route is partial. The draft rewards size and straight-line speed, and those do not predict pressure here. The Combine measure that does, wave push-off, is not what the draft rewards. Draft order still goes with pressure, so it carries information that these measures do not. A wave-drill read could carry information that draft order lacks, but this sample cannot show that.
 
-## What else the wave drill goes with
+## Inside the wave drill
 
-Figure 5 sets wave push-off against every other measure I could build for these linemen. It points the same way across pressure outcomes. Raw pressure rate is -0.33 (-0.56 to -0.06), pressure over expected -0.27, peak pressure probability over expected -0.19 and sack rate -0.17, and the last two include zero. In games, quicker push-off goes with a higher peak speed in the set (+0.29, 0.01 to 0.53) and a stronger first-step acceleration (+0.23, -0.06 to 0.48), but only when linemen from different Combine classes are mixed. Within a class the peak-speed link drops to +0.13 and its interval includes zero, so I do not count it. The mirror drill agrees with the wave drill (+0.25, 0.03 to 0.44). Wave push-off shows nothing with weight (-0.07), the size composite (+0.03), 40-yard speed (+0.09) or draft position (+0.09).
+I split the drill into eleven parts and set each against ten in-game aspects, comparing linemen at the same position and in the same Combine class (Figure 5). The parts are push, brake, how quickly the push peaks, speed into and out of each turn, shuffle peak speed, shuffle width, turns per second, whether later turns hold up against earlier ones, push left against right, and how abrupt the acceleration is.
 
-Read together, the wave measure goes with pressure and not with size, 40 speed or draft slot. Whether it also shows up as a faster set is not settled.
+Pressure is where the drill lines up. Push, brake, exit speed, shuffle peak speed and abruptness all go with less pressure over expected (r +0.31 to +0.42), and push goes with a lower raw pressure rate (+0.45). These parts overlap heavily. Push and exit speed correlate at 0.95, and push and brake at 0.74, so they are one signal seen several ways. Width, hold-up and left-right symmetry show nothing. Turns per second goes the other way, with more pressure (-0.38) and a faster first step and peak speed in the set (+0.30, +0.37). I cannot explain that.
+
+The in-game set shows little. Retreat depth, hard braking in the set, time to first movement, gap held to a neighbor and sacks have no clear link to any part, apart from a few isolated cells. So the drill tells us about the pressure outcome and not much about how the set looks. Sixteen of the 110 cells clear zero, where chance alone would give about five. Fourteen are in the pressure columns, which move together, so they are not independent confirmations.
 
 ## Limitations
 

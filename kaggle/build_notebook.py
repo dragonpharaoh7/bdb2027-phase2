@@ -340,6 +340,10 @@ display(Markdown(f"Push and Brake correlate at {Q[['push_c_z','brake_s_z']].corr
 """)
 
 md(r"""
+**Inside the wave drill.** The repo script `idea2/story/story_dissect.py` splits the drill into eleven components (push, brake, time to peak, entry and exit speed, shuffle peak speed and width, turns per second, hold-up, left-right symmetry, abruptness) and sets each against ten in-game aspects. Push, brake, exit speed, shuffle peak speed and abruptness line up with pressure (r +0.31 to +0.45); the set-movement aspects show little. The map is in `docs/oline-wave-deep-dive.md` and Figure 5 of the writeup. It is not rerun in this notebook.
+""")
+
+md(r"""
 ## 4. Results and Interpretation
 
 Read the output above in this order.
