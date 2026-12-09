@@ -75,3 +75,7 @@ work, so `load("players")` resolves the full parquet name.
 pipeline above. It is description only, no idea selection and no modeling.
 
 Each idea folder holds a Jupyter notebook with the four required sections (Motivation, Methods, Results, Discussion).
+
+## Phase III (OL pass protection)
+
+Run order is in `docs/phase3_README.md`. The simplified story (paper draft, deck, three figures) is built by `idea2/story/story_figures.py` after scripts 1, 3 and 5 there. What changed from Phase II is in `docs/oline-phase2-to-phase3.md`.

@@ -1,0 +1,30 @@
+{
+ "push_brake_r": 0.7396348359575154,
+ "push_brake_n": 99,
+ "tackles": {
+  "r": 0.568869686943439,
+  "n": 23
+ },
+ "guards": {
+  "r": 0.16836524317254892,
+  "n": 22
+ },
+ "partial_push_given_pick_tackles": 0.53,
+ "first_round_n": 10,
+ "first_round_quick_half_pts": 1.0315337416252461,
+ "first_round_slow_half_pts": -0.019078559361096925,
+ "first_round_quick": [
+  "Josh Conerly",
+  "Troy Fautanu",
+  "Joe Alt",
+  "Kelvin Banks",
+  "Taliese Fuaga"
+ ],
+ "first_round_slow": [
+  "Anton Harrison",
+  "Tyler Guyton",
+  "Armand Membou",
+  "Paris Johnson",
+  "J.C. Latham"
+ ]
+}

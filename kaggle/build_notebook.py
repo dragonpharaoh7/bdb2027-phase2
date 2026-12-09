@@ -319,6 +319,31 @@ display(pd.DataFrame(rows_).round(2).set_index("check"))
 """)
 
 md(r"""
+**A second score: Brake.** Push is the burst out of a reversal. Brake is the hardest deceleration in the 0.6 s before it (sign flipped, so a harder stop is higher). It sits next to Push as a plain pair of wave-drill scores. The candidates for a second score were listed before outcomes were checked (wave hard stop, mirror-drill stop and push-off, 40-yard peak speed and acceleration, in `idea2/story/story_pair.py`); only Brake linked to pressure, and it was chosen after seeing that. Scores below are position-centered and z-scored within Combine class, and a positive correlation with pressure avoided (minus POE) means a better score goes with less pressure.
+""")
+
+code(r"""
+rng = np.random.default_rng(SEED)
+Q = D[D.n_sub >= 2].copy(); Q["brake_s"] = -Q.brake_c; Q["avoided"] = -Q.poe_shrunk
+yr = SUB.groupby("nfl_id").draft_year.first(); Q["draft_year"] = yr.reindex(Q.index)
+for c_ in ["push_c", "brake_s"]: Q[c_ + "_z"] = Q.groupby("draft_year")[c_].transform(lambda v: (v - v.mean()) / v.std())
+def rboot(a, b, nb=3000):
+    d_ = pd.concat([a, b], axis=1).dropna().to_numpy(); r0 = np.corrcoef(d_.T)[0, 1]
+    bs = [np.corrcoef(d_[rng.integers(0, len(d_), len(d_))].T)[0, 1] for _ in range(nb)]
+    return r0, np.percentile(bs, 2.5), np.percentile(bs, 97.5), len(d_)
+rows_ = []
+for lab, c_ in [("Push score (wave push-off)", "push_c_z"), ("Brake score (wave hard stop)", "brake_s_z")]:
+    r0, lo, hi, n_ = rboot(Q[c_], Q.avoided); byc = [Q[Q.draft_year == k][[c_, "avoided"]].dropna().corr().iloc[0, 1] for k in sorted(Q.draft_year.dropna().unique())]
+    rows_.append(dict(score=lab, n=n_, r=r0, lo=lo, hi=hi, by_class=" / ".join(f"{v:+.2f}" for v in byc)))
+display(pd.DataFrame(rows_).round(2).set_index("score"))
+display(Markdown(f"Push and Brake correlate at {Q[['push_c_z','brake_s_z']].corr().iloc[0,1]:.2f}, so Brake adds little beyond Push: it is the same quickness idea measured a second way. In the repo run (`docs/story_numbers6.json`) the other candidates showed nothing, and a bundle of several Combine measures did worse than Push alone."))
+""")
+
+md(r"""
+**Inside the wave drill.** The repo script `idea2/story/story_dissect.py` splits the drill into eleven components (push, brake, time to peak, entry and exit speed, shuffle peak speed and width, turns per second, hold-up, left-right symmetry, abruptness) and sets each against ten in-game aspects. Push, brake, exit speed, shuffle peak speed and abruptness line up with pressure (r +0.31 to +0.45); the set-movement aspects show little. The map is in `docs/oline-wave-deep-dive.md` and Figure 5 of the writeup. Follow-up checks (`idea2/story/story_threads.py`) show the Push link strongest among tackles (+0.57, n 23). Turns per second (r -0.38 with pressure) is treated as a drill-design caution, since the coach's pointing sets the pace and the drill length changed in 2025. None of this is rerun in this notebook.
+""")
+
+md(r"""
 ## 4. Results and Interpretation
 
 Read the output above in this order.
@@ -328,7 +353,8 @@ Read the output above in this order.
 3. **POE still predicts held-out pressure slightly better than the raw rate.** The gains in log loss are small, about 0.2 percent of the loss.
 4. **The wave push-off is a weak negative correlate of POE.** The primary test is borderline: the interval nearly excludes zero, the permutation p-value is near 0.05, and the measure does not clear the reliability gate.
 5. **The link weakens under robustness checks.** It gets smaller as the sample is restricted to linemen with more snaps, and it is close to zero when only teammates are compared. Team context is a likely part of it.
-6. **The wave measures change by Combine class.** Mean push-off and entry speed fall from the 2023 to the 2025 class, while 40-yard speed does not. Part of the reliability of any wave measure is the class offset, so wave reliability is lower than it looks.
+6. **A second score, Brake, goes the same way.** It is correlated with Push at about 0.8, so the pair is one idea measured twice, with Push the stronger of the two.
+7. **The wave measures change by Combine class.** Mean push-off and entry speed fall from the 2023 to the 2025 class, while 40-yard speed does not. Part of the reliability of any wave measure is the class offset, so wave reliability is lower than it looks.
 """)
 
 md(r"""
