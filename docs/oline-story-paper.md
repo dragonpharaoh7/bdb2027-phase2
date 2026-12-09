@@ -34,7 +34,7 @@ I set eleven parts of the drill against ten in-game aspects (Figure 5). Sixteen 
 
 **1. Stopping and going are one signal.** Brake goes with less pressure (+0.34, 0.08 to 0.56) and exit speed, shuffle peak speed and abruptness follow (+0.29 to +0.35). Push and exit speed correlate at 0.95, push and brake at 0.74. After removing Push, Brake has nothing left (+0.03). By class Brake is +0.00, +0.59 and +0.35, against +0.35, +0.61 and +0.35 for Push, and predicting each class from the other two Push explains 18 percent of the variance in pressure over expected and Brake 7 percent. I looked at other candidates for a second score: the mirror-drill stop (-0.26, -0.52 to 0.07), the mirror push-off, and 40-yard peak speed and acceleration. None linked to pressure (Figure 6), and bundles of several measures did worse than Push alone.
 
-**2. Tempo is a separate thread.** Linemen who turn more often per second allowed more pressure (-0.38, bootstrap -0.57 to -0.16), and the sign holds in every class (-0.46, -0.32, -0.41). Removing Push leaves it unchanged (-0.37). The same linemen set faster in games, with a higher peak speed (+0.37) and a stronger first step (+0.30). More turns per second means shorter, narrower shuffles (r with width -0.30), so one reading is choppy reversals against committed slides. I cannot confirm that reading. Tempo and Push together predict a held-out class better than Push alone (R² 0.19 against 0.13). Tempo does not shift between classes the way Push does, which makes it a steadier measure (Figure 7).
+**2. Tempo is a separate thread.** Linemen who turn more often per second allowed more pressure (-0.38, bootstrap -0.57 to -0.16), and the sign holds in every class (-0.46, -0.32, -0.41). Removing Push leaves it unchanged (-0.37). The same linemen set faster in games, with a higher peak speed (+0.37) and a stronger first step (+0.30). I checked whether Tempo is lateral speed. It is not. Linemen with a higher lateral speed turn less often (r -0.35), and the number of turns is unrelated to lateral speed (-0.05). Tempo tracks leg length instead: more turns per second means shorter legs (-0.75 with distance per turn). Turn spacing varies widely between players (1.3 to 5.7 seconds), so it is not a fixed cadence. But the drill ran shorter in the 2025 class (8.7 seconds against 11.6 and 12.5) and Tempo shifts by class, so Tempo may reflect how the drill is run as much as the player. Tempo and Push together predict a held-out class better than Push alone (R² 0.19 against 0.13).
 
 **3. Tackles carry the Push link.** Among tackles it is +0.57 (0.20 to 0.79, n = 23). Among guards it is +0.17 (-0.27 to 0.55, n = 22). Five centers are too few to say. Tackles face edge rushers in more space, which fits, but the split is exploratory.
 
@@ -55,7 +55,7 @@ I looked at many drills, outcomes and subgroups, so the larger correlations are 
 1. Confirm how the wave drill was run in each class.
 2. Repeat the test on the next Combine class and more seasons.
 3. Add the rusher to the model using defensive linemen with tracking.
-4. Test Tempo directly on a new class, since it is the most independent of the class shift.
+4. Test Tempo directly on a new class, since it is the most independent of Push.
 5. Build a Combine measure for holding position beside a teammate. In-game gap control went with pressure (+0.40) but the drill did not predict it.
 
 ## What a team could do with it

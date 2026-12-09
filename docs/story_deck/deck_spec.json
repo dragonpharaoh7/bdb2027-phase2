@@ -123,7 +123,7 @@
     "Outcome Label": "WHAT IT TELLS US",
     "Outcome Body": "The wave drill says something about the pressure outcome. It says little about how a set looks."
    },
-   "notes": "I took the drill apart. Four things. One. Stopping hard and pushing hard are one signal. Two. Tempo is separate. More turns per second goes with more pressure, yet a faster set. I cannot explain that. Three. Tackles carry the link, plus point five seven against plus point one seven for guards. Four. The set itself stays quiet. Retreat depth, first movement, gap and sacks show nothing. Sixteen of one hundred ten cells clear zero, and chance gives about five. All exploratory."
+   "notes": "I took the drill apart. Four things. One. Stopping hard and pushing hard are one signal. Two. Tempo is separate. More turns per second goes with more pressure, yet a faster set. It is not lateral speed. It may reflect how the drill is run as much as the player. Three. Tackles carry the link, plus point five seven against plus point one seven for guards. Four. The set itself stays quiet. Retreat depth, first movement, gap and sacks show nothing. Sixteen of one hundred ten cells clear zero, and chance gives about five. All exploratory."
   },
   {
    "layout": "23 Recommendations",
@@ -318,7 +318,7 @@
    "fields": {
     "Content": "x"
    },
-   "notes": "Tempo is turns per second. Linemen who turn more often per second allowed more pressure. The sign holds in every class. It holds after I remove Push. Yet the same linemen set faster in games. More turns per second means shorter, narrower shuffles. Maybe choppy reversals against committed slides. I cannot confirm that. This is the oddest finding and the most independent.",
+   "notes": "Tempo is turns per second. Linemen who turn more often per second allowed more pressure. The sign holds in every class. It holds after I remove Push. Yet the same linemen set faster in games. I checked whether Tempo is lateral speed. It is not. Faster lateral movers turn less often. Tempo tracks shorter legs. The drill also ran shorter in the 2025 class. So Tempo may reflect how the drill is run as much as the player. This is the oddest finding and the most independent of Push.",
    "img": "s_tempo.png"
   },
   {

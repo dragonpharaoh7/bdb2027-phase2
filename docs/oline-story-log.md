@@ -79,3 +79,7 @@ Logan asked to dissect the wave drill into components and look for matching in-g
 
 ## 11. Pulling the threads (2026-12-09)
 `idea2/story/story_threads.py` (docs/story_numbers8.json, Figure 7). Paper restructured around a lead (Push vs pressure) and four findings: stop and go are one signal, Tempo as a separate thread (-0.38 with POE, +0.37 with set peak speed, holds by class and after Push, Push+Tempo LOCO R2 0.19 vs 0.13), tackles carry the Push link (+0.57 vs +0.17 guards), the drill does not describe the set. Symmetry cell rests on 24 linemen and is dropped as a finding. Paper cut to about 1,540 words (draft route and Brake detail shortened, Phase II to III stays out). Exploratory; 110 map cells, 16 clear zero.
+
+
+## 12. Is Tempo lateral speed? (2026-12-09)
+Logan's idea: the coach points, the lineman changes direction, so a faster lateral athlete might pack in more turns. `idea2/story/story_tempo_check.py` (docs/story_numbers9.json). Result: no. Position-centered, n 99: Tempo vs lateral speed -0.35 (-0.52 to -0.17), vs total distance -0.47, vs distance per turn -0.75; number of turns vs lateral speed -0.05. Turn spacing varies widely (1.3 to 5.7 s), so no fixed cadence. The 2025 drill was shorter (8.7 s vs 11.6 and 12.5) and covered less ground. Correction: Tempo does shift by class (-0.39, -0.21, +0.48 SD), so the earlier "steadier than Push" claim was wrong and is removed. Wording kept: Tempo may reflect how the drill is run as much as the player.

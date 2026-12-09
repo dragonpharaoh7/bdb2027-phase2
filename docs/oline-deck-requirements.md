@@ -25,7 +25,7 @@ Here is the tension. The draft rewards weight and forty speed. Heavier and faste
 This is the reveal. Sort the fifty linemen into thirds by Push. The quickest third allowed one point three fewer pressure points than the slowest third. In raw rate that is eight percent against ten point six. Within each Combine class the link points the same way, all three times. I call it a lead. Fifty linemen, a noisy measure, and the interval just reaches zero overall.
 
 ### 4. Taking the Drill Apart: Four Findings
-I took the drill apart. Four things. One. Stopping hard and pushing hard are one signal. Two. Tempo is separate. More turns per second goes with more pressure, yet a faster set. I cannot explain that. Three. Tackles carry the link, plus point five seven against plus point one seven for guards. Four. The set itself stays quiet. Retreat depth, first movement, gap and sacks show nothing. Sixteen of one hundred ten cells clear zero, and chance gives about five. All exploratory.
+I took the drill apart. Four things. One. Stopping hard and pushing hard are one signal. Two. Tempo is separate. More turns per second goes with more pressure, yet a faster set. It is not lateral speed. It may reflect how the drill is run as much as the player. Three. Tackles carry the link, plus point five seven against plus point one seven for guards. Four. The set itself stays quiet. Retreat depth, first movement, gap and sacks show nothing. Sixteen of one hundred ten cells clear zero, and chance gives about five. All exploratory.
 
 ### 5. What It Means for Scouting, and What Comes Next
 What does it mean for scouting? A high Push is a reason to watch film. It is not a draft grade. Ask how the drill was run, because it reads lower in each later class. Test it again on the next class. Test Tempo and tackles first. And add the rusher, because pressure depends on who the lineman faced. Fifty linemen. Correlations only. A lead worth checking.
@@ -58,7 +58,7 @@ This is the lead. Sort the 50 linemen into thirds by Push. The quickest third al
 Brake is the hardest stop into a turn. It also goes with less pressure. But Brake and Push are the same signal. After I remove Push, Brake has nothing left. The mirror drill and the forty show nothing. So the first finding is that stopping and going are one idea.
 
 ### 15. Finding 2: More Turns, More Pressure, Faster Set (backup)
-Tempo is turns per second. Linemen who turn more often per second allowed more pressure. The sign holds in every class. It holds after I remove Push. Yet the same linemen set faster in games. More turns per second means shorter, narrower shuffles. Maybe choppy reversals against committed slides. I cannot confirm that. This is the oddest finding and the most independent.
+Tempo is turns per second. Linemen who turn more often per second allowed more pressure. The sign holds in every class. It holds after I remove Push. Yet the same linemen set faster in games. I checked whether Tempo is lateral speed. It is not. Faster lateral movers turn less often. Tempo tracks shorter legs. The drill also ran shorter in the 2025 class. So Tempo may reflect how the drill is run as much as the player. This is the oddest finding and the most independent of Push.
 
 ### 16. Finding 3: Tackles Carry the Push Link (backup)
 Split by position, the Push link is strongest among tackles. It is plus 0.57 for tackles and plus 0.17 for guards. Five centers is too few to say. Tackles face edge rushers in more space, which fits. But it is an exploratory split. The checks on the right also show the lead holds by class and that Tempo adds to Push.
@@ -71,3 +71,4 @@ One piece of context. Does the draft already price this in? Earlier picks go wit
 
 ### 19. What the Wave Drill Says and Does Not Say (backup)
 Backup slide. What the drill says, what it does not say, and what is unclear.
+
