@@ -150,7 +150,7 @@ No. Reliability is 0.51, so single-player scores are too noisy. A team could use
 That link is sprint speed predicting game sprint speed, which is expected. It is also weak for linemen. The OL question is the more useful one for football, and the drill measures something closer to what linemen do.
 
 **Why is Tempo not a finding?**
-More turns per second goes with more pressure allowed (-0.38) and with a faster set (+0.37). But the coach points and the linemen change direction on the point, so the pace is partly the coach's. Tempo also tracks shorter legs and the 2025 drill ran shorter. It is a drill-design caution, and recording the point cue is a next step.
+More turns per second goes with more pressure allowed (-0.38) and with a faster set (+0.37). But the coach points and the linemen change direction on the point, so the pace is partly the coach's. Tempo also tracks shorter legs and the 2025 drill ran shorter. It is not lateral speed: faster lateral movers turn less often (r -0.35). It is a drill-design caution, and recording the point cue is a next step.
 
 **What would you do next?**
 Confirm how the wave drill was run each year, test Push on the next Combine class, add the rusher to the model, and build a Combine measure for holding position beside a teammate.
