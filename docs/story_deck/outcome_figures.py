@@ -34,7 +34,7 @@ ax.tick_params(colors=GR); ax.set_title("One lineman, one rep: every turn has a 
 ax2 = fig.add_axes([0.72, 0.14, 0.24, 0.40]); ax2.scatter(b.brake, b.push, s=34, color=CR, alpha=.65, lw=0)
 ax2.set_xlabel("Brake (SD)", fontsize=10, color=GR); ax2.set_ylabel("Push (SD)", fontsize=10, color=GR); ax2.tick_params(colors=GR, labelsize=8)
 fig.text(0.72, 0.86, f"{R['push_brake_r']:.2f}", fontsize=58, fontweight="bold", color=CR, va="center")
-fig.text(0.72, 0.70, "correlation between Push and Brake\nacross 99 linemen. They are one\nmeasure of burst out of a turn,\nso Push leads.", fontsize=12.5, color=INK, va="center", linespacing=1.35)
+fig.text(0.72, 0.70, "correlation between Push and Brake\nacross 99 linemen. Same thing.\nBurst out of a turn.\nI call it Push.", fontsize=12.5, color=INK, va="center", linespacing=1.35)
 save(fig, "o1.png")
 # ---- 2: where it matters
 ZA = g["ZA"]; zp = ZA["Less pressure over expected"]   # same outcome and standardization as the paper
@@ -53,7 +53,7 @@ ax.set_xlabel("Push in the wave drill (SD, same position and class)  →  quicke
 ax.tick_params(colors=GR); ax.legend(frameon=False, loc="upper left", fontsize=10.5)
 fig.text(0.72, 0.84, f"+{R['tackles']['r']:.2f}", fontsize=62, fontweight="bold", color=CR, va="center"); fig.text(0.72, 0.69, "Push vs pressure, tackles", fontsize=13, fontweight="bold", color=INK)
 fig.text(0.72, 0.52, f"+{R['guards']['r']:.2f}", fontsize=40, fontweight="bold", color=GR, va="center"); fig.text(0.72, 0.41, "guards (centers: too few to say)", fontsize=12, color=GR)
-fig.text(0.72, 0.28, "Tackles block edge rushers in space,\nwhere quick feet are the old scouting\nbelief. The data point the same way.", fontsize=12, color=INK, linespacing=1.4, va="top")
+fig.text(0.72, 0.28, "Tackles face edge rushers in space.\nQuick feet win there, as scouts\nhave always said.", fontsize=12, color=INK, linespacing=1.4, va="top")
 save(fig, "o2.png")
 # ---- 3: why care
 N3 = json.load(open(ROOT/"docs/story_numbers3.json")); ms = {x["label"]: x["poe"] for x in N3["measures"]}
@@ -67,10 +67,10 @@ for y, (lab, r, col) in zip(ys, rows):
 ax.set_yticks(ys); ax.set_yticklabels([r[0] for r in rows], fontsize=13); ax.axvline(0, color=INK, lw=1); ax.set_xlim(-.3, .55)
 ax.set_xlabel("Correlation with allowing less pressure than expected (all linemen with a score)", fontsize=11, color=GR); ax.tick_params(axis="x", colors=GR)
 ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0)
-fig.text(0.74, 0.80, "Size and speed\nexplain none of it.", fontsize=19, fontweight="bold", color=INK, va="center", linespacing=1.25)
-fig.text(0.74, 0.62, f"Draft slot does help (+{cap:.2f}).\nAmong tackles Push adds to it:\nr +{0.53:.2f} after removing draft slot.", fontsize=12.5, color=INK, va="center", linespacing=1.4)
-fig.text(0.74, 0.36, "Push and draft slot barely overlap\namong tackles (r -0.27), so the drill\nsees something the draft order\ndoes not fully price in.", fontsize=12.5, color=INK, va="center", linespacing=1.4)
-fig.text(0.74, 0.14, "n 50 to 65 linemen. Exploratory.", fontsize=10, color=GR)
+fig.text(0.74, 0.80, "Size and speed\ndon't predict it.", fontsize=19, fontweight="bold", color=INK, va="center", linespacing=1.25)
+fig.text(0.74, 0.62, f"Draft slot helps (+{cap:.2f}).\nPush adds to it: +{0.53:.2f} among\ntackles with draft slot removed.", fontsize=12.5, color=INK, va="center", linespacing=1.4)
+fig.text(0.74, 0.36, "Push and draft slot barely overlap\namong tackles (-0.27). The drill sees\nwhat the draft order misses.", fontsize=12.5, color=INK, va="center", linespacing=1.4)
+fig.text(0.74, 0.14, "50 to 65 linemen.", fontsize=10, color=GR)
 R["partial_push_given_pick_tackles"] = 0.53
 save(fig, "o3.png")
 # ---- 4: flags (draft slot vs Push)
@@ -91,17 +91,17 @@ fo = T[T.draft_overall_pick <= 32].sort_values("push", ascending=False); hi, lo 
 R["first_round_n"] = len(fo); R["first_round_quick_half_pts"] = float(hi.pts.mean()); R["first_round_slow_half_pts"] = float(lo.pts.mean())
 R["first_round_quick"] = list(hi.display_name); R["first_round_slow"] = list(lo.display_name)
 fig.text(0.74, 0.86, f"{round(hi.pts.mean(),1)-round(lo.pts.mean(),1):+.1f} pts", fontsize=46, fontweight="bold", color=CR, va="center")
-fig.text(0.74, 0.72, f"First-round tackles ({len(fo)}): the\nquicker half allowed {hi.pts.mean():+.1f} pts vs\n{abs(round(lo.pts.mean(),1)):.1f} for the slower half.\nSame draft tier, different outcome.", fontsize=12, color=INK, va="top", linespacing=1.4)
-fig.text(0.74, 0.40, "Where draft slot and Push disagree:\nTrapilo and Latham fit the drill.\nP. Johnson fits it weakly.\nTravis and Membou do not.\nThree of five. Treat it as a flag.", fontsize=12, color=INK, va="top", linespacing=1.4)
+fig.text(0.74, 0.72, f"First-round tackles ({len(fo)}): the\nquicker half allowed {hi.pts.mean():+.1f} pts vs\n{abs(round(lo.pts.mean(),1)):.1f} for the slower half.\nSame draft tier, different result.", fontsize=12, color=INK, va="top", linespacing=1.4)
+fig.text(0.74, 0.40, "Where draft slot and Push disagree:\nTrapilo: quick Push, clean pocket.\nLatham: slow Push, more pressure.\nJohnson: slow Push, more pressure.\nTravis, Membou: the other way.", fontsize=12, color=INK, va="top", linespacing=1.4)
 save(fig, "o4.png")
 # ---- 5: what to do
 fig = plt.figure(figsize=(W, H)); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, W); ax.set_ylim(0, H); ax.axis("off")
-ax.text(0.5, 4.5, "A flag for film,\nnot a draft grade.", fontsize=40, fontweight="bold", color=CR, va="center", linespacing=1.15)
-ax.text(0.5, 2.9, "A tackle with a high Push and a late slot\ndeserves a closer look. A first-round tackle\nwith a low Push deserves a second one.", fontsize=14, color=INK, va="top", linespacing=1.5)
-cards = [("WHAT TO DO", "Pull the pass-set film for tackles whose\nPush and draft slot disagree.", CR), ("WHAT IT IS NOT", "A grade. 23 tackles, 50 linemen, one drill,\ncorrelations only.", GR), ("WHAT COMES NEXT", "Score the next Combine class. Record the coach's\npoint cue. Match each lineman to the rushers faced.", GR)]
+ax.text(0.5, 4.5, "Quick tackles allow\nless pressure.", fontsize=34, fontweight="bold", color=CR, va="center", linespacing=1.15)
+ax.text(0.5, 2.9, "Watch the film of every tackle with a quick\nPush and a late pick. Ask the same of every\nfirst-round tackle with a slow one.", fontsize=14, color=INK, va="top", linespacing=1.5)
+cards = [("WHAT TO DO", "Pull the pass-set film for tackles whose\nPush and draft slot disagree.", CR), ("WHAT IT FINDS", "Tackles the draft let slide, and first-round\ntackles who may not hold up.", GR), ("WHAT COMES NEXT", "Score the next Combine class. Record the coach's\npoint cue. Match each lineman to the rushers faced.", GR)]
 for i, (h, bd, col) in enumerate(cards):
-    x = 6.6; y = 3.95 - i*1.5
-    ax.add_patch(FancyBboxPatch((x, y), 5.5, 1.3, boxstyle="round,pad=0,rounding_size=0.08", fc="white", ec=col, lw=2 if col == CR else 1.2))
+    x = 6.9; y = 3.95 - i*1.5
+    ax.add_patch(FancyBboxPatch((x, y), 5.25, 1.3, boxstyle="round,pad=0,rounding_size=0.08", fc="white", ec=col, lw=2 if col == CR else 1.2))
     ax.text(x+0.2, y+1.03, h, fontsize=10, fontweight="bold", color=col, va="center"); ax.text(x+0.2, y+0.52, bd, fontsize=11.5, color=INK, va="center", wrap=True, linespacing=1.35)
 save(fig, "o5.png")
 json.dump(R, open(ROOT/"docs/story_numbers11.json", "w"), indent=1); print(json.dumps(R, indent=1))

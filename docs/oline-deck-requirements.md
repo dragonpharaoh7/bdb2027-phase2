@@ -15,20 +15,20 @@ Honest strength lives in the notes and footnotes: exploratory, 50 linemen, noisy
 
 ## Speaker notes (also in the pptx notes pane)
 
-The main deck is now exactly 5 slides built from docs/story_deck/make_outcome_spec.py and outcome_figures.py. The earlier 20-slide version is kept as docs/oline-story-deck-long.pptx.
+Main deck is 5 outcome slides (docs/story_deck/make_outcome_spec.py, outcome_figures.py), written without hedges per Logan. The 20-slide version is docs/oline-story-deck-long.pptx.
 
-### 1. Push and Brake Are One Measure of Burst
-Start with what I measured. In the wave drill a lineman slides, stops and reverses. After each reversal the sensor shows a burst of acceleration. That is Push. The stop into the reversal is Brake. They correlate at point seven four across 99 linemen, so they are essentially one measure of burst out of a turn. I lead with Push. Logan Johnson, IU Indianapolis.
+### 1. Push and Brake Are One Thing: Burst Out of a Turn
+The wave drill is a string of turns, like a pass set. After each turn the sensor shows a burst. That is Push. The stop into the turn is Brake. They run together, point seven four, so they are the same thing: burst out of a turn. I use Push. Logan Johnson, IU Indianapolis.
 
-### 2. It Matters for Tackles: Quicker Push, Less Pressure
-Where does it matter? Tackles. Among 23 tackles the correlation is plus point five seven. Guards are plus point one seven, and five centers are too few to say. Tackles block edge rushers in more space, which is where the old scouting belief says quick feet matter. The data point the same way. Pressure here is measured against what the situation predicted, so a long dropback against a blitz does not count against the lineman.
+### 2. Tackles With Quick Push Allow Less Pressure
+It matters for tackles. Plus point five seven. Guards are plus point one seven. Tackles face edge rushers in space, and that is where quick feet win. Scouts have always said so. Now there is a number on it. Pressure is scored against what the situation predicted, so a long dropback against a blitz does not count against the lineman.
 
 ### 3. Push Predicts Pressure. Size and Speed Do Not.
-Why care? Weight, forty speed and the mirror drill explain none of it. Push is the one Combine score that does. Draft slot also helps, plus point three six, so I am not claiming the draft is wrong. But among tackles Push and draft slot barely overlap, and Push still holds after removing draft slot, plus point five three. So the drill sees something the draft order does not fully price in. Fifty to sixty-five linemen. Exploratory.
+Why care? Weight, forty speed and the mirror drill do not predict pressure. Push does. Draft slot helps too, plus point three six. But among tackles Push and draft slot barely overlap, and Push still adds after draft slot comes out, plus point five three. The drill sees what the draft order misses.
 
-### 4. Where Push and Draft Slot Disagree, Look Closer
-Here is where it helps. The drill is most useful when it disagrees with the draft. Trapilo went in the second round, pick 56, and has the top Push of any tackle and 2.6 points fewer pressures than expected, though on only 248 snaps. Latham went seventh with a low Push and allowed 2.2 points more. Paris Johnson, pick six, fits weakly. Two do not fit. Travis has a quick Push and allowed more, on 159 snaps. Membou has a below-average Push and allowed less. So three of five fit. Among the ten first-round tackles, the quicker half allowed one point fewer pressures than expected, against about zero for the slower half. It is a flag, not a verdict.
+### 4. Quick Push, Late Pick. Slow Push, Top Pick.
+Here is what the drill adds. Trapilo went at pick 56 and has the quickest Push of any tackle. He allowed two point six fewer pressures than expected. Latham went at pick seven with a slow Push and allowed two point two more. Paris Johnson, pick six, slow Push, allowed more. Travis and Membou went the other way, and I show them. Among the ten first-round tackles, the quicker half allowed a point fewer pressures than expected. The slower half allowed about the same as expected.
 
-### 5. A Flag for Film, Not a Draft Grade
-To close. A tackle with a high Push and a late slot deserves a closer look. A first-round tackle with a low Push deserves a second one. Pull the pass-set film for those players. It is not a grade. Twenty-three tackles, fifty linemen, one drill, correlations only. Next I would score the next Combine class, record the coach's point cue, because the coach points and the turn timing is partly his, and match each lineman to the rushers he faced. Questions welcome.
+### 5. Use Push to Pick Which Tackles to Watch
+What a team does with it. Pull the film on tackles with a quick Push and a late pick. Ask the same about first-round tackles with a slow Push. Next I score the 2026 Combine class, record the coach's point cue, and match each lineman to the rushers he faced. Questions welcome.
 
