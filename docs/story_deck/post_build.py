@@ -9,6 +9,8 @@ raw, final = sys.argv[1], sys.argv[2]; tmp = final + '.tmp.pptx'
 def path(p): return FIG + p if os.path.exists(FIG + p) else FIG + 'deck/' + p
 prs = Presentation(raw)
 for sl, sp in zip(prs.slides, spec['slides']):
+    if 'full' in sp:
+        pic = sl.shapes.add_picture(path(sp['full']), 0, 0, prs.slide_width, prs.slide_height); pic._element.nvPicPr.cNvPr.set('descr', sp['title'])
     if 'img' in sp:
         for sh in list(sl.shapes):
             if sh.has_text_frame and sh.text_frame.text.strip() == 'x':

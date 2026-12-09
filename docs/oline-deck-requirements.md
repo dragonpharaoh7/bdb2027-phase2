@@ -15,20 +15,20 @@ Honest strength lives in the notes and footnotes: exploratory, 50 linemen, noisy
 
 ## Speaker notes (also in the pptx notes pane)
 
-Main deck is 5 outcome slides (docs/story_deck/make_outcome_spec.py, outcome_figures.py), written without hedges per Logan. The 20-slide version is docs/oline-story-deck-long.pptx.
+Main deck is 5 full-bleed slides (docs/story_deck/slides_full.py draws them, make_outcome_spec.py builds the pptx). Each slide is a picture, so edit the text in slides_full.py or the PNGs in /mnt/project-files/oline-story/slides/. The 20-slide version is docs/oline-story-deck-long.pptx.
 
-### 1. Push and Brake Are One Thing: Burst Out of a Turn
-The wave drill is a string of turns, like a pass set. After each turn the sensor shows a burst. That is Push. The stop into the turn is Brake. They run together, point seven four, so they are the same thing: burst out of a turn. I use Push. Logan Johnson, IU Indianapolis.
+### 1. Stop in, burst out
+The wave drill is a string of turns, like a pass set. After each turn the sensor shows a burst. That is Push. The stop into the turn is Brake. They run together at point seven four, two halves of one move, burst out of a turn. I lead with Push. Logan Johnson, IU Indianapolis.
 
-### 2. Tackles With Quick Push Allow Less Pressure
+### 2. Quick feet pay off at tackle
 It matters for tackles. Plus point five seven. Guards are plus point one seven. Tackles face edge rushers in space, and that is where quick feet win. Scouts have always said so. Now there is a number on it. Pressure is scored against what the situation predicted, so a long dropback against a blitz does not count against the lineman.
 
-### 3. Push Predicts Pressure. Size and Speed Do Not.
+### 3. Size and speed say nothing about pressure, Push does
 Why care? Weight, forty speed and the mirror drill do not predict pressure. Push does. Draft slot helps too, plus point three six. But among tackles Push and draft slot barely overlap, and Push still adds after draft slot comes out, plus point five three. The drill sees what the draft order misses.
 
-### 4. Quick Push, Late Pick. Slow Push, Top Pick.
+### 4. Quick Push, late pick, slow Push, top pick
 Here is what the drill adds. Trapilo went at pick 56 and has the quickest Push of any tackle. He allowed two point six fewer pressures than expected. Latham went at pick seven with a slow Push and allowed two point two more. Paris Johnson, pick six, slow Push, allowed more. Travis and Membou went the other way, and I show them. Among the ten first-round tackles, the quicker half allowed a point fewer pressures than expected. The slower half allowed about the same as expected.
 
-### 5. Use Push to Pick Which Tackles to Watch
+### 5. Watch the film on quick tackles
 What a team does with it. Pull the film on tackles with a quick Push and a late pick. Ask the same about first-round tackles with a slow Push. Next I score the 2026 Combine class, record the coach's point cue, and match each lineman to the rushers he faced. Questions welcome.
 

@@ -2,63 +2,48 @@
  "pills": [],
  "slides": [
   {
-   "layout": "05 Content // Open Canvas",
-   "eyebrow": "INSIDE THE WAVE DRILL // BDB 2027",
-   "title": "Push and Brake Are One Thing: Burst Out of a Turn",
-   "subhead": "The wave drill makes a lineman slide, stop and reverse. Push is the burst out.",
-   "footnote": "*Combine wave drill tracking, 99 linemen. Push and Brake correlate at 0.74.",
+   "layout": "02 Section Divider",
+   "title": "Stop in, burst out",
    "fields": {
-    "Content": "x"
+    "Title": "Stop in, burst out"
    },
-   "img": "o1.png",
-   "notes": "The wave drill is a string of turns, like a pass set. After each turn the sensor shows a burst. That is Push. The stop into the turn is Brake. They run together, point seven four, so they are the same thing: burst out of a turn. I use Push. Logan Johnson, IU Indianapolis."
+   "full": "f1.png",
+   "notes": "The wave drill is a string of turns, like a pass set. After each turn the sensor shows a burst. That is Push. The stop into the turn is Brake. They run together at point seven four, two halves of one move, burst out of a turn. I lead with Push. Logan Johnson, IU Indianapolis."
   },
   {
-   "layout": "05 Content // Open Canvas",
-   "eyebrow": "WHERE IT MATTERS",
-   "title": "Tackles With Quick Push Allow Less Pressure",
-   "subhead": "Push against pressure allowed over expected, 23 tackles and 22 guards",
-   "footnote": "*Push in SD within position and Combine class. Pressure over expected from 2023 to 2025 game tracking.",
+   "layout": "02 Section Divider",
+   "title": "Quick feet pay off at tackle",
    "fields": {
-    "Content": "x"
+    "Title": "Quick feet pay off at tackle"
    },
-   "img": "o2.png",
+   "full": "f2.png",
    "notes": "It matters for tackles. Plus point five seven. Guards are plus point one seven. Tackles face edge rushers in space, and that is where quick feet win. Scouts have always said so. Now there is a number on it. Pressure is scored against what the situation predicted, so a long dropback against a blitz does not count against the lineman."
   },
   {
-   "layout": "05 Content // Open Canvas",
-   "eyebrow": "WHY CARE",
-   "title": "Push Predicts Pressure. Size and Speed Do Not.",
-   "subhead": "Correlation with allowing less pressure than expected",
-   "footnote": "*50 to 65 linemen with a score. Draft slot +0.36 (n 63). Push after draft slot, tackles +0.53 (n 23).",
+   "layout": "02 Section Divider",
+   "title": "Size and speed say nothing about pressure, Push does",
    "fields": {
-    "Content": "x"
+    "Title": "Size and speed say nothing about pressure, Push does"
    },
-   "img": "o3.png",
+   "full": "f3.png",
    "notes": "Why care? Weight, forty speed and the mirror drill do not predict pressure. Push does. Draft slot helps too, plus point three six. But among tackles Push and draft slot barely overlap, and Push still adds after draft slot comes out, plus point five three. The drill sees what the draft order misses."
   },
   {
-   "layout": "05 Content // Open Canvas",
-   "eyebrow": "WHAT IT FINDS",
-   "title": "Quick Push, Late Pick. Slow Push, Top Pick.",
-   "subhead": "Tackles by draft pick and Push; color is pressure allowed vs expected",
-   "footnote": "*23 tackles, 2023 to 2025 classes, pressure over expected from game tracking.",
+   "layout": "02 Section Divider",
+   "title": "Quick Push, late pick, slow Push, top pick",
    "fields": {
-    "Content": "x"
+    "Title": "Quick Push, late pick, slow Push, top pick"
    },
-   "img": "o4.png",
+   "full": "f4.png",
    "notes": "Here is what the drill adds. Trapilo went at pick 56 and has the quickest Push of any tackle. He allowed two point six fewer pressures than expected. Latham went at pick seven with a slow Push and allowed two point two more. Paris Johnson, pick six, slow Push, allowed more. Travis and Membou went the other way, and I show them. Among the ten first-round tackles, the quicker half allowed a point fewer pressures than expected. The slower half allowed about the same as expected."
   },
   {
-   "layout": "05 Content // Open Canvas",
-   "eyebrow": "WHAT IT MEANS",
-   "title": "Use Push to Pick Which Tackles to Watch",
-   "subhead": "What a team does with it",
-   "footnote": "*23 tackles, 50 linemen, 2023 to 2025 Combine classes.",
+   "layout": "02 Section Divider",
+   "title": "Watch the film on quick tackles",
    "fields": {
-    "Content": "x"
+    "Title": "Watch the film on quick tackles"
    },
-   "img": "o5.png",
+   "full": "f5.png",
    "notes": "What a team does with it. Pull the film on tackles with a quick Push and a late pick. Ask the same about first-round tackles with a slow Push. Next I score the 2026 Combine class, record the coach's point cue, and match each lineman to the rushers he faced. Questions welcome."
   }
  ]
