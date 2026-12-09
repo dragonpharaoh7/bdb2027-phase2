@@ -93,7 +93,7 @@ Comparing linemen within their own Combine class, the link is r = +0.41 and has 
 
 ### The four findings
 1. **Stopping and going are one signal.** Brake links to less pressure too (+0.34). Push, Brake and exit speed overlap heavily, so Brake works as a second view of the same idea. Once Push is removed, nothing is left in Brake (+0.03). It is not a separate finding.
-2. **Tempo is a separate thread.** More turns per second goes with more pressure allowed (-0.38), in every class, and removing Push leaves it unchanged. The same linemen set faster in games. One reading is choppy turns against committed slides, and that reading is not confirmed. Tempo does not shift across classes the way Push does.
+2. **Tempo is a separate thread.** More turns per second goes with more pressure allowed (-0.38), in every class, and removing Push leaves it unchanged. The same linemen set faster in games. One reading is choppy turns against committed slides, and that reading is not confirmed. A later check (PR 8) shows Tempo is not lateral speed: faster lateral movers turn less often (r -0.35), turn count has no link to lateral speed (-0.05), and Tempo tracks shorter legs between turns (-0.75) and less ground covered (-0.47). The coach does not run a fixed cadence (gaps between turns run 1.3 to 5.7 s). Tempo also shifts between classes (-0.39, -0.21, +0.48 SD), so it is not steadier than Push. Say that Tempo may reflect how the drill is run as much as the player.
 3. **Tackles carry the Push link.** Tackles +0.57 (n = 23), guards +0.17 (n = 22). Five centers are too few to say. Tackles face edge rushers in more space, which fits, but the split is exploratory.
 4. **The drill says little about how a set looks.** Push and Brake show nothing against retreat depth, braking in the set, time to first movement, gap to a neighbor or sacks. The drill links to the pressure outcome. It does not describe the movement.
 
@@ -150,8 +150,8 @@ No. Reliability is 0.51, so single-player scores are too noisy. A team could use
 **Why not the top-speed idea, which had a stronger link?**
 That link is sprint speed predicting game sprint speed, which is expected. It is also weak for linemen. The OL question is the more useful one for football, and the drill measures something closer to what linemen do.
 
-**Why does Tempo go the opposite way?**
-More turns per second goes with more pressure allowed and also with a faster set in games. The reading that fits is choppy turns against committed slides. That is unconfirmed.
+**Why does Tempo go the opposite way? Is it lateral speed?**
+More turns per second goes with more pressure allowed and also with a faster set in games. It is not lateral speed, since faster lateral movers turn less often (-0.35). It tracks shorter legs between turns, and the 2025 drill was shorter and narrower. Tempo may reflect how the drill is run as much as the player. The choppy-turns reading is unconfirmed.
 
 **What would you do next?**
 Confirm how the wave drill was run each year, test Push and Tempo on the next Combine class, add the rusher to the model, and build a Combine measure for holding position beside a teammate.
