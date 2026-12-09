@@ -3,6 +3,15 @@
  "slides": [
   {
    "layout": "02 Section Divider",
+   "title": "Does burst in the wave drill show up as less pressure?",
+   "fields": {
+    "Title": "Does burst in the wave drill show up as less pressure?"
+   },
+   "full": "q.png",
+   "notes": "Here is the question. Does a lineman's burst in the Combine wave drill show up as less pressure allowed in the NFL? The Combine sensor tracks every turn. Game tracking scores every pass block. I connect the two."
+  },
+  {
+   "layout": "02 Section Divider",
    "title": "Stop in, burst out",
    "fields": {
     "Title": "Stop in, burst out"

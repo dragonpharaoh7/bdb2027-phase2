@@ -4,6 +4,9 @@ import json
 S = []
 def sl(title, sub, foot, img, notes, eyebrow):
     S.append(dict(layout="02 Section Divider", title=title, fields={"Title": title}, full=img, notes=notes))
+sl("Does burst in the wave drill show up as less pressure?", "", "", "q.png",
+   "Here is the question. Does a lineman's burst in the Combine wave drill show up as less pressure allowed in the NFL? The Combine sensor tracks every turn. Game tracking scores every pass block. I connect the two.",
+   "THE QUESTION")
 sl("Stop in, burst out", "The wave drill makes a lineman slide, stop and reverse. Push is the burst out.",
    "*Combine wave drill tracking, 99 linemen. Push and Brake correlate at 0.74.", "v1B.png",
    "The wave drill is a string of turns, like a pass set. After each turn the sensor shows a burst. That is Push. The stop into the turn is Brake. They run together at point seven four, two halves of one move, burst out of a turn. I lead with Push. Logan Johnson, IU Indianapolis.",
