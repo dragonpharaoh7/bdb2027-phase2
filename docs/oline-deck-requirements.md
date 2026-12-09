@@ -21,7 +21,7 @@ Here is the question. Does a lineman's burst in the Combine wave drill show up a
 
 **2. Can a Combine drill see pass protection?**
 
-Why this matters. Teams draft linemen on size and forty speed, and neither goes with pressure allowed. The Combine sensor tracks how a lineman moves ten times a second. Ninety-nine linemen ran the wave drill over three classes. I score forty-six thousand pass-block snaps from game tracking, and ask whether the drill sees pass protection before the draft.
+Why this matters. Teams draft linemen on size and forty speed, and neither goes with pressure allowed. The Combine sensor tracks how a lineman moves ten times a second. Ninety-nine linemen are scored in the wave drill over three classes. I score forty-six thousand pass-block snaps from game tracking, and ask whether the drill sees pass protection before the draft.
 
 **3. Stop in, burst out**
 

@@ -8,7 +8,7 @@ fig = plt.figure(figsize=(W, H), facecolor=CREAM); ax = fig.add_axes([0,0,1,1]);
 ax.text(0.7, 6.9, "MOTIVATION", fontsize=13, color=SLATE, fontweight="bold")
 ax.text(0.7, 6.15, "Can a Combine drill see pass protection?", fontsize=40, color=INK, fontweight="bold", va="center")
 ax.text(0.7, 5.4, "Teams draft linemen on size and 40 speed, and neither goes with pressure allowed\nThe Combine sensor tracks how a lineman moves, ten times a second", fontsize=14, color=SLATE, va="center", linespacing=1.5)
-ax.text(0.7, 3.95, "COMBINE", fontsize=13, color=CR, fontweight="bold"); ax.text(0.7, 3.2, "99", fontsize=64, color=INK, fontweight="bold", va="center"); ax.text(2.55, 3.2, "linemen run the wave drill\n2023 to 2025 classes", fontsize=15, color=INK, va="center", linespacing=1.4)
+ax.text(0.7, 3.95, "COMBINE", fontsize=13, color=CR, fontweight="bold"); ax.text(0.7, 3.2, "99", fontsize=64, color=INK, fontweight="bold", va="center"); ax.text(2.55, 3.2, "linemen scored in the wave drill\n2023 to 2025 classes", fontsize=15, color=INK, va="center", linespacing=1.4)
 ax.text(7.6, 3.95, "GAME", fontsize=13, color=CR, fontweight="bold"); ax.text(7.6, 3.2, "46,364", fontsize=64, color=INK, fontweight="bold", va="center"); ax.text(10.95, 3.2, "pass-block\nsnaps scored", fontsize=15, color=INK, va="center", linespacing=1.4)
 ax.add_patch(FancyArrowPatch((5.7, 3.2), (7.3, 3.2), arrowstyle="-|>", mutation_scale=34, color=CR, lw=5)); ax.text(6.5, 3.7, "Push", fontsize=20, color=CR, fontweight="bold", ha="center")
 ax.plot([0.7, 12.6], [2.0, 2.0], color="#CFCFCF", lw=1)
