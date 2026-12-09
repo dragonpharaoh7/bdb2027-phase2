@@ -340,7 +340,7 @@ display(Markdown(f"Push and Brake correlate at {Q[['push_c_z','brake_s_z']].corr
 """)
 
 md(r"""
-**Inside the wave drill.** The repo script `idea2/story/story_dissect.py` splits the drill into eleven components (push, brake, time to peak, entry and exit speed, shuffle peak speed and width, turns per second, hold-up, left-right symmetry, abruptness) and sets each against ten in-game aspects. Push, brake, exit speed, shuffle peak speed and abruptness line up with pressure (r +0.31 to +0.45); the set-movement aspects show little. The map is in `docs/oline-wave-deep-dive.md` and Figure 5 of the writeup. Follow-up checks (`idea2/story/story_threads.py`) show turns per second (Tempo) going with more pressure (r -0.38) and a faster set (+0.37) in every class, and the Push link strongest among tackles (+0.57, n 23). None of this is rerun in this notebook.
+**Inside the wave drill.** The repo script `idea2/story/story_dissect.py` splits the drill into eleven components (push, brake, time to peak, entry and exit speed, shuffle peak speed and width, turns per second, hold-up, left-right symmetry, abruptness) and sets each against ten in-game aspects. Push, brake, exit speed, shuffle peak speed and abruptness line up with pressure (r +0.31 to +0.45); the set-movement aspects show little. The map is in `docs/oline-wave-deep-dive.md` and Figure 5 of the writeup. Follow-up checks (`idea2/story/story_threads.py`) show the Push link strongest among tackles (+0.57, n 23). Turns per second (r -0.38 with pressure) is treated as a drill-design caution, since the coach's pointing sets the pace and the drill length changed in 2025. None of this is rerun in this notebook.
 """)
 
 md(r"""

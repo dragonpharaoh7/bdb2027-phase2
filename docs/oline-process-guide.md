@@ -91,11 +91,10 @@ Linemen who push harder out of their turns avoid more pressure. The link is r = 
 
 Comparing linemen within their own Combine class, the link is r = +0.41 and has the same sign in all three classes. This is the fairer comparison given the class shift, though it was chosen after seeing the shift, so it counts as a lead.
 
-### The four findings
+### The three findings and a catch
 1. **Stopping and going are one signal.** Brake links to less pressure too (+0.34). Push, Brake and exit speed overlap heavily, so Brake works as a second view of the same idea. Once Push is removed, nothing is left in Brake (+0.03). It is not a separate finding.
-2. **Tempo is a separate thread.** More turns per second goes with more pressure allowed (-0.38), in every class, and removing Push leaves it unchanged. The same linemen set faster in games. One reading is choppy turns against committed slides, and that reading is not confirmed. Tempo does not shift across classes the way Push does.
-3. **Tackles carry the Push link.** Tackles +0.57 (n = 23), guards +0.17 (n = 22). Five centers are too few to say. Tackles face edge rushers in more space, which fits, but the split is exploratory.
-4. **The drill says little about how a set looks.** Push and Brake show nothing against retreat depth, braking in the set, time to first movement, gap to a neighbor or sacks. The drill links to the pressure outcome. It does not describe the movement.
+2. **Tackles carry the Push link.** Tackles +0.57 (n = 23), guards +0.17 (n = 22). Five centers are too few to say. Tackles face edge rushers in more space, which fits, but the split is exploratory.
+3. **The drill says little about how a set looks.** Push and Brake show nothing against retreat depth, braking in the set, time to first movement, gap to a neighbor or sacks. The drill links to the pressure outcome. It does not describe the movement.
 
 Also in the paper: size, 40-yard speed and draft slot do not explain any of it. The draft leans on weight (+0.21) and 40 speed (+0.26) and does not reward wave push-off (+0.09). Earlier picks do allow less pressure (+0.36), so draft order carries something the Combine measures lack.
 
@@ -150,11 +149,11 @@ No. Reliability is 0.51, so single-player scores are too noisy. A team could use
 **Why not the top-speed idea, which had a stronger link?**
 That link is sprint speed predicting game sprint speed, which is expected. It is also weak for linemen. The OL question is the more useful one for football, and the drill measures something closer to what linemen do.
 
-**Why does Tempo go the opposite way?**
-More turns per second goes with more pressure allowed and also with a faster set in games. The reading that fits is choppy turns against committed slides. That is unconfirmed.
+**Why is Tempo not a finding?**
+More turns per second goes with more pressure allowed (-0.38) and with a faster set (+0.37). But the coach points and the linemen change direction on the point, so the pace is partly the coach's. Tempo also tracks shorter legs and the 2025 drill ran shorter. It is a drill-design caution, and recording the point cue is a next step.
 
 **What would you do next?**
-Confirm how the wave drill was run each year, test Push and Tempo on the next Combine class, add the rusher to the model, and build a Combine measure for holding position beside a teammate.
+Confirm how the wave drill was run each year, test Push on the next Combine class, add the rusher to the model, and build a Combine measure for holding position beside a teammate.
 
 ## 7. Which PR or file holds what
 

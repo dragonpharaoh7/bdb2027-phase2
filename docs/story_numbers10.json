@@ -1,0 +1,20 @@
+{
+ "n_tackles": 23,
+ "top5_mean_pts": 1.5325478251146094,
+ "bottom5_mean_pts": -1.2987636726009189,
+ "top5_names": [
+  "Ozzy Trapilo",
+  "Josh Conerly",
+  "Troy Fautanu",
+  "Joe Alt",
+  "Kelvin Banks"
+ ],
+ "bottom5_names": [
+  "Patrick Paul",
+  "Asim Richards",
+  "Nathan Thomas",
+  "J.C. Latham",
+  "Anthony Belton"
+ ],
+ "r_push_pts_tackles": 0.5723660991196226
+}

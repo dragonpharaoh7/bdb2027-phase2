@@ -11,7 +11,7 @@
     "Content": "x"
    },
    "img": "s_trace.png",
-   "notes": "A pass blocker sets, slides, and turns, over and over. The Combine wave drill asks a lineman to do a version of that, with sensors recording ten times a second. Every turn has a stop into it, a push out of it, and a pace. I call them Brake, Push and Tempo. The question is simple. Does any of that show up in the NFL? Logan Johnson, IU Indianapolis."
+   "notes": "A pass blocker sets, slides, and turns, over and over. The Combine wave drill asks a lineman to do a version of that, with sensors recording ten times a second. Every turn has a stop into it and a push out of it. I call them Brake and Push. The question is simple. Does any of that show up in the NFL? Logan Johnson, IU Indianapolis."
   },
   {
    "layout": "13 Content // Before + After",
@@ -104,26 +104,38 @@
   {
    "layout": "12 Content // Process Flow",
    "eyebrow": "TAKING THE DRILL APART",
-   "title": "Taking the Drill Apart: Four Findings",
+   "title": "Taking the Drill Apart: Three Findings and a Catch",
    "subhead": "Eleven parts of the drill against ten in-game aspects",
    "footnote": "*Exploratory. 16 of 110 cells clear zero, about 5 by chance. Details in the appendix.",
    "fields": {
     "Step Title": [
-     "Stop and go are one signal",
-     "Tempo breaks the pattern",
+     "Push and Brake: one burst measure",
      "Tackles carry it",
-     "The set stays quiet"
+     "The set stays quiet",
+     "The catch: the coach sets the pace"
     ],
     "Step Body": [
-     "Brake goes with less pressure, but adds nothing once Push is removed.",
-     "More turns per second means more pressure, yet a faster set. Unexplained.",
+     "Brake goes with less pressure too, but adds nothing once Push is removed. They are one idea.",
      "Push against pressure avoided: tackles +0.57, guards +0.17.",
-     "Retreat depth, first movement, gap and sacks show nothing."
+     "Retreat depth, first movement, gap and sacks show nothing.",
+     "A coach points and the lineman turns, so turn timing says more about the drill than the player."
     ],
     "Outcome Label": "WHAT IT TELLS US",
-    "Outcome Body": "The wave drill says something about the pressure outcome. It says little about how a set looks."
+    "Outcome Body": "The wave drill says something about the pressure outcome, little about how a set looks, and its design limits what it can tell us."
    },
-   "notes": "I took the drill apart. Four things. One. Stopping hard and pushing hard are one signal. Two. Tempo is separate. More turns per second goes with more pressure, yet a faster set. It is not lateral speed. It may reflect how the drill is run as much as the player. Three. Tackles carry the link, plus point five seven against plus point one seven for guards. Four. The set itself stays quiet. Retreat depth, first movement, gap and sacks show nothing. Sixteen of one hundred ten cells clear zero, and chance gives about five. All exploratory."
+   "notes": "I took the drill apart. Three findings and a catch. One. Stopping hard and pushing hard are one burst measure, so I lead with Push. Two. Tackles carry the link, plus point five seven against plus point one seven for guards. Three. The set itself stays quiet. Retreat depth, first movement, gap and sacks show nothing. The catch. How often a lineman turns goes with more pressure and a faster set, but a coach points and the lineman turns. The pace is probably the coach's, and probably different for each player. It is not lateral speed. So the drill's design limits what it can tell us. Sixteen of one hundred ten cells clear zero, and chance gives about five. All exploratory."
+  },
+  {
+   "layout": "05 Content // Open Canvas",
+   "eyebrow": "WHO CARRIES IT",
+   "title": "Tackles With the Quickest Push, and Where They Stand",
+   "subhead": "Top five by Push allowed 1.5 points fewer pressures than expected, bottom five 1.3 more",
+   "footnote": "*Push in SD within position and Combine class. Honors from public sources, listed in the notes.",
+   "fields": {
+    "Content": "x"
+   },
+   "img": "s_names.png",
+   "notes": "Here are the tackles. Why care? The link is strongest for tackles, plus point five seven. Weight explains none of it among tackles, and across all fifty linemen size and forty speed explain none of it either. It also fits the old belief that quick feet matter on the edge. And it helps pick out linemen who deserve a closer look. Now the names. Top five tackles by Push with a pressure score: Trapilo, Conerly, Fautanu, Alt and Banks. As a group they allowed one point five points fewer pressures than expected. The bottom five allowed one point three more. Honors are thin because these are 2023 to 2025 draft classes. Alt was selected to his first Pro Bowl for the 2025 season. Banks made the PFWA All-Rookie team. Trapilo started seven straight games at left tackle, then tore a patellar tendon in the playoffs. Fautanu lost his rookie year to a knee injury. Conerly has no honors listed. Now the other side. Membou has a below-average Push and was still PFWA All-Rookie, so Push does not sort every lineman. Rosengarten was All-Rookie in 2024 with a middle Push. Latham and Belton sit near the bottom on Push and have no honors, but both have started games. Three of the top five missed time to injury, and snap counts differ a lot. This is a sanity check, not a validation. Sources are in docs/oline-names-sources.md: team sites, NFL.com and Wikipedia, plus Ourlads for the All-Rookie list."
   },
   {
    "layout": "23 Recommendations",
@@ -134,18 +146,18 @@
    "fields": {
     "Rec Head": [
      "Watch the film",
-     "Ask how the drill was run",
+     "Record the coach's cue",
      "Test it again",
      "Add the rusher"
     ],
     "Rec Body": [
-     "A high Push is a reason to look at a prospect's pass sets on film. It is not a draft grade.",
-     "The drill reads lower in each later class. Confirm the protocol before comparing years.",
-     "Repeat on the next Combine class, and test Tempo and the tackle split first.",
+     "A high Push, most of all in a tackle, is a reason to look at a prospect's pass sets on film. It is not a draft grade.",
+     "A coach points and the lineman turns, so turn timing is the coach's too. The drill also reads lower in each later class.",
+     "Repeat on the next Combine class, and test the tackle split first.",
      "Pressure depends on who the lineman faced. Match each lineman to the rushers faced."
     ]
    },
-   "notes": "What does it mean for scouting? A high Push is a reason to watch film. It is not a draft grade. Ask how the drill was run, because it reads lower in each later class. Test it again on the next class. Test Tempo and tackles first. And add the rusher, because pressure depends on who the lineman faced. Fifty linemen. Correlations only. A lead worth checking."
+   "notes": "What does it mean for scouting? A high Push is a reason to watch film. It is not a draft grade. Record the coach's cue, because the coach points and turn timing is partly the coach's. The drill also reads lower in each later class. Test it again on the next class. Test tackles first. And add the rusher, because pressure depends on who the lineman faced. Fifty linemen. Correlations only. A lead worth checking."
   },
   {
    "layout": "27 Closing",
@@ -183,30 +195,30 @@
   {
    "layout": "10 Content // Quad Grid",
    "eyebrow": "APPENDIX // INSIDE THE DRILL",
-   "title": "Four Findings From Inside the Drill",
+   "title": "Three Findings and a Catch",
    "subhead": "Eleven drill parts against ten in-game aspects, within position and Combine class",
    "footnote": "*Exploratory. 16 of 110 map cells clear zero, about 5 by chance. Details in the appendix.",
    "fields": {
     "Quad Label": [
      "1. STOP AND GO ARE ONE SIGNAL",
-     "2. TEMPO IS SEPARATE",
-     "3. TACKLES CARRY THE LINK",
-     "4. THE SET IS NOT DESCRIBED"
+     "2. TACKLES CARRY THE LINK",
+     "3. THE SET IS NOT DESCRIBED",
+     "THE CATCH: COACH-SET PACE"
     ],
     "Quad Value": [
      "+0.03",
-     "-0.38",
      "+0.57",
-     "about 0"
+     "about 0",
+     "-0.38"
     ],
     "Quad Body": [
      "Brake goes with less pressure (+0.34), but nothing is left once Push is removed. They correlate at 0.80.",
-     "More turns per second, more pressure, same sign in every class. The same linemen set faster (+0.37).",
      "Push against pressure avoided among tackles (n 23). Guards +0.17 (n 22). Centers too few.",
-     "Retreat depth, first movement, gap held and sacks show nothing with Push or Brake."
+     "Retreat depth, first movement, gap held and sacks show nothing with Push or Brake.",
+     "Turns per second goes with more pressure but not with lateral speed; it tracks the drill, not the lineman."
     ]
    },
-   "notes": "Four findings from taking the drill apart. One. Stop and go are one signal. Brake adds nothing after Push. Two. Tempo is separate. More turns per second means more pressure, yet a faster set. I cannot explain that. Three. Tackles carry the Push link. Four. The drill says little about how a set looks. All exploratory."
+   "notes": "Three findings and a catch. One. Stop and go are one signal. Brake adds nothing after Push. Two. Tackles carry the Push link. Three. The drill says little about how a set looks. The catch. The coach sets the turn pace, so the drill limits what the Combine can tell us. All exploratory."
   },
   {
    "layout": "08 Content // Two Column",
@@ -221,10 +233,10 @@
     ],
     "Column Body": [
      "Fifty linemen carry the result, and two of three class intervals include zero.\n\nBoth measures are noisy, with reliability near 0.5.\n\nTeams explain much of pressure, and the rusher is not tracked.\n\nThe drill reads lower in each later class for an undocumented reason.",
-     "Confirm how the drill was run in each class.\n\nRepeat on the next Combine class and more seasons.\n\nTest Tempo and the tackle split directly, since they are the most independent.\n\nAdd the rusher each lineman faced. If it holds, a high Push is a reason to watch film, not a draft grade."
+     "Confirm how the drill was run in each class.\n\nRepeat on the next Combine class and more seasons.\n\nRecord the coach's point cue, and test the tackle split directly.\n\nAdd the rusher each lineman faced. If it holds, a high Push is a reason to watch film, not a draft grade."
     ]
    },
-   "notes": "Limits. Fifty linemen. Noisy measures. Team context. A drill that changed between classes. These are correlations. Next steps. Confirm the drill protocol. Repeat on the next class. Test Tempo and tackles. Add the rusher. If it holds, a high Push is a reason to watch film. It is not a draft grade."
+   "notes": "Limits. Fifty linemen. Noisy measures. Team context. A drill that changed between classes. These are correlations. Next steps. Confirm the drill protocol. Repeat on the next class. Record the point cue. Test tackles. Add the rusher. If it holds, a high Push is a reason to watch film. It is not a draft grade."
   },
   {
    "layout": "05 Content // Open Canvas",
@@ -235,7 +247,7 @@
    "fields": {
     "Content": "x"
    },
-   "notes": "This is one rep. Every dip in speed is a reversal. The red dot is the push after it. Push is the burst out of the turn. Brake is the stop into the turn. Tempo is how many turns per second. I compare each lineman with others at the same position and from the same Combine class.",
+   "notes": "This is one rep. Every dip in speed is a reversal. The red dot is the push after it. Push is the burst out of the turn. Brake is the stop into the turn. Tempo is how many turns per second, which I come back to as a limit of the drill. I compare each lineman with others at the same position and from the same Combine class.",
    "img": "story_fig1_pushoff.png"
   },
   {
@@ -311,20 +323,20 @@
   },
   {
    "layout": "05 Content // Open Canvas",
-   "eyebrow": "APPENDIX // FINDING 2",
-   "title": "Finding 2: More Turns, More Pressure, Faster Set",
-   "subhead": "A separate thread from Push",
+   "eyebrow": "APPENDIX // THE CATCH",
+   "title": "Backup: Tempo Tracks the Drill, Not the Lineman",
+   "subhead": "The pace may be the coach's, not the lineman's",
    "footnote": "*Position-centered, then within Combine class. Tempo = reversals per second of shuffle.",
    "fields": {
     "Content": "x"
    },
-   "notes": "Tempo is turns per second. Linemen who turn more often per second allowed more pressure. The sign holds in every class. It holds after I remove Push. Yet the same linemen set faster in games. I checked whether Tempo is lateral speed. It is not. Faster lateral movers turn less often. Tempo tracks shorter legs. The drill also ran shorter in the 2025 class. So Tempo may reflect how the drill is run as much as the player. This is the oddest finding and the most independent of Push.",
+   "notes": "Tempo is turns per second. Linemen who turn more often per second allowed more pressure. The sign holds in every class. It holds after I remove Push. Yet the same linemen set faster in games. I checked whether Tempo is lateral speed. It is not. Faster lateral movers turn less often. Tempo tracks shorter legs. The drill also ran shorter in the 2025 class. So Tempo may reflect how the drill is run as much as the player. So I do not treat Tempo as a finding about the lineman. If the coach points at a different pace for each player, the Combine cannot separate lineman from drill. Recording the point cue is a next step.",
    "img": "s_tempo.png"
   },
   {
    "layout": "05 Content // Open Canvas",
-   "eyebrow": "APPENDIX // FINDING 3",
-   "title": "Finding 3: Tackles Carry the Push Link",
+   "eyebrow": "APPENDIX // FINDING 2",
+   "title": "Finding 2: Tackles Carry the Push Link",
    "subhead": "Tackles +0.57, guards +0.17",
    "footnote": "*Tackles n 23, guards n 22, five centers too few to read. 95% Fisher intervals.",
    "fields": {
@@ -335,8 +347,8 @@
   },
   {
    "layout": "05 Content // Open Canvas",
-   "eyebrow": "APPENDIX // FINDING 4",
-   "title": "Finding 4: Pressure Tracks the Drill, Not the Set",
+   "eyebrow": "APPENDIX // FINDING 3",
+   "title": "Finding 3: Pressure Tracks the Drill, Not the Set",
    "subhead": "Eleven drill parts against ten in-game aspects, same position and Combine class",
    "footnote": "*Bold: interval excludes zero. 16 of 110 cells, about 5 by chance.",
    "fields": {
@@ -370,9 +382,9 @@
      "Unclear"
     ],
     "Card Body": [
-     "Hard push and hard stop go with less pressure, in several overlapping parts of one drill. Tempo adds a separate thread. Tackles carry the link.",
+     "Hard push and hard stop go with less pressure, in several overlapping parts of one drill. Tackles carry the link.",
      "Much about how a set looks: retreat depth, braking in the set, first movement, gap held and sacks show nothing. Width, hold-up and symmetry add nothing.",
-     "Why more turns per second goes with more pressure but a faster set, and why the drill changed between classes."
+     "How much of the turn pace is the coach and how much is the lineman, and why the drill changed between classes."
     ]
    },
    "notes": "Backup slide. What the drill says, what it does not say, and what is unclear."
