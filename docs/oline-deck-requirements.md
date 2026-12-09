@@ -13,7 +13,7 @@
 5. Meaning (recommendations): watch the film, ask how the drill was run, test again, add the rusher.
 Honest strength lives in the notes and footnotes: exploratory, 50 linemen, noisy measures, correlations only.
 
-## Speaker notes (final deck, 6 slides: measure, POE, tackles, why care, what it finds, what a team does)
+## Speaker notes (final deck, 6 slides mapped to Phase sections: Motivation, Methods, Results x3, Discussion)
 
 **1. Stop in, burst out**
 

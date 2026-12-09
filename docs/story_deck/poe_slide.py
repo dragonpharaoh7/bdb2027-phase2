@@ -15,7 +15,7 @@ ex = []
 for nm in ["Ozzy Trapilo", "J.C. Latham"]:
     r = lt.loc[nm]; ex.append((nm.split()[-1], r.pressure_rate*100, (r.pressure_rate-r.poe)*100, int(r.snaps)))
 fig = plt.figure(figsize=(W, H), facecolor=INK); ax = fig.add_axes([0,0,1,1]); ax.set_xlim(0,W); ax.set_ylim(0,H); ax.axis("off")
-ax.text(0.7, 6.9, "HOW PRESSURE IS SCORED", fontsize=13, color=MUTE, fontweight="bold")
+ax.text(0.7, 6.9, "METHODS // HOW PRESSURE IS SCORED", fontsize=13, color=MUTE, fontweight="bold")
 ax.text(0.7, 6.25, "Pressure is scored against the situation", fontsize=40, color="white", fontweight="bold", va="center")
 ax.text(0.7, 5.55, "A long drop against two rushers breaks down more often than a quick one against a single rusher\nExpected pressure comes from drop time, rushers faced, position and weight", fontsize=14, color=MUTE, va="center", linespacing=1.5)
 cx = fig.add_axes([0.07, 0.17, 0.40, 0.31], facecolor=INK)

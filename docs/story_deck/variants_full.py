@@ -37,7 +37,7 @@ def trace(ax, fg, push_c, brake_c, line_c, fs=15):
     ax.set_ylim(a[m].min()-1.8, a[m].max()+2.2); ax.set_xlabel("seconds into one rep", color=fg, fontsize=10); ax.set_ylabel("acceleration, yd/s²", color=fg, fontsize=10)
 SUB1 = "The Combine wave drill is a string of turns, like a pass set\nBrake is the stop going in, Push is the burst coming out"
 # ---------- BEAT 1
-fig, ax = canvas(CREAM, "1B"); ax.text(0.7, 6.8, "BURST OUT OF A TURN", fontsize=13, color=SLATE, fontweight="bold")
+fig, ax = canvas(CREAM, "1B"); ax.text(0.7, 6.8, "MOTIVATION", fontsize=13, color=SLATE, fontweight="bold")
 ax.add_patch(Rectangle((0,0), 4.3, H, fc=CR, ec="none")); ax.text(0.5, 5.4, f"{R['push_brake_r']:.2f}", fontsize=84, color="white", fontweight="bold", va="center"); ax.text(0.5, 4.2, "Push and Brake move\ntogether across\n99 linemen", fontsize=15, color="#FFD6DB", va="center", linespacing=1.4)
 sc = inset(fig, [0.04, 0.10, 0.22, 0.30], CR, "#FFD6DB"); sc.scatter(b.brake, b.push, s=22, color="white", alpha=.8, lw=0); sc.set_xlabel("Brake", color="#FFD6DB", fontsize=9); sc.set_ylabel("Push", color="#FFD6DB", fontsize=9)
 ax.text(4.9, 6.75, "Stop in, burst out", fontsize=44, color=INK, fontweight="bold", va="center"); ax.text(4.9, 5.95, SUB1, fontsize=14, color=SLATE, va="center", linespacing=1.5)
@@ -73,7 +73,7 @@ save(fig, "2C")
 ms = {x["label"]: x["poe"]["r"] for x in N3["measures"]}
 items = [("Draft slot", cap, INK), ("Weight", ms["Weight"], SLATE), ("40-yard speed", ms["40-yard peak speed"], SLATE), ("Mirror drill", ms["Mirror drill push-off"], SLATE), ("Wave drill Push", ms["Wave drill push-off"], CR)]
 def title3(ax, fg, hl, y=5.85):
-    ax.text(0.7, 6.65, "WHY IT MATTERS", fontsize=13, color=SLATE if fg == INK else MUTE, fontweight="bold"); ax.text(0.7, y, "Size and speed say nothing about pressure", fontsize=36, color=fg, fontweight="bold", va="center"); ax.text(0.7, y-0.7, "Push does", fontsize=36, color=hl, fontweight="bold", va="center")
+    ax.text(0.7, 6.65, "RESULTS // WHY IT MATTERS", fontsize=13, color=SLATE if fg == INK else MUTE, fontweight="bold"); ax.text(0.7, y, "Size and speed say nothing about pressure", fontsize=36, color=fg, fontweight="bold", va="center"); ax.text(0.7, y-0.7, "Push does", fontsize=36, color=hl, fontweight="bold", va="center")
 fig, ax = canvas(INK, "3B"); title3(ax, "white", LR)
 bx = inset(fig, [0.17, 0.10, 0.50, 0.46], INK, MUTE); ys = np.arange(5)[::-1]
 for y, (lab, r, col) in zip(ys, items):
@@ -97,7 +97,7 @@ def flag_scatter(ax, fg, bgc, shade_g, shade_r, lab_fs=11):
         r = T[T.display_name == nm].iloc[0]; ax.annotate(txt, (r.draft_overall_pick, r.push), xytext=(tx, ty), fontsize=lab_fs, color=fg, va="center", arrowprops=dict(arrowstyle="-", color=SLATE, lw=.9))
     ax.set_xlim(0, 240); ax.set_ylim(-4.2, 4.0); ax.set_xlabel("draft pick, later to the right", fontsize=11, color=fg); ax.set_ylabel("Push, quicker up", fontsize=11, color=fg)
 hp = round(hi.pts.mean(), 1)-round(lo.pts.mean(), 1)
-fig, ax = canvas(INK, "4B"); ax.text(0.7, 6.95, "WHAT IT FINDS", fontsize=13, color=MUTE, fontweight="bold"); ax.text(0.7, 6.4, "Quick Push, late pick", fontsize=36, color="white", fontweight="bold", va="center"); ax.text(7.4, 6.4, "Slow Push, top pick", fontsize=36, color=LR, fontweight="bold", va="center")
+fig, ax = canvas(INK, "4B"); ax.text(0.7, 6.95, "RESULTS // WHAT IT FINDS", fontsize=13, color=MUTE, fontweight="bold"); ax.text(0.7, 6.4, "Quick Push, late pick", fontsize=36, color="white", fontweight="bold", va="center"); ax.text(7.4, 6.4, "Slow Push, top pick", fontsize=36, color=LR, fontweight="bold", va="center")
 fx = inset(fig, [0.06, 0.10, 0.70, 0.64], "#16212F", MUTE); flag_scatter(fx, "white", INK, "#173a2c", "#3a1a1a", 10.5)
 ax.text(10.3, 4.6, f"{hp:+.1f}", fontsize=58, color="white", fontweight="bold", va="center"); ax.text(10.3, 3.6, "points of pressure\nbetter than expected", fontsize=13, color=CREAM, va="center", linespacing=1.4)
 ax.text(10.3, 2.6, "first-round tackles,\nquicker half of Push\nversus slower half", fontsize=11.5, color=MUTE, va="center", linespacing=1.5); ax.text(10.3, 1.2, "Trapilo, Latham and\nJohnson fit the drill\nTravis and Membou do not", fontsize=11, color=CREAM, va="center", linespacing=1.5); save(fig, "4B")
@@ -109,7 +109,7 @@ ax.text(0.6, 0.65, "Trapilo, Latham and Johnson fit the drill\nTravis and Membou
 # ---------- BEAT 5
 steps = [("1", "Pull the film", "tackles with a quick Push\nand a late pick"), ("2", "Ask the same", "of first-round tackles\nwith a slow Push"), ("3", "Score 2026", "the next Combine class,\nrecord the coach's point cue")]
 foot = "23 tackles, 50 linemen, 2023 to 2025 Combine classes"
-fig, ax = canvas(INK, "5B"); ax.text(0.8, 6.55, "WHAT A TEAM DOES WITH IT", fontsize=13, color=MUTE, fontweight="bold"); ax.text(0.8, 5.7, "Watch the film on quick tackles", fontsize=46, color="white", fontweight="bold", va="center")
+fig, ax = canvas(INK, "5B"); ax.text(0.8, 6.55, "DISCUSSION // WHAT A TEAM DOES WITH IT", fontsize=13, color=MUTE, fontweight="bold"); ax.text(0.8, 5.7, "Watch the film on quick tackles", fontsize=46, color="white", fontweight="bold", va="center")
 for i, (n, h, d) in enumerate(steps):
     x = 0.8+i*4.1; ax.add_patch(FancyBboxPatch((x, 1.6), 3.8, 2.9, boxstyle="round,pad=0,rounding_size=0.1", fc="#16212F", ec=LR if i == 0 else SLATE, lw=2 if i == 0 else 1))
     ax.text(x+0.3, 3.85, n, fontsize=54, color=LR, fontweight="bold", va="center"); ax.text(x+0.3, 2.85, h, fontsize=22, color="white", fontweight="bold", va="center"); ax.text(x+0.3, 2.2, d, fontsize=13, color=MUTE, va="center", linespacing=1.4)
