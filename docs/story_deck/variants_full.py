@@ -37,7 +37,7 @@ def trace(ax, fg, push_c, brake_c, line_c, fs=15):
     ax.set_ylim(a[m].min()-1.8, a[m].max()+2.2); ax.set_xlabel("seconds into one rep", color=fg, fontsize=10); ax.set_ylabel("acceleration, yd/s²", color=fg, fontsize=10)
 SUB1 = "The Combine wave drill is a string of turns, like a pass set\nBrake is the stop going in, Push is the burst coming out"
 # ---------- BEAT 1
-fig, ax = canvas(CREAM, "1B"); ax.text(0.7, 6.8, "MOTIVATION", fontsize=13, color=SLATE, fontweight="bold")
+fig, ax = canvas(CREAM, "1B"); ax.text(0.7, 6.8, "METHODS // THE MEASURE", fontsize=13, color=SLATE, fontweight="bold")
 ax.add_patch(Rectangle((0,0), 4.3, H, fc=CR, ec="none")); ax.text(0.5, 5.4, f"{R['push_brake_r']:.2f}", fontsize=84, color="white", fontweight="bold", va="center"); ax.text(0.5, 4.2, "Push and Brake move\ntogether across\n99 linemen", fontsize=15, color="#FFD6DB", va="center", linespacing=1.4)
 sc = inset(fig, [0.04, 0.10, 0.22, 0.30], CR, "#FFD6DB"); sc.scatter(b.brake, b.push, s=22, color="white", alpha=.8, lw=0); sc.set_xlabel("Brake", color="#FFD6DB", fontsize=9); sc.set_ylabel("Push", color="#FFD6DB", fontsize=9)
 ax.text(4.9, 6.75, "Stop in, burst out", fontsize=44, color=INK, fontweight="bold", va="center"); ax.text(4.9, 5.95, SUB1, fontsize=14, color=SLATE, va="center", linespacing=1.5)
@@ -108,7 +108,7 @@ ax.text(0.6, 1.6, "first-round tackles, quicker half\nof Push versus slower half
 ax.text(0.6, 0.65, "Trapilo, Latham and Johnson fit the drill\nTravis and Membou do not", fontsize=11, color=INK, va="center", linespacing=1.5); save(fig, "4C")
 # ---------- BEAT 5
 steps = [("1", "Pull the film", "tackles with a quick Push\nand a late pick"), ("2", "Ask the same", "of first-round tackles\nwith a slow Push"), ("3", "Score 2026", "the next Combine class,\nrecord the coach's point cue")]
-foot = "23 tackles, 50 linemen, 2023 to 2025 Combine classes"
+foot = "50 linemen scored, correlation only, rusher faced not tracked"
 fig, ax = canvas(INK, "5B"); ax.text(0.8, 6.55, "DISCUSSION // WHAT A TEAM DOES WITH IT", fontsize=13, color=MUTE, fontweight="bold"); ax.text(0.8, 5.7, "Watch the film on quick tackles", fontsize=46, color="white", fontweight="bold", va="center")
 for i, (n, h, d) in enumerate(steps):
     x = 0.8+i*4.1; ax.add_patch(FancyBboxPatch((x, 1.6), 3.8, 2.9, boxstyle="round,pad=0,rounding_size=0.1", fc="#16212F", ec=LR if i == 0 else SLATE, lw=2 if i == 0 else 1))

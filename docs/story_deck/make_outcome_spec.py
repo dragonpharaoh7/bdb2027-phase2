@@ -7,10 +7,13 @@ def sl(title, sub, foot, img, notes, eyebrow):
 sl("Does burst in the wave drill show up as less pressure?", "", "", "q.png",
    "Here is the question. Does a lineman's burst in the Combine wave drill show up as less pressure allowed in the NFL? The Combine sensor tracks every turn. Game tracking scores every pass block. I connect the two.",
    "THE QUESTION")
+sl("Can a Combine drill see pass protection?", "", "", "mot.png",
+   "Why this matters. Teams draft linemen on size and forty speed, and neither goes with pressure allowed. The Combine sensor tracks how a lineman moves ten times a second. Ninety-nine linemen ran the wave drill over three classes. I score forty-six thousand pass-block snaps from game tracking, and ask whether the drill sees pass protection before the draft.",
+   "MOTIVATION")
 sl("Stop in, burst out", "The wave drill makes a lineman slide, stop and reverse. Push is the burst out.",
    "*Combine wave drill tracking, 99 linemen. Push and Brake correlate at 0.74.", "v1B.png",
    "The wave drill is a string of turns, like a pass set. After each turn the sensor shows a burst. That is Push. The stop into the turn is Brake. They run together at point seven four, two halves of one move, burst out of a turn. I lead with Push. Logan Johnson, IU Indianapolis.",
-   "INSIDE THE WAVE DRILL // BDB 2027")
+   "METHODS")
 sl("Pressure is scored against the situation", "", "*Logistic model, 46,364 pass-block snaps.", "poe.png",
    "One thing on how I score pressure. A long drop against two rushers breaks down far more often than a quick one against a single rusher. So each snap gets an expected pressure from drop time, rushers faced, position and weight. Trapilo allowed pressure on six point nine percent of snaps where the situation predicted eleven point seven. Latham allowed twelve point one where it predicted nine point four. A lineman is judged on that gap, not on the raw rate.",
    "METHODS")
@@ -28,6 +31,6 @@ sl("Quick Push, late pick, slow Push, top pick", "Tackles by draft pick and Push
    "RESULTS")
 sl("Watch the film on quick tackles", "What a team does with it",
    "*23 tackles, 50 linemen, 2023 to 2025 Combine classes.", "v5B.png",
-   "What a team does with it. Pull the film on tackles with a quick Push and a late pick. Ask the same about first-round tackles with a slow Push. Next I score the 2026 Combine class, record the coach's point cue, and match each lineman to the rushers he faced. Questions welcome.",
+   "What a team does with it. Pull the film on tackles with a quick Push and a late pick. Ask the same about first-round tackles with a slow Push. Fifty linemen carry the numbers, they are correlations, and the rusher each lineman faced is not tracked. That is what the next step fixes. Next I score the 2026 Combine class, record the coach's point cue, and match each lineman to the rushers he faced. Questions welcome.",
    "DISCUSSION")
 json.dump(dict(pills=[], slides=S), open('docs/story_deck/deck_spec.json', 'w'), indent=1); print(len(S))

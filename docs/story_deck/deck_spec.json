@@ -12,6 +12,15 @@
   },
   {
    "layout": "02 Section Divider",
+   "title": "Can a Combine drill see pass protection?",
+   "fields": {
+    "Title": "Can a Combine drill see pass protection?"
+   },
+   "full": "mot.png",
+   "notes": "Why this matters. Teams draft linemen on size and forty speed, and neither goes with pressure allowed. The Combine sensor tracks how a lineman moves ten times a second. Ninety-nine linemen ran the wave drill over three classes. I score forty-six thousand pass-block snaps from game tracking, and ask whether the drill sees pass protection before the draft."
+  },
+  {
+   "layout": "02 Section Divider",
    "title": "Stop in, burst out",
    "fields": {
     "Title": "Stop in, burst out"
@@ -62,7 +71,7 @@
     "Title": "Watch the film on quick tackles"
    },
    "full": "v5B.png",
-   "notes": "What a team does with it. Pull the film on tackles with a quick Push and a late pick. Ask the same about first-round tackles with a slow Push. Next I score the 2026 Combine class, record the coach's point cue, and match each lineman to the rushers he faced. Questions welcome."
+   "notes": "What a team does with it. Pull the film on tackles with a quick Push and a late pick. Ask the same about first-round tackles with a slow Push. Fifty linemen carry the numbers, they are correlations, and the rusher each lineman faced is not tracked. That is what the next step fixes. Next I score the 2026 Combine class, record the coach's point cue, and match each lineman to the rushers he faced. Questions welcome."
   }
  ]
 }
